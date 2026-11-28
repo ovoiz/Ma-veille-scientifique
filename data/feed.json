@@ -1,12 +1,23 @@
 {
- "generated_at": "2026-11-28T14:17:21+00:00",
+ "generated_at": "2026-11-28T18:58:30+00:00",
  "counts": {
-  "total": 3240,
+  "total": 3241,
   "journal": 1112,
-  "media": 2128,
-  "new_this_run": 50
+  "media": 2129,
+  "new_this_run": 34
  },
  "items": [
+  {
+   "title": "How the Lighthouse of Alexandria withstood 18 earthquakes: 3D reconstruction shows",
+   "link": "https://archaeologymag.com/2026/11/how-the-lighthouse-of-alexandria-withstood-earthquakes/",
+   "date": "2026-11-28T16:04:50+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Archaeologists and engineers have created a 3D reconstruction of the Lighthouse of Alexandria and found that the structure was more technologically sophisticated than many had realised. The Pharos tower loomed over the Mediterranean at around 100 metres tall and dominated Egypt&#8217;s coastline for almost 1600 years. It also withstood 18 earthquakes before its light finally [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-11-28T18:58:30+00:00",
+   "alt": null
+  },
   {
    "title": "Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests",
    "link": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
