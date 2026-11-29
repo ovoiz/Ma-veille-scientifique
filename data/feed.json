@@ -1,12 +1,89 @@
 {
- "generated_at": "2026-11-28T22:48:06+00:00",
+ "generated_at": "2026-11-29T14:20:13+00:00",
  "counts": {
-  "total": 3245,
+  "total": 3251,
   "journal": 1112,
-  "media": 2133,
-  "new_this_run": 71
+  "media": 2139,
+  "new_this_run": 78
  },
  "items": [
+  {
+   "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+   "date": "2026-11-29T13:37:04+00:00",
+   "source": "ScienceDaily — Archaeology",
+   "kind": "media",
+   "abstract": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
+   "doi": null,
+   "first_seen": "2026-11-29T14:20:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Quand la forêt devient comestible",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/le-jardin-foret-une-foret-qui-nourrit_196569?xtor=RSS-15",
+   "date": "2026-11-29T13:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "À rebours de la monoculture, le jardin-forêt superpose plusieurs strates de végétaux. Il crée un écosystème riche, interdépendant, plus robuste face aux aléas climatiques. Découverte de cette agriculture alternative.",
+   "doi": null,
+   "first_seen": "2026-11-29T14:20:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Roman monument base found outside the walls of a lost city in southern Italy",
+   "link": "https://archaeologymag.com/2026/11/roman-monument-base-outside-ancient-abellinum/",
+   "date": "2026-11-29T12:47:22+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Workers laying new electrical lines in the Contrada Civita area of Atripalda, in Italy&#8217;s Avellino province, have uncovered fresh traces of the Roman city of Abellinum. The utility company E-Distribuzione was digging for the new infrastructure when the finds came to light. Archaeologists Cristina Cappelli and Stefania Canonico watched the excavation, with scientific oversight from [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-11-29T14:20:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "The CIA spent millions training a cat to be a spy – and this is what happened next",
+   "link": "https://www.historyextra.com/membership/the-cia-spent-millions-training-a-cat-to-be-a-spy-and-this-is-what-happened-next/",
+   "date": "2026-11-29T11:30:00+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Cold War spies came in all shapes and sizes, including on four paws. More like the spy who came in from the cold, then asked to be let out again, and then asked to come in again During the 1960s, a time of Cold War one-upmanship and paranoia, when American and Soviet rockets and spies battled for supremacy, there seemed to be no bad idea to gain the advantage. Case in point: the Central Intelligence Agency (CIA) thought they could hardwire and train a cat for espionage. The research programme, dubbed Project Acoustic Kitty, involved taking a living cat, surgically installing listening and recording equipment, and sending it out into the field to linger around enemy agents and pick up their conversations. While cruel, the idea did have an element of rationale. Cats are small, quiet and agile; they won’t immediately make their target nervous (unless they have an allergy, of course), and they are famously curious. There’s even a saying about that, which will become important later. Making a spy cat Project Acoustic Kitty did, however, raised a number of challenges, the first being how to keep the quasi-mechanical moggy looking normal enough after the operations not to rouse suspicion.…",
+   "doi": null,
+   "first_seen": "2026-11-29T14:20:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Les dirigeables, ces géants du ciel qui veulent revenir",
+   "link": "https://www.sciencesetavenir.fr/high-tech/les-geants-flottants-a-la-conquete-du-ciel_196510?xtor=RSS-12",
+   "date": "2026-11-29T09:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Désormais gonflés à l’hélium, un gaz non inflammable contrairement à l’hydrogène, ces ballons plus légers que l’air ont à nouveau le vent en poupe. Une solution écologique pour remplacer l’avion ou l’hélicoptère sur certaines missions.",
+   "doi": null,
+   "first_seen": "2026-11-29T14:20:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 29 November",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-11-29T07:00:07+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie : une riche moisson de vestiges à In Guezzam - El Moudjahid",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQnpKckYwOFBndzRMWDFiV2pFdnBzc011bmM3eUhjc3Q5VEE0Z2VNdFJEeThuX0x2VVZOM0Y5cWFKY2RGVG8wanFOT3ZKaVBON21UUUFsaHlobkdtZEJYRzRrZHR1LXF0RDV4aG9WX08xMEdISFNCNHFqbEdfSERhdHVqR1lFU1pMRXdteWVYWUNFOU5pazZPc0lOWU9qZXU5?oc=5",
+   "date": "2026-11-28T23:02:24+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie : une riche moisson de vestiges à In Guezzam &nbsp;&nbsp; El Moudjahid",
+   "doi": null,
+   "first_seen": "2026-11-29T14:20:13+00:00",
+   "alt": null
+  },
   {
    "title": "Archéologie : une riche moisson de vestiges à In Guezzam - El Moudjahid",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN29yVnE1ZGlackk2ellwWnQxREJLX21aTkhrdlhMR0N2UElvUXE2VFBVZUVSbFNUNnBGWmx5YzJjMzlzXzJWN1FNSmU4T3RFckFpS2JKdUpfNmxnM0NKdW1YMnFNR3FuaGJMRXNtbnlzMFBjODN3MEcwR3pua1laS2o2N2xxNk9zUmt0V3NpZldCT0U2YkpxeUNwdnlkeHN1UHc?oc=5",
@@ -16,6 +93,17 @@
    "abstract": "Archéologie : une riche moisson de vestiges à In Guezzam &nbsp;&nbsp; El Moudjahid",
    "doi": null,
    "first_seen": "2026-11-28T22:48:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie : 362 artefacts retracent l'histoire ancienne du Lingnan à Canton - Chine Informations",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMVA0TGd2MDBVd1FrWU1GZF9uX3hOTFhEZkxjOWNUbzhVUmRjc1ZWTW13MW1xMzVBUzVWbVF1alFqX3BBakk3dTd0VjdOUmV1NS1LY0w0cnV5NlEtVEhrWERveGVMTkp0N3BxLWZTY2dxQkZ2bDVJSTVVVGhPMkFCUUxoZk1oQQ?oc=5",
+   "date": "2026-11-28T22:11:17+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie : 362 artefacts retracent l'histoire ancienne du Lingnan à Canton &nbsp;&nbsp; Chine Informations",
+   "doi": null,
+   "first_seen": "2026-11-29T14:20:13+00:00",
    "alt": null
   },
   {
@@ -148,17 +236,6 @@
    "abstract": "La pandémie de Covid-19 a porté un coup aux programmes de vaccination. Depuis, les retards s'accumulent et les financements diminuent.&nbsp; De la rougeole à la poliomyélite en passant par la diphtérie, plusieurs maladies infectieuses profitent de ces failles pour regagner du terrain.&nbsp; Les scientifiques s'alarment.&nbsp;",
    "doi": null,
    "first_seen": "2026-11-28T14:17:21+00:00",
-   "alt": null
-  },
-  {
-   "title": "Daily Quiz: 28 November",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-11-28T07:00:10+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   },
   {
@@ -44327,17 +44404,6 @@
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Archéologie : un exceptionnel ensemble d’au moins 1000 dés de l’époque gallo-romaine découvert dans les Vosges &nbsp;&nbsp; historia.fr",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Scientists found two mysterious ‘ghost’ ancestors hiding in our DNA",
-   "link": "https://www.sciencedaily.com/releases/2026/07/260731034139.htm",
-   "date": "2026-08-01T01:58:37+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Modern humans carry DNA from two mysterious extinct lineages in addition to Neanderthals and Denisovans. Their hidden genetic legacy shows that our evolutionary past was shaped by repeated mixing among many different human groups.",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
