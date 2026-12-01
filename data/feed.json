@@ -1,12 +1,130 @@
 {
- "generated_at": "2026-11-30T17:01:30+00:00",
+ "generated_at": "2026-12-01T00:07:22+00:00",
  "counts": {
-  "total": 3286,
+  "total": 3298,
   "journal": 1112,
-  "media": 2174,
-  "new_this_run": 57
+  "media": 2186,
+  "new_this_run": 82
  },
  "items": [
+  {
+   "title": "Politeness and solidarity among ordinary people in ancient Egyptian society",
+   "link": "https://phys.org/news/2026-11-politeness-solidarity-ordinary-people-ancient.html",
+   "date": "2026-11-30T22:30:03+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "Were the ancient Egyptians polite out of obligation or out of self-interest? This is the central question of the book '(Im)politeness in Ancient Egypt,' published by Brill and co-edited by Aurore Motte, a research fellow in the Department of Egyptology at the University of Liège, and Victoria Almansa-Villatoro, an assistant professor at Yale University. In her own contribution, Motte examines how the elite of the Old Kingdom made ordinary people speak.",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archaeologists cast deep net with global look at tuna fishing through time",
+   "link": "https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html",
+   "date": "2026-11-30T22:00:08+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "In a recent study published in the Proceedings of the National Academy of Sciences, archaeologists offer the first global look at fishing for tuna and billfish spanning thousands of years. Bones, artwork and historical records of these two groups of predatory fish can tell us about the way people once interacted with them, which helps scientists better understand the health of their populations today.",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
+  {
+   "title": "French Runners Detained for Allegedly Trespassing Historical Chilean Site",
+   "link": "https://www.nytimes.com/video/world/americas/100000011315576/chile-france-atacama-giant-preservation.html",
+   "date": "2026-11-30T21:02:24+00:00",
+   "source": "New York Times — Archaeology",
+   "kind": "media",
+   "abstract": "Fourteen runners were detained for allegedly trespassing onto the Atacama Giant in Chile. Officials have launched an investigation to inspect for any damage.",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
+  {
+   "title": "Un vase à bec antique, peut-être un biberon vieux de 2 millénaires, trouvé dans une grotte des Baléares - Actu.fr",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUjFiYXRuTHdJN29ISzh2b3Q1RzdVNW5FMUYwcUJ0cUtjR1JBeWhYeHJRbDlUNEdPWnp1ODV3UzY1Yk8yMUV3Y2JHa1NSTkxHVm1hWHh6UjFUaS1nWGhSM0FWbmNPb0VXcklxVjZ1RlhvZUF1SndsaGQyQU5YdFZvc2d2UFZQTkNaX1JkZXEwQjJDVlI4ZXlmYjVzMzhpV1ZOcVZhRGxuclFtVnpCdTl3MlIwa2hFbmwzczJ4c00yRl83LW9iT255d2VWRUhJRnRERGhoOWJGQUhPU0kxSWs2SHlIMF9uNEIteWxGbm9nT2RnQlFMbVE?oc=5",
+   "date": "2026-11-30T19:04:01+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Un vase à bec antique, peut-être un biberon vieux de 2 millénaires, trouvé dans une grotte des Baléares &nbsp;&nbsp; Actu.fr",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
+  {
+   "title": "Deux dents trouvées en Thaïlande ont révélé un rongeur qui aurait pesé 30 kilos il y a 34 millions d’années - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRlBYSG5rem9McnNyWnRwTDI2VTY5aEVvWXM4dlNqVlNieUNUdlA2VUlqdTdxVndNUGsxSnYwajR4OTBmcWQzdjZzN2hsRmxoTFFSSzg0Wm5PM2dZR2tfcXRFbTUxV3djZFpDUEh3MTdkeFRFZHBLN0tDV09iN1lta2tIcy1vc2g0RHBxN2lhVFJobkFvYUF4SGItYmlDekgwRnA0SXVidFlNMW9EdXUzaUNNaW1vMHJXdkpjaFF6d09fYWhWbW41UnJlcmdOZXp1enFKbmVQdnRvVmlXWTQtdXRCcEc3YkM2N1VERVZhckJqU2k0SUdsZnRNVEI?oc=5",
+   "date": "2026-11-30T19:00:18+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Deux dents trouvées en Thaïlande ont révélé un rongeur qui aurait pesé 30 kilos il y a 34 millions d’années &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
+  {
+   "title": "Bronze Age Buildings Excavated in Macedonia",
+   "link": "https://archaeology.org/news/2026/11/30/bronze-age-buildings-excavated-in-macedonia/",
+   "date": "2026-11-30T19:00:00+00:00",
+   "source": "Archaeology Magazine",
+   "kind": "media",
+   "abstract": "STRUMICA, NORTH MACEDONIA—La Brújula Verde reports that traces of three Bronze Age buildings that stood [&#8230;] The post Bronze Age Buildings Excavated in Macedonia appeared first on Archaeology Magazine . Sword and other weapons STRUMICA, NORTH MACEDONIA— La Brújula Verde reports that traces of three Bronze Age buildings that stood on wooden piles have been found at the site of Mrdaja, an ancient settlement located on the southern end of Lake Dojran in North Macedonia. Zoran Rujak of the Museum and Institute for the Protection of Monuments said that the three houses were linked together with wooden bridges and walkways. One of the structures has been identified as a metal workshop, due to the bronze tools and molds for casting double-edged axes found in the area. The walls of the building were plastered with clay and decorated with circular reliefs surrounded by concentric rings and topped with a frieze with a spiral. Traces of cinnabar in the building suggest that its facade may have been painted red, Rujak added. Scattered weapons found at the site, including a Mycenaean thrusting sword, a battle ax in a style linked to the Carpathian region, a double-edged ax from the nearby …",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie : dans la Meuse, la découverte de monnaies et d’ossements humains révèle ce qui pourrait être un rare sanctuaire gaulois - Connaissance des Arts",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNTURYdUI0OXBkbnU4UmotTUNENDFhUTROV0pLdFhjbzdpMC1FUVM3Yk9iV0F3M2hiNFlCeVNvcnBJemJnWTROZ3VHR3NDZHNJLUY2WXFyX2JvS21mUkd2bGNSSHpyM0dPWUdnSlVfWUxIZTRWQUV5b1UwbjJ1ZWwzbk8teDVBTk5uaV9qQTRick9ZdmVEd1JqRGYydlZQQUJMWUFtVkxBb01JXzFxakxxSW0zMEdhN0RaRmVZTnhnM2dPOXhEQzg5SHZ2aV8wdEdjSENmd3lQOEVhTVpMOTdqUmpKclVWc0tGYzZGc1h5bmpWNDJSU2V6YXAzU3RvOTF3TWdBVW1aaFBralYzc3IzV1FoYnB4eTBMUk9DSEpHeXJCWVJoLWdwSVNnd0xhQWVG?oc=5",
+   "date": "2026-11-30T18:30:44+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie : dans la Meuse, la découverte de monnaies et d’ossements humains révèle ce qui pourrait être un rare sanctuaire gaulois &nbsp;&nbsp; Connaissance des Arts",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
+  {
+   "title": "Chain Mail Discovered on Baltic Shipwreck",
+   "link": "https://archaeology.org/news/2026/11/30/chain-mail-discovered-on-baltic-shipwreck/",
+   "date": "2026-11-30T18:30:00+00:00",
+   "source": "Archaeology Magazine",
+   "kind": "media",
+   "abstract": "SOUTHAMPTON, ENGLAND—Fragments of chain mail have been found on the wreckage of a 500-year-old Danish [&#8230;] The post Chain Mail Discovered on Baltic Shipwreck appeared first on Archaeology Magazine . Chain mail found on the wreck of Gribshunden in the Baltic Sea SOUTHAMPTON, ENGLAND—Fragments of chain mail have been found on the wreckage of a 500-year-old Danish warship in the Baltic Sea, according to a statement released by the University of Southampton . Maritime archaeologists from the University of Southampton, Södertörn University, and Stockholm University were exploring the wreckage of the Griffin , or Gribshunden , and recording it with robotic survey technology and 3D photogrammetric imaging, when they discovered the copper-alloy chain mail in a chest that held ammunition or tools. Other weapons were also found in the chest. “The remains of the armor were just below the forecastle, in a section that may have served as a storage area for military gear on the ship,” explained Rodrigo Pacheco-Ruiz of the University of Southampton. The gear may have belonged to German mercenaries who were aboard the Griffin when it exploded and sank in 1495 while on a diplomatic mission to …",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
+  {
+   "title": "En 1898, le premier navire de guerre construit en Australie coulait : 128 ans jour pour jour après son naufrage des archéologues l'ont retrouvé - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOY3dtbmQxQklPYlBoa1VQQnNUOEVtV3hkTHQ1RTM2UTJkRFFIRzdXVHp1Ml9ZTTVuUEs4R0RBeFZ5MV9iZ0lSbzNpb212UC1vREpPVGV6MS1hMUhQZHJlSVg3ekZHVnhFTTZTRDVfWEFiR1dsdldISDhfOFhrZklXb1N5Y253YVNRb3pxaGtucW5kejUyZzVZMGdXYlA3VF9xaTJZazA5RWZsdHdmYkV2ZnFXV0RKLUxTSEExRTdSZTNRVHJ0bTBqMTlVZlA0Um4yb2VXTUpBZVFsaE05eGFHYWlEaG8yY3dQdVU5TmhZaG01OGNPaWpzQzR2NEdLalg1cldpVEhPOEIwQXRRS1lhV2Y3TXktTVA4S1pBdDQxVk1PcTg4a3NPQw?oc=5",
+   "date": "2026-11-30T18:00:42+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 1898, le premier navire de guerre construit en Australie coulait : 128 ans jour pour jour après son naufrage des archéologues l'ont retrouvé &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
+  {
+   "title": "Charred Papyrus Fragments Offer Clues to Egyptian Curse Ritual",
+   "link": "https://archaeology.org/news/2026/11/30/charred-papyrus-fragments-offer-clues-to-egyptian-curse-ritual/",
+   "date": "2026-11-30T18:00:00+00:00",
+   "source": "Archaeology Magazine",
+   "kind": "media",
+   "abstract": "COPENHAGEN, DENMARK—According to a statement released by the University of Copenhagen, 40 charred papyrus fragments [&#8230;] The post Charred Papyrus Fragments Offer Clues to Egyptian Curse Ritual appeared first on Archaeology Magazine . These papyrus fragments used in the Apophis ritual show evidence of burning and stabbing with a knife or other sharp object. COPENHAGEN, DENMARK—According to a statement released by the University of Copenhagen , 40 charred papyrus fragments have been recovered from a trash dump at a temple in the ancient city of Thebes by Fredrik Hagen of the University of Copenhagen and his colleagues. The fragments were identified as mass-produced copies of a curse known as the “Apophis ritual,” which may have been more widely practiced than previously thought. Prior to the discovery, only one copy of the text, dated to the fourth century B.C. , was known to exist. Initially, the ritual was used to curse the great snake who was an enemy of the sun god Ra. Invoking the curse would help the sun fight the snake as it traveled through the underworld during the night before it reemerged in the morning. The ritual was later adapted to curse other targets, and the tex…",
+   "doi": "10.1515/zaes-2026-0004",
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-01T00:07:22+00:00"
+   }
+  },
   {
    "title": "In ancient warfare, was Alexander truly great? Let's do the math",
    "link": "https://phys.org/news/2026-11-ancient-warfare-alexander-great-math.html",
@@ -16,6 +134,17 @@
    "abstract": "How did Alexander the Great conquer one of history's largest empires? New mathematical research suggests that local support and access to resources can be as important as military strength.",
    "doi": null,
    "first_seen": "2026-11-30T17:01:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Fauconnerie et archéologie sur la Collina Orientale de Selinunte - Foro3D",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVG5qYzRDaXBrVlpjYzhIYk8zQWM2Q0d3aWVPUWJJRzJKQm9RZkY2Rm5hcXRQLWVSazNXa1VRdFlXU0tEeDFXSnBfei1lVm9fa202NGR2V2xoVWMxVUJ0RlVPaDRnUzFtV3Q1aVBRc21mejM3cWJXSE5nYWpwTVN0NEZyc0FmOHhXXzB2MlBLSkxtRlJrTzIxYW1tRTRmWTlPZkhJ?oc=5",
+   "date": "2026-11-30T16:08:24+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Fauconnerie et archéologie sur la Collina Orientale de Selinunte &nbsp;&nbsp; Foro3D",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
    "alt": null
   },
   {
@@ -967,6 +1096,17 @@
    "abstract": "Archéologie. Chaîne d'attache en acier de l'époque romaine trouvée à Eschenz &nbsp;&nbsp; La Liberté",
    "doi": null,
    "first_seen": "2026-11-27T15:11:33+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie: une chaîne d'attache en acier de l'époque romaine trouvée à Eschenz - blue News",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbm9xTlpZY2ltQzVlcVdzX3lzZTNVY25BNm9vYjNGOEZrc3dDOVRjNWVuRWxHcks0R2Z5cmRSWjItM0M5eVg3ZmkwQ1F0ekh0VGc2bWU5Y0IzSS13Z2piVXRPS3oycUZMZkJwdmNhZHlPckROOVV3QktULWppbzZiSmxGdFdsdS1KLWxCRUxZRlM0MmVTQUduUHgyNmhrazV1MDNIMDF6QndfNlhRaDhFSXlMblo5Z2w1NVlZRVBPTDBLMzFvRHNlVlJiYW9FSXYwX1d1cHdDM3VTckQt?oc=5",
+   "date": "2026-11-27T10:06:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie: une chaîne d'attache en acier de l'époque romaine trouvée à Eschenz &nbsp;&nbsp; blue News",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
    "alt": null
   },
   {
@@ -14500,17 +14640,6 @@
    "abstract": "Histoire de l'archéologie &nbsp;&nbsp; ActuaLitté.com",
    "doi": null,
    "first_seen": "2026-11-04T22:37:57+00:00",
-   "alt": null
-  },
-  {
-   "title": "Données chiffrées de l’archéologie préventive - Ministère de la Culture",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUlc3b2xTYm9zejBHd2JlUjF5b2ozX2ZfTk5QMzNmck1FZnVCNm9LN0dCTEc1eDJfTVdVRGdwaGtoYXhXb2IwNGFDSFc5LWZJd01hYXRrckRRVWxBSHpzNlJVbi1telFTdnNkbVh1N2xYZzJFXzkwVWFxcURJVmdKT21VcXhUbnpXTUhmaGR4WnhKcGxSSHBudGpGNE1leE1IWXVDVEFuVzJDc0lwTnJVMWU0Y2daVkJXaEFCcEt5bUN1TkVxUkpaTXpmbEdZRTNrOU0wVG1uaVlxbkkzQ2FucmVkVFJOeU41RkxzZ1hB?oc=5",
-   "date": "2026-11-04T08:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Données chiffrées de l’archéologie préventive &nbsp;&nbsp; Ministère de la Culture",
-   "doi": null,
-   "first_seen": "2026-10-12T20:18:50+00:00",
    "alt": null
   },
   {
@@ -29912,6 +30041,17 @@
    "abstract": "Une planète en formation vient d'être dévoilée au sein du disque protoplanétaire entourant la jeune étoile Elias 2-24. Baptisée Elias 2-24 b, elle serait la plus jeune planète jamais détectée dans la Voie Lactée. Une découverte supplémentaire nous replongeant dans les sillages de la formation planétaire.&nbsp;",
    "doi": null,
    "first_seen": "2026-10-12T13:14:07+00:00",
+   "alt": null
+  },
+  {
+   "title": "Données chiffrées de l’archéologie préventive - Ministère de la Culture",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUlc3b2xTYm9zejBHd2JlUjF5b2ozX2ZfTk5QMzNmck1FZnVCNm9LN0dCTEc1eDJfTVdVRGdwaGtoYXhXb2IwNGFDSFc5LWZJd01hYXRrckRRVWxBSHpzNlJVbi1telFTdnNkbVh1N2xYZzJFXzkwVWFxcURJVmdKT21VcXhUbnpXTUhmaGR4WnhKcGxSSHBudGpGNE1leE1IWXVDVEFuVzJDc0lwTnJVMWU0Y2daVkJXaEFCcEt5bUN1TkVxUkpaTXpmbEdZRTNrOU0wVG1uaVlxbkkzQ2FucmVkVFJOeU41RkxzZ1hB?oc=5",
+   "date": "2026-10-12T08:06:49+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Données chiffrées de l’archéologie préventive &nbsp;&nbsp; Ministère de la Culture",
+   "doi": null,
+   "first_seen": "2026-10-12T20:18:50+00:00",
    "alt": null
   },
   {
