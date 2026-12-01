@@ -1,12 +1,34 @@
 {
- "generated_at": "2026-12-01T00:07:22+00:00",
+ "generated_at": "2026-12-01T07:43:30+00:00",
  "counts": {
   "total": 3298,
   "journal": 1112,
   "media": 2186,
-  "new_this_run": 82
+  "new_this_run": 70
  },
  "items": [
+  {
+   "title": "Daily Quiz: 1 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-01T07:00:12+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "French Runners Detained for Allegedly Trespassing Historical Chilean Site",
+   "link": "https://www.nytimes.com/video/world/americas/100000011315576/chile-france-atacama-giant-preservation.html",
+   "date": "2026-12-01T03:01:27+00:00",
+   "source": "New York Times — Archaeology",
+   "kind": "media",
+   "abstract": "Fourteen runners were detained for allegedly trespassing onto the Atacama Giant in Chile. Officials have launched an investigation to inspect for any damage.",
+   "doi": null,
+   "first_seen": "2026-12-01T00:07:22+00:00",
+   "alt": null
+  },
   {
    "title": "Politeness and solidarity among ordinary people in ancient Egyptian society",
    "link": "https://phys.org/news/2026-11-politeness-solidarity-ordinary-people-ancient.html",
@@ -25,17 +47,6 @@
    "source": "Phys.org — Archéologie & fossiles",
    "kind": "media",
    "abstract": "In a recent study published in the Proceedings of the National Academy of Sciences, archaeologists offer the first global look at fishing for tuna and billfish spanning thousands of years. Bones, artwork and historical records of these two groups of predatory fish can tell us about the way people once interacted with them, which helps scientists better understand the health of their populations today.",
-   "doi": null,
-   "first_seen": "2026-12-01T00:07:22+00:00",
-   "alt": null
-  },
-  {
-   "title": "French Runners Detained for Allegedly Trespassing Historical Chilean Site",
-   "link": "https://www.nytimes.com/video/world/americas/100000011315576/chile-france-atacama-giant-preservation.html",
-   "date": "2026-11-30T21:02:24+00:00",
-   "source": "New York Times — Archaeology",
-   "kind": "media",
-   "abstract": "Fourteen runners were detained for allegedly trespassing onto the Atacama Giant in Chile. Officials have launched an investigation to inspect for any damage.",
    "doi": null,
    "first_seen": "2026-12-01T00:07:22+00:00",
    "alt": null
@@ -310,17 +321,6 @@
    "abstract": "Deux vaccins expérimentaux vont être testés dans l'est de la RDC où se trouve l'épicentre de l'épidémie d'Ebola qui sévit depuis le mois de mai. En priorité, ces essais cibleront les cas contacts et les personnes à haut risque d'infection.",
    "doi": null,
    "first_seen": "2026-11-30T17:01:30+00:00",
-   "alt": null
-  },
-  {
-   "title": "Daily Quiz: 30 November",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-11-30T07:00:08+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   },
   {
@@ -2374,7 +2374,7 @@
   {
    "title": "This Danish Man Was a Rare Witness to the Agricultural Revolution",
    "link": "https://www.nytimes.com/2026/11/24/science/rodhals-man-neolithic-farming-witness.html",
-   "date": "2026-11-24T17:31:15+00:00",
+   "date": "2026-11-24T17:31:16+00:00",
    "source": "New York Times — Archaeology",
    "kind": "media",
    "abstract": "Excavated in 1956, “Rodhals Man” lived — and ate — at the cusp of one of the biggest shifts in human history, a new study says.",
