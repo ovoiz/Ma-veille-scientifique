@@ -1,12 +1,144 @@
 {
- "generated_at": "2026-12-02T09:04:32+00:00",
+ "generated_at": "2026-12-02T14:26:51+00:00",
  "counts": {
-  "total": 3412,
+  "total": 3423,
   "journal": 1198,
-  "media": 2214,
-  "new_this_run": 40
+  "media": 2225,
+  "new_this_run": 49
  },
  "items": [
+  {
+   "title": "Ancient Egyptians used politeness as a strategy, tomb captions show",
+   "link": "https://archaeologymag.com/2026/12/ancient-egyptians-used-politeness-as-a-strategy/",
+   "date": "2026-12-02T13:56:57+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Were ancient Egyptians polite because they had to be, or because good manners paid off? A new book from the publisher Brill takes on this question by studying how people addressed each other in texts across 2,000 years. The volume, titled (Im)politeness in Ancient Egypt, was edited by Aurore Motte, an Egyptology researcher at the [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "La Carte de France de Cassini : une encyclopédie du territoire",
+   "link": "https://www.sciencesetavenir.fr/decouvrir/exposition-la-carte-de-france-de-cassini-une-epopee-technologique-et-politique_196636?xtor=RSS-27",
+   "date": "2026-12-02T13:35:35+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Onze mètres sur douze et plus de soixante-dix ans de travail : la carte de Cassini est un monument de la cartographie. Les Archives nationales lui consacrent une exposition qui en raconte la fabrication, les enjeux de pouvoir et la postérité.",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Westfield transforme ses visiteurs en données commerciales",
+   "link": "https://www.sciencesetavenir.fr/high-tech/westfield-veut-exploiter-les-images-de-videosurveillance-pour-mieux-monetiser-ses-centres-commerciaux_196633?xtor=RSS-12",
+   "date": "2026-12-02T13:32:31+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Westfield, exploitant de centres commerciaux en Europe et aux États-Unis, veut transformer ses images de vidéosurveillance en mine d’or commerciale. Grâce à l’IA, le groupe entend analyser les comportements de ses visiteurs pour mieux valoriser ses emplacements et augmenter les loyers.",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Au Mexique, la cité maya de Calakmul se classe en tête des meilleurs sites archéologiques du monde - Finestre sull'Arte",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlmaVN4UGJIUWJDcGJjN1JjVnkyT09XX3pIYmNFV3FQN2VvWk1rcTcyTEkzSHJ0X0Q5VHhXSWVfTGxyVndEUnY4WUJoVmJwNVdwcnpyM1FEaFJaTzZYRW0ycGJXYkVuNzRiVnpPUzNEa1hFd1Rac1JQMlZiVFBYZnRKU2RNdkdQSFVSeVU0SVlpOTB6eUR2ZzBlTlVOV3h4aS1BMlpIcGcwdmJjMTRMTXk3N3F0YTJLUEl5V1NWWnRmTWkzRkhkdS1QcmVPSldIWm1MOFdBUzJHcGtWamRF?oc=5",
+   "date": "2026-12-02T13:29:50+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Au Mexique, la cité maya de Calakmul se classe en tête des meilleurs sites archéologiques du monde &nbsp;&nbsp; Finestre sull'Arte",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "BESANÇON : Journées régionales de l’archéologie 2026 - Creusot Infos",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMGVHWDRPcEhxMjZBXy14ZU1ROVJpdW8waUwxRjFrRlB3LVJsbmZGZTdIU3lSUklLM2pGdEYyVV9obUF0aW9uQWduMksyOVJESUhvSGEtUDI4MmxHRUkxX3I3SWtCbC16LVBZVjB3aFNadzVnWm5vNF9oZ3c2UmdJdXJPQWt3dG5CT2ZwUDR2UmtwOVlvbE9lcFBWWm02SjJqTXBkbmdpcm1USi1xZk1GTDkxWDZ1ajNEcTJGSWVWUGZ2bUpmMXJsOWYzQnVUNmhhZEZVUW1zMUxrTmxZU0pRcWZGQQ?oc=5",
+   "date": "2026-12-02T12:26:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "BESANÇON : Journées régionales de l’archéologie 2026 &nbsp;&nbsp; Creusot Infos",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie galactique, moisson de planètes et trous noirs dormants : les mille et une richesses dénichées par le télescope Gaia - Le Figaro",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTEpMOURIdUtQRl8zdVhvVEpaSGxSME1laGF5cHdoU2tBZk1EYTBHZkJSYUV1MDdSbndCMkg4QUNCQVluUnB3cWNhNlI3OEhYX0NMNlJRNmtaS0N1WURGZkFDWm1Xb0JZUXpTMzVKMjZfY0pONzVPZndZTTFuY3pPNW1WaWVMYkRIUEJ6UGZYSEFES1NDNnVReHlsTFVBNDA3ZUhudExrWVRSS1FxSk9LbXZiXzgtZzZ5cTc3WUNybUViaTBqd2RjNzdSZDYtSWdwbGxxUlZpZV9ySjdkQ29kSVNQZER6VzMwWHhjd0ZfWEpuVUFjX3hoWWx5MA?oc=5",
+   "date": "2026-12-02T11:31:37+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie galactique, moisson de planètes et trous noirs dormants : les mille et une richesses dénichées par le télescope Gaia &nbsp;&nbsp; Le Figaro",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "\"She was a better ruler than any before or after her\": here's why this Chinese empress is my history hero",
+   "link": "https://www.historyextra.com/membership/she-was-a-better-ruler-than-any-before-or-after-her-heres-why-this-chinese-empress-is-my-history-hero/",
+   "date": "2026-12-02T11:30:31+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Bestselling author Jung Chang chooses Empress Dowager Cixi (1835–1908) as her history hero In profile Empress Dowager Cixi was a Manchu noblewoman of the Yehe Nara clan, born with the name Xingzhen. A concubine of the Xianfeng Emperor, she gave birth to his son but, after the emperor’s death in 1861, helped oust the regents he appointed. Cixi controlled the government of the late Qing dynasty for most of the years that followed, until her death more than four decades later. During that time, she initially supported the insurgents during the Boxer Rebellion (1899–1901). When did you first hear of Empress Dowager Cixi? When I was growing up in China. She was portrayed as a national villain by both the communists and Chiang Kai-Shek’s nationalist government. They accused her of being cruel and backward, and blamed her for what they called the ‘Century of Humiliation’. I later discovered that that was a travesty of the truth. What kind of woman was Cixi? She was a product of the medieval society into which she was born, but had a brilliant mind and was able to see that modernity and engagement with the west could benefit China. While writing Wild Swans, I discovered that, in the early …",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Voici pourquoi un simple rhume peut déclencher une crise d’asthme",
+   "link": "https://www.sciencesetavenir.fr/sante/voici-pourquoi-un-simple-rhume-peut-declencher-une-crise-d-asthme_196637?xtor=RSS-16",
+   "date": "2026-12-02T10:33:16+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Les infections responsables du rhume entraînent une réponse inflammatoire spécifique aux personnes avec asthme. En la bloquant, il serait possible d'éviter les crises causées par les rhumes.",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Jensen Huang reconnaît le détournement de puces Nvidia vers la Chine, selon un élu",
+   "link": "https://www.sciencesetavenir.fr/politique/puces-detournees-vers-la-chine-don-a-trump-les-revelations-de-l-audition-du-patron-de-nvidia_196641",
+   "date": "2026-12-02T10:10:27+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Au terme de près de douze heures d'audition à huis clos au Congrès américain, le patron de Nvidia, Jensen Huang, aurait reconnu sous serment le détournement de puces électroniques vers la Chine. Un don de 25 millions de dollars à l'administration Trump suscite également des interrogations.",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Denisova : ces quatre dents découvertes en Chine compliquent encore l'histoire des différentes espèces humaines - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVXpYWlRUQ0R0Q2VUTWEwRHN1MFlaWVVkb3p2YVFyS3NmMHVpX3h4YmNpZ1B3VmlFdThtOTQtZzJyXy00SUpEbS1zcnVYQTBTcDBtV3I4ZFI3WVl1TFdCdUdqdVE5RTVNR2U4STU1amszSWxabkU1aFNHSERnX0hsaV9aWXRjU2U4QXZJenBLWFNsczVvS2lFTkJiMW4zLUw0YS1MWlZwektXWWlXY2JIMmFBeGNqbFRaalhGVDJEY3Z5T3A5SEdqRHF0ZE1zV3pwWFA5ekdxb256T1pfUGdDdDc3WDRoRVNYYzM4T0JJdER3WmxwYkFaMUtXWkF0emM?oc=5",
+   "date": "2026-12-02T10:00:24+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Denisova : ces quatre dents découvertes en Chine compliquent encore l'histoire des différentes espèces humaines &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Do the Illuminati secretly rule the world?",
+   "link": "https://www.historyextra.com/membership/do-the-illuminati-secretly-rule-the-world/",
+   "date": "2026-12-02T09:02:01+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Historian Michael Taylor considers why millions of people believe an 18th-century secret society have been directing world events for the past 200 years Founded as a secret society in late 18th-century Germany, the Illuminati lasted only a few years before they were suppressed by the authorities. So why do millions of people believe that they have spent the past two centuries directing global events, from wars and elections to the rise of Taylor Swift? That’s a question historian Michael Taylor sets out to answer in his new history of the Illuminati conspiracy theory, and in this episode he shares his findings with Rob Attar.",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "History puzzles advent calendar: 2 December",
+   "link": "https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-2-december/",
+   "date": "2026-12-02T09:00:15+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "It's day two of our advent calendar of history puzzles… View Riddle on the source website",
+   "doi": null,
+   "first_seen": "2026-12-02T14:26:51+00:00",
+   "alt": null
+  },
   {
    "title": "Toulon. La Lune de Louis XIV, l’archéologie à 90 mètres sous la mer - Unidivers",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ndmFPck5RbDhNeWliVnhNUHFWbXZKUXQwR2V4SVRoakQwa1BTUjUzZnhGTWtWdTlpd3JYNVJwZVdOOFA1cGxtRm14VGZ4Vkdva0pMcw?oc=5",
@@ -46871,17 +47003,6 @@
     "url": "",
     "checked_at": "2026-10-09T21:41:40+00:00"
    }
-  },
-  {
-   "title": "518-million-year-old creature reveals the origins of spider fangs",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260803080906.htm",
-   "date": "2026-08-04T13:18:10+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "A tiny 518-million-year-old sea creature has revealed the earliest known evidence of the structures that eventually became spiders’ fangs. Hidden inside the fossil were pincerlike limbs and preserved soft tissues that help explain how the ancestors of spiders and scorpions evolved into formidable hunters.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
   }
  ]
 }
