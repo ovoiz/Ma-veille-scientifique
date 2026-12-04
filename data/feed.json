@@ -1,21 +1,414 @@
 {
- "generated_at": "2026-12-04T06:01:12+00:00",
+ "generated_at": "2026-12-04T19:44:31+00:00",
  "counts": {
-  "total": 3478,
-  "journal": 1196,
-  "media": 2282,
-  "new_this_run": 77
+  "total": 3512,
+  "journal": 1197,
+  "media": 2315,
+  "new_this_run": 73
  },
  "items": [
   {
-   "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+   "title": "Glaze recipe and melt formation in early Chinese high-temperature glazes: From proto-porcelain to celadon",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002785?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Xueqi Zhou, Thilo Rehren, Hongshu Lyu, Junming Wu, Zelin Yang, Jianming Zheng, Xingshan Lei, Zhefeng Yang, Huida Li, Xiaoyu Ying, Jianfeng Cui",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Comment cette coupe romaine s'est-elle retrouvée dans la tombe d'un habitant des steppes mongoles il y a 2 000 ans ? - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVjhpVk9mQTNQNjlPYzNWeHJCVUt2cExoRWxoa200Q0ZJdm8wM3NBWU1XNnNpTE12Q3hxWlpwRjZLWkNBcGlKUlpacklKZkJ2a0psOHE5RHZSWDRsOE1jT0txenFSVk5sRjJwMGc0VS1udzZ0X3JNa2xhdlplTHRWYklpbEJUbWVzS1BRLVJpVERxTV9JWFJkNFJUS3hZRGhpZndkdk8yS1YyZ0d1T3pvUFFTcThhdDZHWjdyY3lQR3V1WHZTYnpMSFlxb1JDcUhhQS12b1JCU2NCa2tjUmhYc0drWl9jUkR6SE96a29NS0JBOVl2TjlxT0V6bmdCaFJfc21CZQ?oc=5",
+   "date": "2026-12-04T19:00:18+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Comment cette coupe romaine s'est-elle retrouvée dans la tombe d'un habitant des steppes mongoles il y a 2 000 ans ? &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "En Chine, 3 sites miniers pourraient expliquer l'origine du mercure du tombeau du premier empereur - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQm9wd1ppQ3Q4bWxBZVB3dVVUOU0yQnJTMUMzb3d3b2ZpVzFVaFBENlZmdlBNUllKRS1BTDlsRE1IREJfeE9LU19yNWJUU1hBdTZxMEh4ZU5YU2xsb0J6ekxuUVNCV1hDNEgwS2JtTUUzYXFmM3k2WV9yZlVOb1JSb0ZXOHVLZmRmajZRenZSVkY1RUxGaDBCdENwS0UwNU5tVmUteDZtZjM3LU5VbVRROFlHcGJTeW10MDZWbzFtYVVSVzNvT1BoTWE4NUxaVHNBczJ5WnB2czlOa29mdGZXMTlINlplU3BPcEhia3RkZGduekc3Tnc?oc=5",
+   "date": "2026-12-04T18:00:06+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En Chine, 3 sites miniers pourraient expliquer l'origine du mercure du tombeau du premier empereur &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Dunkerque : Un livre sur les 40 ans du Golf de Dunkerque vient de sortir - Delta FM",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2hSVXB2VEl6QzN6RjF4ZUhCUkxDVkczbXpsLXBoOXZkTnNEN0JHb2czTW9NMzdpYk9mMGxiQ2o3QWd3Zk9wcEpfQVlRaTRzdGRZd3pfVDZBM09CaVRyVzNmVWV4QnlOeWY1RmRhTzlLZGs4WFVpczEyOUZDVTNaSWp0ZV9EZkVTRW1mb3NId0xaUUhWMWpibQ?oc=5",
+   "date": "2026-12-04T17:41:14+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Dunkerque : Un livre sur les 40 ans du Golf de Dunkerque vient de sortir &nbsp;&nbsp; Delta FM",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Egyptian king’s hidden burial chamber found after 190 years",
+   "link": "https://archaeologymag.com/2026/12/egyptian-king-sahura-hidden-burial-chamber/",
+   "date": "2026-12-04T17:27:20+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "For almost two centuries, scholars believed they knew where King Sahura lay buried. They were off by about nine meters. Egyptologist Mohamed Ismail Khaled directs the Abusir Project in Egypt. He reports in the Journal of Egyptian Archaeology the central room of Sahura&#8217;s pyramid wasn&#8217;t a tomb at all. The room was an antechamber. The [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Oubliée dans un musée, une feuille de plomb a révélé une malédiction vieille de 2 100 ans contre un juge romain - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSXpTQWlKdExaakhXTUVvaldXVHdaeGV6U2tEVnQ5NG4xaTRxY2lGaUFnX3hCRGdnTWZ3QkxDanhQMC1nUW0tT2hjSjZ5U1oxOElSZkRYWG5UNUQ4dFB1LTBiT3VoSk1jLV90RC1NSjdEWGlrTDNFd3pCd1k2bkxFSlQyVE5oMW1RbFlXSXdtc25mMzZZQXNER2pTcUtCcVY1aGJlZ1ZIa01pVGtpaFNQb214Z3hXUmhrbGxVUF82dDdkZ2w5ekxQUl9uV2g2SHRTdHRIT1p3bHFpUFFIVFh3QnZmekJyckhrM0lScVhvVUNzUFJFMDc2bU54ZDhQVHJ1eXc?oc=5",
+   "date": "2026-12-04T17:20:05+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Oubliée dans un musée, une feuille de plomb a révélé une malédiction vieille de 2 100 ans contre un juge romain &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Wallabies may be among the first animals humans carried across the sea 42,000 years ago",
+   "link": "https://phys.org/news/2026-12-wallabies-animals-humans-sea-years.html",
+   "date": "2026-12-04T17:13:56+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "An international research team led by The Australian National University (ANU) has uncovered evidence that humans deliberately transported live wallabies across more than 100 kilometers (62 miles) of open ocean around 42,000 years ago.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Au Guatemala, la découverte de deux tombes royales “pourrait récrire l’histoire maya” - Courrier international",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaVZtMFQyRDN2S1ZYUW1peVo3WXFQWHp1QlVIYklIaEFPdzN4ZlhHYk1aUkhZWGxnM2RvRm10bU5Gcl9iYU83Y1dLLXc1S1F2eGR2VkVRV2RoTXdsajIxU003VFpqU0RDVGJxX1gxSG4wcW1IS3Utb2g5a3JYQWRwcFlYelFjT0VzQklNY2lOVVIxSXVoV3B0T3hCX1FKSFBSUkFHU01XT25VX2VFMHlZTUpNaEVBMjJzRHNzRFh2NUxRSF9nODFNMWJSR3FuaW5NUDM3V05PbTF3ZkdkODZOdQ?oc=5",
+   "date": "2026-12-04T16:59:18+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Au Guatemala, la découverte de deux tombes royales “pourrait récrire l’histoire maya” &nbsp;&nbsp; Courrier international",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Ireland’s Bronze Age Gold: Collars, Discs and the Goldsmiths Who Made Them",
+   "link": "https://popular-archaeology.com/article/irelands-bronze-age-gold-collars-discs-and-the-goldsmiths-who-made-them/",
+   "date": "2026-12-04T16:47:04+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "For over a thousand years, goldsmiths in Bronze Age Ireland made discs, crescents, torcs and collars. They left no names, only their work and the methods it records. Beaten Thin: Discs and Lunulae Mary Cahill, who curated the National Museum of Ireland&#8217;s Bronze Age collection, dates the first phase of Irish goldworking to between 2200 ... Read more &#187;",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "En 2020, une Britannique de 11 ans et son père ont découvert les restes d’un reptile marin qui aurait mesuré jusqu'à 26 mètres - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNamZKX1otV0FMaUVtclJ4UC1BTVhSLWxGdEJULWhndjlSVk1WRHZDaWtPY1A2c0FRekREbm1QMUFka3Rwb3EyYVowaVpUOF9yeFc4d1h4U2lLeWlsMzFWdWhpT1pkaVZleFF2RUhUTzJRenBHY1J2SHZqZWZlWWJzUGd6TzJXSF94Vjg3V3pQRVZ2NlVSTHg0bjJVNFI0MHVUYWRVLUVnN3FDMFdjREZXTDBZMnhPOEJDMU9fWnFDRmdycERVbWxxNzNmY2FsRkFxRzJGLUNxbWNrNVQ3Wnp0SVRUeGIzRlBnWW5PaFpwRHVGeHZvUVFEOFBSZWtDTjFqNXA2UWFpQTJ4TGVNeE9lMzlDYw?oc=5",
+   "date": "2026-12-04T16:20:10+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 2020, une Britannique de 11 ans et son père ont découvert les restes d’un reptile marin qui aurait mesuré jusqu'à 26 mètres &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Vieillissement : la mémoire décline de moins en moins vite",
+   "link": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
+   "date": "2026-12-04T16:12:15+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Humans rank 2nd of 31 episodes for speed of biosphere loss",
+   "link": "https://www.anthropology.net/p/humans-rank-2nd-of-31-episodes-for",
+   "date": "2026-12-04T16:12:08+00:00",
+   "source": "Anthropology.net",
+   "kind": "media",
+   "abstract": "A Royal Society B synthesis ranks today&#8217;s losses second in speed only to the K&#8211;Pg asteroid impact. Its claim of record gains rests on thin arithmetic. At the end of the Permian, about 252 million years ago, roughly 95% of species disappeared. A new paper 1 that ranks biosphere loss (declines in species, genera, biomass and productivity) across Earth history converts that toll into about 15 extinctions per million species-years, the number of species you would expect to lose each year from a pool of a million. The same paper cites a current rate above 100. In its first figure, the Permian&#8211;Triassic mass extinction (PTME) therefore sits closer to the safe planetary boundary of 10 than we do. The planetary boundaries framework reveals that humans are pushing the Earth System beyond the safe limits of its recent past. Credit: Proceedings of the Royal Society B: Biological Sciences (2026). DOI: 10.1098/rspb.2026.1941 Most people following this subject hold two ideas at once. One is that we are living through a sixth mass extinction, a claim debated in papers the authors cite by A. D. Barnosky and colleagues (2011) 2 and R. H. Cowie and colleagues (2022). 3 The other is …",
+   "doi": "10.1098/rspb.2026.1941",
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-04T19:44:31+00:00"
+   }
+  },
+  {
+   "title": "En 2019, des fossiles oubliés dans un tiroir de musée ont révélé un prédateur plus grand qu'un lion : il vivait il y a 22 millions d'années - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNeWR6RDFXcm1aZWtndEl3emRTMW9UWUtmRUpFaHNjR2VGQi1hajBqQkozb25JaW9FRzVzTXFVQWo0czgtN1pFODZqUnJUOGhqaDI0a21fejVuVVZQZXRNamRkbGhXRHpweXVvaklmYnVxZDkxQVZGNDR4bEtsTnV2LVJuN0poQlZHSXQ2ZVpRckJ2Y1VxLThyQU5rSWd1SHZ0TEtqc2I3VTBVU1pBZlBQVk9Nb0t3NUxwWXZpd1Y0NFQwM0ZxZFFrN3JiMzFNUl84WVgtcDkxRlEyNjF6VV9rbmh3Vzd1UDRIVC1ja0x0SWsyZ0lnNW1lUWdTcW9wQmlDdlIzZ2lEV0RObGJlTnE5RDV3bDA1ZjFPSXlGVWZqY1A4dw?oc=5",
+   "date": "2026-12-04T16:00:26+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 2019, des fossiles oubliés dans un tiroir de musée ont révélé un prédateur plus grand qu'un lion : il vivait il y a 22 millions d'années &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "1,000-year-old “magic bowls” found in Ramla carry an Arabic word for protection",
+   "link": "https://archaeologymag.com/2026/12/1000-year-old-magic-bowls-found-in-ramla/",
+   "date": "2026-12-04T15:20:14+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Archaeologists digging in Ramla, Israel, have found two nearly intact clay bowls about 1,000 years old, each painted inside with the Arabic word (ḥawṭ), meaning &#8220;protection.&#8221; The excavators say they are the first ceramic incantation bowls recovered from a scientific excavation in the country. Nearly all other known examples, whether written in Arabic or Aramaic, [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "L’un des plus grands mystères de l’archéologie sur le point d’être résolu ? Une découverte majeure après près de 20 ans de fouilles - RTL Info",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcko4M0IwYlBLUEs2VWMwRmV5Y1FRN3AtVmJfbi1xMG1EWmtvVUo0Y1A5U3dXTm1nRkJSY1Znc1I3eGYxSlpXeDlZREVHLTZYSlNxOENKTW1TUy15eXZJNm9CUFdDVVZtRWpUaFN2TGIyRGhiSGVSNUZOTERXSjUzbEN4ajlXZVFsY2dBMzF5WlNnUng2VkFnNWwtcks2U2NRZmZlbHBmTUxKQVU4TWRJV3I2a2FyLU1CcGRwWFQ3dnBFMVhGV2ZlNldQVENza1FiYVFWZWwzTnRPbURC?oc=5",
+   "date": "2026-12-04T15:17:48+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "L’un des plus grands mystères de l’archéologie sur le point d’être résolu ? Une découverte majeure après près de 20 ans de fouilles &nbsp;&nbsp; RTL Info",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "El Niño : un épisode historique qui place la planète en territoire inconnu",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/el-nino-est-le-plus-puissant-jamais-observe-selon-l-onu_196679?xtor=RSS-15",
+   "date": "2026-12-04T15:02:41+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "L’épisode El Niño en cours atteint une intensité sans précédent, au point de dépasser les limites des échelles de suivi météorologique. Qualifié de plus puissant jamais observé par l’ONU, ce phénomène climatique pourrait se prolonger jusqu’en mai 2027.&nbsp;",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Meet medieval England’s worst enemy – and no, it isn’t William the Conqueror",
+   "link": "https://www.historyextra.com/membership/meet-medieval-englands-worst-enemy-and-no-it-isnt-william-the-conqueror/",
+   "date": "2026-12-04T15:00:14+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Aggressive land-grabs, devious familial manipulation, pitched battle: one medieval French king used every weapon in his arsenal to taunt and torment England’s Plantagenet monarchs. Catherine Hanley introduces Philip II ‘Augustus’ The sound of axe blows rang out across the countryside in the shimmering summer heat. The tree being felled on that hot August day in 1188 was an ancient elm that stood on the border between Normandy and the French royal demesne, one that had long marked the traditional meeting place of kings and dukes. But it had borne witness to its last such tryst. The axes’ blades ripped into it, and the venerable tree fell. The latest encounter here between those neighbouring powers had been a fractious negotiation between Philip, the young king of France, and his vassal Henry, Duke of Normandy – who also happened to be king of England, known to us today as Henry II. Border disputes had recently erupted, and land had been seized on both sides of the frontier. The talks had been arranged in an attempt to agree on whether the captured territories should be swapped back or the status quo retained. Henry, supremely overconfident, declared that he would keep his gains whil…",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Actualité | Cigéo : un chantier archéologique hors norme entre la Meuse et la Haute-Marne - Inrap",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNmg1d0JMaE5MZFRicUhiRU5TU2lWTVV1MlcxdGRvMmRmR2tKVDc0RlFwVEYxT19NM3VhWmI5aGkxYjFmT1VCaUp4aUJJSHJnVHlxUXJ3b2lUTWFVRlNvaEZmT3BUV29SSEtkQ041Wkh3VGdGTGF6YkJIa0lIeXN3UTBSRG54OXpfM2F3RjFfOEdoV3ZhSmVfNERzVThmZDhrcjdxNQ?oc=5",
+   "date": "2026-12-04T14:50:42+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Actualité | Cigéo : un chantier archéologique hors norme entre la Meuse et la Haute-Marne &nbsp;&nbsp; Inrap",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Près du célèbre navire funéraire anglais, des archéologues ont identifié l'empreinte fantomatique d'un corps disparu dans le sable - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNU3lrMGltQmdET085dHBOTGI4S3lqRGVuNHdlQ0RKMnBHNnd5eWg3Y001c2FLVGVrZWVnNWVoS2xYckFVWmc1aWUxMjk1XzgzcWF2emYxWUNFQ2hCQmZpc0QxT0tTbDFkTm5CMDlWejBRUHo4VWdYLVZEcHdzQUxSU09hU0dMMFV6cTFrWWFVQzlKdmhiY0ZiUWs4T09XOWs5MzEzYmU3Q0h2a2l0ODRHVzNVUjFjem1lMVFXSmE0blA3c1lSN1pLT1E5aENNLXAxWUN2YWc0dlcxSllPanNKRUxhYk1LY2t5UWJGZldrQXBJa000S2RldXBQM2Z2aXQyMkNHWWtpbW1uTHZ0RVVIZVlheUtGaGNs?oc=5",
+   "date": "2026-12-04T13:00:42+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Près du célèbre navire funéraire anglais, des archéologues ont identifié l'empreinte fantomatique d'un corps disparu dans le sable &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
    "link": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-   "date": "2026-12-04T05:01:07+00:00",
+   "date": "2026-12-04T12:50:15+00:00",
    "source": "New York Times — Archaeology",
    "kind": "media",
    "abstract": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
    "doi": null,
    "first_seen": "2026-12-04T06:01:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "42,000-year-old wallaby remains reveal the earliest known animal transport by humans at sea",
+   "link": "https://archaeologymag.com/2026/12/42000-year-old-wallaby-remains-earliest-transport/",
+   "date": "2026-12-04T12:13:21+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "People carried live wallabies across more than 100 kilometers of open ocean about 42,000 years ago, according to a study in Science led by The Australian National University. The find pushes back the earliest known sea transport of animals by about 20,000 years. The evidence comes from Elivavan rock shelter on Fordata Island, part of [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Sur le chantier d’un futur centre culturel, les archéologues ont trouvé un caractère d’imprimerie gravé d’un « h » italique qui pourrait venir de l’une des premières imprimeries d’Estonie - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQU25mMmNrbGtwOFNTaUVMUkp6U2Z2blNiVTNFV1A4aVV0d2YtRndWV2dZNWl5RjZ3ZWwtWDRmUVZtbzkxT3JBLUNVMnlCMkJCWUlydGVac0RsRGZ4SktyTGdwQ2xnaEZXSTlwMkljSnhsUkRlVGx3X21XWi02MEF5QkdfaFZ4Umc0U0ZPUlNzTDZuRjZURXg2S0lfcGlqYUgyZktwdEFMbkFmUnUwWXI2UmJkclJBVUFEVnhFUlBTdmtvSGUwbWJfS2tyYkVITHh6Sl8tbXZJckFueVNYRkhSbVZWMmJDM0FiLXdKdF9uUXM4b3BxTFpqSmZDYWNlUGtSaWQ2S2hUUmQ2dkNVY2VEQ0ZaU1pOdnRHN1JSNlhkaUtCSG82TS16ejNqM0YtanBRUmZVNzl3?oc=5",
+   "date": "2026-12-04T12:00:57+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Sur le chantier d’un futur centre culturel, les archéologues ont trouvé un caractère d’imprimerie gravé d’un « h » italique qui pourrait venir de l’une des premières imprimeries d’Estonie &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Britain's lost medieval beasts",
+   "link": "https://www.historyextra.com/membership/britains-lost-medieval-beasts/",
+   "date": "2026-12-04T11:41:30+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "What can beavers, wolves, great auks and whales reveal about the Britain that came before us? Lee Raye explores the myths, memories and real histories of the species we have lost Britain was once home to wildflowers and wildlife that have since vanished from its landscapes – from darnel and great auks to wolves, cranes and enormous whales. Speaking to Emily Briffett, Lee Raye explores the stories told about its lost species, how they shaped Britain’s cultural imagination, and what these tales can tell us about changing attitudes to nature.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Pourquoi ces algues renoncent-elles à la reproduction sexuée ?",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/plantes-et-vegetaux/des-algues-capables-de-d-alterner-entre-reproduction-sexuee-et-asexuee-en-fonction-des-partenaires-presents_196685?xtor=RSS-15",
+   "date": "2026-12-04T11:15:38+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Chez la laminaire, une algue brune côtière, la présence de partenaires oriente le mode de reproduction. Lorsque ceux-ci viennent à manquer, la voie asexuée sert de solution de secours.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Le bitcoin chute lourdement après un avertissement d'OpenAI et Google",
+   "link": "https://www.sciencesetavenir.fr/high-tech/l-alerte-sur-le-chiffrement-quantique-fait-trembler-le-marche-des-cryptomonnaies_196677?xtor=RSS-12",
+   "date": "2026-12-04T11:07:17+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "La perspective d'une menace quantique sur la sécurité des cryptomonnaies ravive les inquiétudes des investisseurs. Après un avertissement lancé par plusieurs géants de la tech sur la nécessité d'adopter de nouveaux standards de chiffrement, le bitcoin chute de plus de 10 %, entraînant l'ensemble du marché dans sa dégringolade.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Sur le chantier de la ligne 2 du tramway à La Riche, que disent les trouvailles faites lors des fouilles archéologiques ? - lanouvellerepublique.fr",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxORmppanNKcTZrZnhOQkE1WVlQbk9yaFlQcl9hb0l6Q1ZCdGkwQmhwaENrMzFHcUxLNlRiOTFLdGpDdDVyUldlWDhKRWZSS2lNdExfMGtscWpFSTl0ZVNOd3N1UjcxbUZhV2k5YXBqYW9xbXI2OVRZN0ZaZ2cxc0dCd3lSd25OYzgtejh2LUNWUnZuWjNsdXBndmNfbE1tLTJ6VTU5STNRZzBaREkwclFXU0hqN2ZDX3d4dWJDZFM4clRxUVI0bmRSYnAxdVMtUDBLZFdROVZnRVhEazY3UFhNVDRYRlNVcUNuaFdXa2M0VnlHc29LNkx2bm9oNEpzN25fWkEzLVc4R3ZKX1lBNGRvZjgtUUFwck9Kano5N1doRHZld0U?oc=5",
+   "date": "2026-12-04T10:44:23+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Sur le chantier de la ligne 2 du tramway à La Riche, que disent les trouvailles faites lors des fouilles archéologiques ? &nbsp;&nbsp; lanouvellerepublique.fr",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Le virus du Nil gagne toute la France",
+   "link": "https://www.sciencesetavenir.fr/sante/virus-du-nil-occidental-une-annee-2026-largement-record-en-france_196656?xtor=RSS-16",
+   "date": "2026-12-04T09:45:32+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Avec 237 cas recensés en 2026, près de quatre fois plus qu'en 2025, le virus du Nil occidental bat tous les records en France. Désormais présent dans toutes les régions, il progresse notamment sous l'effet du réchauffement climatique.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Le film \"Épaves de guerre dans le Parc marin du Golfe du Lion\" triomphe au Festival du film archéologique sous-marin de Collioure-Port-Vendres - L'Indépendant",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOU3ZPeTZwc051WkZvWFpLbmZIS0hfR1FqYnp5c3FiRGg4di1kZEJDMm1TbldVenAweXBLWklndjJvLU16ci1LcElNNkQydW5jZ0ZHUHlVN0s3TjhIVHZwN1dUUjVoV1hEMmQ2eWJhZk10bi14TWh4QXJ1dE5rLUxKM1RGb08zNXpIb0ZkSGNFbmJPYW1UeldOb2l4aWtMUEM3aVRweGc0VlU0ZVA1XzM0UVplYm1EdWktMzlLNXE0WUxPQWhua3lmVFpOWF9GQXhqb181SFVQOFVNcnFkTERzMVlUNmV4WElxRlJyY2h6X0k5eXowek41RUE4amozaUppRm5WaXVha1d2Y0VkQThTVFd0WWR6OUNpb3BwYw?oc=5",
+   "date": "2026-12-04T09:40:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Le film \"Épaves de guerre dans le Parc marin du Golfe du Lion\" triomphe au Festival du film archéologique sous-marin de Collioure-Port-Vendres &nbsp;&nbsp; L'Indépendant",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Chili : le Géant de Tarapacá, un trésor archéologique au cœur du désert d’Atacama - EchoTechno.fr",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWnlzT0dzUlFWekRsdjlxbnZpQkJoU1lDLU9BUWZlRjdYaU9iOHNuckdYZ1E0YkRIQVoyanByWnllcUxGSUh0Qktoa1lDaWFpZGlZQUZLaHJFekZCQjFPNnZTUmpUV3ZTWldSeV9WUHlLdUo0Y181eFhFcF9IUHJOenpHa0lJWUZwNWtHd2hOXy12RWVPZGZmcC16UmtVc0NWZFhXclE1RHZHSlQtSEhMOWFR?oc=5",
+   "date": "2026-12-04T09:26:50+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Chili : le Géant de Tarapacá, un trésor archéologique au cœur du désert d’Atacama &nbsp;&nbsp; EchoTechno.fr",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "History crossword: 27 November",
+   "link": "https://www.historyextra.com/membership/history-crossword-27-november/",
+   "date": "2026-12-04T08:31:32+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Can you solve our history crossword of the week?",
+   "link": "https://www.historyextra.com/period/general-history/crossword/",
+   "date": "2026-12-04T08:30:20+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "",
+   "doi": null,
+   "first_seen": "2026-10-02T11:09:24+00:00",
+   "alt": null
+  },
+  {
+   "title": "The History Round: our weekly trivia challenge",
+   "link": "https://www.historyextra.com/period/general-history/weekly-history-quiz/",
+   "date": "2026-12-04T08:30:14+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Have you been paying attention? Test your knowledge of the stories we’ve published over the past seven days with our weekly quiz, updated every Friday. Test your knowledge with our general knowledge weekly history quiz... View Riddle on the source website Did you know we have other regular quizzes here at HistoryExtra? To test your historical knowledge even further, try our daily quizzes , or our weekly crossword .",
+   "doi": null,
+   "first_seen": "2026-10-02T11:09:24+00:00",
+   "alt": null
+  },
+  {
+   "title": "Conférence immersive : Mu’s Leftovers : archéologie d’un jeu perdu - Ville de Nîmes",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUnNZOGFZa3BQNE1GdjNVbk1aMERZM08zV3ZBZXY2X2ZxdHZic3JoSHlmZjBRSU5iQWRkUExnckE2N3J5YVU4cGJOaHUwb2txTU9ocnpDSEZLSGw1b2xvRXFRbUVsLVVwd0lBdVdRZFZaQkc5LUFrUUNaNXZrUmhQd3NxbnNfcmROcGNRaDlSMEctZw?oc=5",
+   "date": "2026-12-04T08:07:38+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Conférence immersive : Mu’s Leftovers : archéologie d’un jeu perdu &nbsp;&nbsp; Ville de Nîmes",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Des chercheurs découvrent des sépultures « parmi les plus anciennes de l’archéologie maya » (photos) - Le Soir",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbV91cC1FeVl3by1pRzJremZKa0xNaF9yd3lWWkl0LWpKZjVWOG5DT19faVpvZWFJalVaRGdRTTVJSEpadTg3Um83UUswX3R5Z2hZMkVCT1ZBWVFEUVJDYVoydnJVLUdaNkkwV05KMDJqc2xnUnRWZV95NU5paUVLUjNDeVJ6Vlg3emJhcC0xdGRlb0N5RXZPOWIxbFhtb1JiWVRDTzN0REIyOXZjUTRJcnR3eVdlT2M?oc=5",
+   "date": "2026-12-04T07:27:36+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Des chercheurs découvrent des sépultures « parmi les plus anciennes de l’archéologie maya » (photos) &nbsp;&nbsp; Le Soir",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 4 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-04T07:00:12+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Coller les chromosomes pour lutter contre l’infertilité",
+   "link": "https://www.sciencesetavenir.fr/sante/coller-les-chromosomes-pour-lutter-contre-l-infertilite_196647?xtor=RSS-16",
+   "date": "2026-12-04T07:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Des chercheurs états-uniens ont élaboré une colle à chromosomes pour lutter contre l’infertilité qui augmente avec l’âge. Cette technique assure la correcte répartition des chromatides lors de la division cellulaire. Explications.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
    "alt": null
   },
   {
@@ -32,7 +425,7 @@
   {
    "title": "Au Guatemala, des tombes royales mayas datant de plus de 1 500 ans découvertes dans la jungle - Libération",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSFpvWmU4WGx6UTJzemZjZVlTR3kwMjI5MjVBYWtUdVdVcUpLZnNiX2ZqcXVhWHRnYzVfVE93UWZ5LXBnQ2lDM1RsZ1FUMVlNVVd6WFdNSGFwZmEteEJzUW9yNFctdVE1bXNzd09oUG1DSV9uckhMM2pITGNHNVpGRm0wX19mc2lHdmVTQUlLZWRYVTA2blZJS01HaEtQM0V6T3FRMDZFYk5NdVpmaEZrODhSVHJLeGhpejdfS21sSmhqWVkxTC1tM3JHd3l6WUdVX3VwaXF1eDJoazZjWmZCWXBSR2tPcGhCZDdhZnBxQlptb0F4dFc5eXotQnRCaFBMQzJTdTNBUQ?oc=5",
-   "date": "2026-12-03T21:09:33+00:00",
+   "date": "2026-12-03T21:08:00+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Au Guatemala, des tombes royales mayas datant de plus de 1 500 ans découvertes dans la jungle &nbsp;&nbsp; Libération",
@@ -49,6 +442,17 @@
    "abstract": "Des tombes royales «parmi les plus anciennes de l’archéologie maya» découvertes au Guatemala &nbsp;&nbsp; Le Figaro",
    "doi": null,
    "first_seen": "2026-12-04T06:01:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+   "date": "2026-12-03T19:37:21+00:00",
+   "source": "ScienceDaily — Archaeology",
+   "kind": "media",
+   "abstract": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
    "alt": null
   },
   {
@@ -167,6 +571,17 @@
    "alt": null
   },
   {
+   "title": "The Crusades: Battle for the Holy Land",
+   "link": "https://www.historyextra.com/period/medieval/the-crusades-battle-for-the-holy-land/",
+   "date": "2026-12-03T15:28:52+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "In this four-part podcast series exclusive to HistoryExtra members, Jonathan Phillips investigates what inspired generations to take up the cross – and what happened once they achieved their aims New episodes Thursdays | In 1095, Pope Urban II made a call to arms that would completely transform the medieval world, setting in motion a wave of crusading zeal that would ripple on for centuries. Promising spiritual reward to those willing to take up the cross and journey east to fight for Jerusalem, his speech resulted in the violent capture of the Holy City and formation of a new world of crusader states in the East. In this four-part podcast series exclusive to HistoryExtra members, Jonathan Phillips investigates what inspired generations to take up the cross – and what happened once they achieved their aims.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
    "title": "Trouvé près de Mexico, Yotzin est l’un des plus anciens Américains",
    "link": "https://www.sciencesetavenir.fr/archeo-paleo/decouverte-au-mexique-d-un-chasseur-cueilleur-ayant-vecu-il-y-a-13-000-ans_196648?xtor=RSS-4",
    "date": "2026-12-03T15:22:55+00:00",
@@ -263,6 +678,17 @@
    "abstract": "Hunter-gatherers in southwestern France lived through some of the coldest stretches of the last Ice Age, but they weren&#8217;t cut off from the rest of the continent. A new study in Nature, based on six ancient genomes, shows groups from far away kept arriving as the climate shifted. A team from Trinity College Dublin, the [&#8230;]",
    "doi": null,
    "first_seen": "2026-12-03T13:31:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "« C’est dingue, on n’a jamais vu ça » : une découverte archéologique majeure sur le chantier du canal Seine-Nord - La Voix du Nord",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMTNSRnhteHgxWktIYUk3QnR1bkRoWmh0dGoxMDRNRDFiTGtGOTNiSTlXdm9iY2dxTlQ4czdxU3BrZks0d1lPOVFJV0poTzJmblp2bUVaSFZwYXhnQTRRNS1LS2E0OGVsWm1NYV9UdUJPMmt6SGoyTnVQQlB2M2h5clJzZ2xBb3JZOXFQaGoxR1hFMEdlc2swdWltdjdGNG5OYUVQVWJCOWRFeGlIYmdFY3lZWlBBSW9GMkRVRVZoQmNmSWJzNkppU0ZKWjFVT2tu?oc=5",
+   "date": "2026-12-03T11:38:25+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "« C’est dingue, on n’a jamais vu ça » : une découverte archéologique majeure sur le chantier du canal Seine-Nord &nbsp;&nbsp; La Voix du Nord",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
    "alt": null
   },
   {
@@ -365,6 +791,17 @@
    "alt": null
   },
   {
+   "title": "The crusades: how did people fight back?",
+   "link": "https://www.historyextra.com/membership/crusades-full-story-episode-2/",
+   "date": "2026-12-03T09:21:55+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Jonathan Phillips examines how Near Eastern powers adapted their strategies and pushed back against the crusader states The story of the crusades is not just a tale of western armies marching east. It is also the story of a powerful response, as rulers in the Near East united, adapted and fought back against this new threat/presence. But just how did a world divided by fragmented loyalties achieve such a feat? In this second episode of HistoryExtra ’s four-part series on the crusades, Emily Briffett and historian Jonathan Phillips explore how the arrival of the crusaders transformed the Near East, sparking a remarkable revival.",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
    "title": "Fear and faith: coping with the Black Death",
    "link": "https://www.historyextra.com/membership/fear-and-faith-coping-with-the-black-death/",
    "date": "2026-12-03T09:00:08+00:00",
@@ -384,17 +821,6 @@
    "abstract": "It's day three of our advent calendar of history puzzles… View Riddle on the source website",
    "doi": null,
    "first_seen": "2026-12-03T13:31:17+00:00",
-   "alt": null
-  },
-  {
-   "title": "Daily Quiz: 3 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-03T07:00:08+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   },
   {
@@ -2371,28 +2797,6 @@
    "abstract": "",
    "doi": null,
    "first_seen": "2026-11-27T15:11:33+00:00",
-   "alt": null
-  },
-  {
-   "title": "The History Round: our weekly trivia challenge",
-   "link": "https://www.historyextra.com/period/general-history/weekly-history-quiz/",
-   "date": "2026-11-27T08:31:06+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Have you been paying attention? Test your knowledge of the stories we’ve published over the past seven days with our weekly quiz, updated every Friday. Test your knowledge with our general knowledge weekly history quiz... View Riddle on the source website Did you know we have other regular quizzes here at HistoryExtra? To test your historical knowledge even further, try our daily quizzes , or our weekly crossword .",
-   "doi": null,
-   "first_seen": "2026-10-02T11:09:24+00:00",
-   "alt": null
-  },
-  {
-   "title": "Can you solve our history crossword of the week?",
-   "link": "https://www.historyextra.com/period/general-history/crossword/",
-   "date": "2026-11-27T08:30:13+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "",
-   "doi": null,
-   "first_seen": "2026-10-02T11:09:24+00:00",
    "alt": null
   },
   {
@@ -4752,17 +5156,6 @@
    "alt": null
   },
   {
-   "title": "Au cœur de l'actu : Archéologie, les pilleurs de patrimoine - TF1+",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmZsajNHbG1FMlRrd2EyYldPaXZ2N0RXU2tzTGxCN2lldDNCV010ZHhsYzE0dGpsOS00TkZTMEtmWEJMZ2thcU83aWY4STFXSVRPb1FXV0h6VlNQenFvVGIzNEwzZi1uU1B5d1Jqd0xyMWNlVjBBbEFxTjJBel9xQVQ2c0ZqbVRDSGt4THlkcTUxQVhHMm5ybFZFbVdjQmIyN3pkWnBpZTZoVlVsMFhrNXF0SjNhUUdvbTRlVXUtQlNCNVdBTVZaTFN2Ujk?oc=5",
-   "date": "2026-11-24T06:35:14+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Au cœur de l'actu : Archéologie, les pilleurs de patrimoine &nbsp;&nbsp; TF1+",
-   "doi": null,
-   "first_seen": "2026-11-24T15:57:09+00:00",
-   "alt": null
-  },
-  {
    "title": "Au cœur de l'actu : Archéologie, les pilleurs de patrimoine - TF1 Info",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTExyNUg4Yjc0SzlrS0IxQ1lQdTZ4SUFhSDdJeXYxSk1yeUtFdmdzYkNlM2J2cy1WdUVDTVZ3Sm5CTnZNRWFDUHJ1N3NYZEU1d0JKa1l5c1ZaNmZwYnNyTnRPazVwSVJFaE9pUlpURnB0MVhPNkI1YjVfYThuOENtb3dGNlBmdVhpTUZZcU5zVkhEWThIUlhYTGktcTZzRUVkb1A3aTFOdkpWNVA1QnozcGJTZW1kU2Fjd3hKYQ?oc=5",
    "date": "2026-11-24T06:35:14+00:00",
@@ -5188,6 +5581,17 @@
    "abstract": "Une expérience fortuite a révélé un mécanisme de guérison qui ouvre de nouvelles pistes pour restaurer les récifs coralliens",
    "doi": null,
    "first_seen": "2026-11-23T16:05:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Au cœur de l'actu : Archéologie, les pilleurs de patrimoine - TF1+",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmZsajNHbG1FMlRrd2EyYldPaXZ2N0RXU2tzTGxCN2lldDNCV010ZHhsYzE0dGpsOS00TkZTMEtmWEJMZ2thcU83aWY4STFXSVRPb1FXV0h6VlNQenFvVGIzNEwzZi1uU1B5d1Jqd0xyMWNlVjBBbEFxTjJBel9xQVQ2c0ZqbVRDSGt4THlkcTUxQVhHMm5ybFZFbVdjQmIyN3pkWnBpZTZoVlVsMFhrNXF0SjNhUUdvbTRlVXUtQlNCNVdBTVZaTFN2Ujk?oc=5",
+   "date": "2026-11-23T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Au cœur de l'actu : Archéologie, les pilleurs de patrimoine &nbsp;&nbsp; TF1+",
+   "doi": null,
+   "first_seen": "2026-11-24T15:57:09+00:00",
    "alt": null
   },
   {
@@ -10056,12 +10460,12 @@
    "alt": null
   },
   {
-   "title": "Archéologie des Hauts-de-France #45 : Archéologie d'un instrument de musique d'époque romaine : la trompette droite (tuba) du Forum antique de Bava... - Ministère de la Culture",
+   "title": "Archéologie des Hauts-de-France #45 : Archéologie d'un instrument de musique d'époque romaine : la trompette droite (tuba) du Forum antique de Bavay (Nord) - Ministère de la Culture",
    "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQQnZDMWp5T3NjTW9uMGVjWGdXd3hJbkR2UVc4WGdpLWkxUjVXc0JJVTZiV3d6T1Q4TVBIU2VCZUxvUHl1aC1MVmxnMnB6QnNubjVrWXZ1R3poU3VkYWZvb3BlV3ZEMHV1NFcwRE4ycno3UDNjWE5wSEJuQ2JsUFpRRUE3TFhFbUxhX1JRamx6eFUyTUdjTkI0RmxUS0VvUnBEeDVfTXVNSzE1VTZrcjhHREVYODF3ZDFYeHlWb0ozeWJkQlhMS1YxdnZWS1FKTmNYLUVheXF3cU9LSUdzdjFmRkRJRDFobmxUZEhxeHJIQjdQVEYzNUF2cXVIWS1ETnV1Mm9tSXB3SDh6dElNaHlGdjIxQjRVUmFzVmFuZ0J6Y2FyUTBacmZxek9fb3dIUXZnVXlCeVQxZDNPR1R6Y3VsdDh2amVpZzhyZ2NNSGpHRVJIQkl5QmtMOHVGWTRYdElSZ0M2cWh1Mi1XRk5yeUZrcmlUSUltLW9SQUNXR1RybVppQ210bVkzcXF1dHQ0NzMwMUJpcVhQVFY3V1Y1dGYwamw1cUU5NDVIYk01QTFLN29kYjFoQ09FRndzLW9yZU5FUmh6cjg4RDhKdkNOVTA3ay1vb3NNVjY5UVQwcDdHbVRveF9O?oc=5",
    "date": "2026-11-16T08:00:00+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
-   "abstract": "Archéologie des Hauts-de-France #45 : Archéologie d'un instrument de musique d'époque romaine : la trompette droite (tuba) du Forum antique de Bava... &nbsp;&nbsp; Ministère de la Culture",
+   "abstract": "Archéologie des Hauts-de-France #45 : Archéologie d'un instrument de musique d'époque romaine : la trompette droite (tuba) du Forum antique de Bavay (Nord) &nbsp;&nbsp; Ministère de la Culture",
    "doi": null,
    "first_seen": "2026-11-17T19:53:05+00:00",
    "alt": null
@@ -47583,28 +47987,6 @@
    "source": "ScienceDaily — Archaeology",
    "kind": "media",
    "abstract": "More than 5,000 years after his death, Ötzi the Iceman is still hosting a remarkable mix of ancient and modern microorganisms. Researchers separated microbes that lived in his body during his lifetime from those that arrived after his death, uncovering traces of his original gut bacteria and cold-loving yeasts that may have survived alongside him in the glacier for millennia.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Archéologie : une soixantaine de tombes, dont d’étonnantes sépultures collectives, découvertes autour de l’église de Soultz, dans le Haut-Rhin - historia.fr",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOX0E1M1JYLXVuZndNMHVfREFNdk90TWN3Q3l0SlhCd0JUeGNxVUdQb3pKTzNXQVd2NjY2MjktNG9KcWY3bzBTaFlfNzkzdnA5YU1aRzQ1bHlrVDlCZTVTd0tfaTdDcXpXdnBPZXlxZGl0bjFUc004bHZoZEtkcHQ3MkxfOE1LT0pVYmF5dHF3VUtiMXNIWHFkbG9FalNlSWJJZkRONzh4SWMteVF2RGUzUy1SaXI5aW5tdkdnRXQtUmFfT05yT1ZHWGxKaHlrcGZjVDdHbEZKRjY5NElCM0s4TG5aNmNadXUwQzFKWkFVWGU2V3pqb2w5QWI4WXd6WjdZRERJd0FTNGVWRzBKSmJWdGIwa2gzWjB0?oc=5",
-   "date": "2026-08-06T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Archéologie : une soixantaine de tombes, dont d’étonnantes sépultures collectives, découvertes autour de l’église de Soultz, dans le Haut-Rhin &nbsp;&nbsp; historia.fr",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Ces six découvertes archéologiques bouleversent notre compréhension de la Bible - National Geographic",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdUFycC1sT0dDR1lFTE5TVGc4ZUJ4eUhPMXZlN2NYSDl4Wmw3dURqWGsxanBEM0NlMzY4MzB5U3AwNDA4SkIzYUZXRGgxWDdyS0VBXzg2SHdjNTFSa3RHbjdiR19qSGo1QmFEejg0cHk3Z1psMERRTFFlTDliNXhTT2JuclJkQXdJX0QySHRPbjZfT3N5VnZ2OW1CUGFSWXpsX2ZZMkxwUnlUTDFBTWdZaTM5OFBUWTNmWXlWQ1ROT3ZqQ21WWnVxMVlQRTVXbjZTbGJrbXVoNW4ydw?oc=5",
-   "date": "2026-08-06T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Ces six découvertes archéologiques bouleversent notre compréhension de la Bible &nbsp;&nbsp; National Geographic",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
