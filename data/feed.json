@@ -1,12 +1,177 @@
 {
- "generated_at": "2026-12-04T23:55:27+00:00",
+ "generated_at": "2026-12-05T14:27:06+00:00",
  "counts": {
-  "total": 3522,
+  "total": 3537,
   "journal": 1197,
-  "media": 2325,
-  "new_this_run": 47
+  "media": 2340,
+  "new_this_run": 53
  },
  "items": [
+  {
+   "title": "Germany returns thousands of ‘lost’ prehistoric artefacts to Greece",
+   "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+   "date": "2026-12-05T14:07:48+00:00",
+   "source": "The Guardian — Archaeology",
+   "kind": "media",
+   "abstract": "‘Crucial’ objects, missing for decades, were excavated from cave near Thebes during Nazi occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost. Continue reading...",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Dans le Lot, une femme enterrée voilà 23 000 ans portait dans son ADN la trace d'une descendance venue de Sibérie - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSkhHTkxNTV9iaXZDSDdHUVRNbWM1WFlMcWVwTmZiY3lmWENBZ2paMWN2MUQ0WnVGbVdaRENKVWJpYU4tcGRhb0daUkxIYzBhSXZ1bXpyUFM3bjRLNHVsYUlPSXJiU3dIVFRTNi1uOEJlcEZCMy1mdjR1akJSWE8zWW9UZ3ZIYmw1bTZQalFnVGJzYXF0YUViTUZuekNPNjdrRnVhRlA1WXRfNGVSM2RzZ1BmQkZsMGw0eTdsMEhmczVibDZFdUVDQmEzbVVVSmxrTl9VRFE1SVJpbFM5TG9SZ3JYVk9ucTBVOWtqNnlncWJ5NHdHTXdDZEN0TTAxYWwtZzBr?oc=5",
+   "date": "2026-12-05T13:30:30+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Dans le Lot, une femme enterrée voilà 23 000 ans portait dans son ADN la trace d'une descendance venue de Sibérie &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Sépultures : quand les morts effrayaient les vivants",
+   "link": "https://www.sciencesetavenir.fr/archeo-paleo/sepultures-quand-les-morts-effrayaient-les-vivants_196286?xtor=RSS-4",
+   "date": "2026-12-05T13:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Pour se protéger&nbsp;des morts jugés dangereux, les vivants ont imaginé une multitude de rites : faucilles, cadenas, corps entravés ou retournés... En croisant les indices recueillis, les archéologues tentent d'en retrouver le sens, entre peur, exclusion ou au contraire marque de respect.",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Des archéologues ont découvert les vestiges d’un atelier de fabrication d’épées en bronze vieux de 3000 ans en Bavière - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTHpOS2dnbDhyMkdrZS00WWxvOU82cHFCYnhsbzRKcnJOZXlzUkROd0xvUjFCWHJwNGhtZUhNNXJvS2dwZWpWLVJET1k0UVFNYzEwZFR2TWJoaFFQUnRGUHRBS042aE94U0xHS3RnQ2FjVTh1SEpRMjFkZ2VlaXpCMkhYbVVUYXJBdHRIMmVMSUs2SFBHWmgwQ3liUU5tSEFxZndvUmJ2MUJKSUU2ZHdJOTFBTm5nODFSZ3lfZFRNWkVPMnFUT19oUWdjWEtONjRZRzZES2tPNm9TU2VNNnBjcU0zNHVsUlF4bXA4azh4OXJZRTJxQlROSFlrZXVRdnI3R2dJRXFyNERBdw?oc=5",
+   "date": "2026-12-05T12:00:59+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Des archéologues ont découvert les vestiges d’un atelier de fabrication d’épées en bronze vieux de 3000 ans en Bavière &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Drowned in sticky syrup: the horrifying story of the Boston Molasses Disaster",
+   "link": "https://www.historyextra.com/membership/drowned-in-sticky-syrup-the-horrifying-story-of-the-boston-molasses-disaster/",
+   "date": "2026-12-05T11:30:20+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "In 1919, a flash flood struck a neighbourhood in Boston – not of water, but millions of gallons of a dark, sticky syrup Shortly after midday on 15 January 1919, the workers and residents of North End, a district on Boston’s waterfront, heard a strange rumble that could not possibly be the overhead railway. Before they knew it, a dark, sticky tidal wave had engulfed the area. A storage tank had burst, releasing the 2.3 million gallons of molasses inside. Known as the Boston Molasses Disaster or the Great Molasses Flood, it destroyed the neighbourhood, injured 150 people and killed a total of 21. Recipe for disaster Molasses – the sticky, syrupy leftovers from sugar production – can be used to make a variety of things, from baked treats and rum to animal feed and industrial alcohol needed for munitions. For that last purpose, demand shot up during the First World War , which was why, in 1915, the colossal tank appeared on Commercial Street in North End. Built by the Purity Distilling Company, owned by the United States Industrial Alcohol (USIA), it measured 15 metres high and 27 metres in diameter. From the start, however, it was a disaster waiting to happen. The tank had gone up in …",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "De la rue Saint-Martin à la Citadelle : l'archéologie en souffrance à Tournai ? - Notélé",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMXhXeUs4TEtmcFEtUkNZQjl1d0RqVVN2RWlTNVZaNlZ3c054T182WlNvQVZXZmxpR0tvOFN2Q3ZqOHByODBUcDNQRGY2d2dFaVV3a3Z2VUtCRVU5RzNoekktYnFPYXA4TllTLWRvVi05REFvT1NubzNCUndTMkhZNUZpQlI0TUhkbnI5aGw1RW5rc0gyTHBnZ21iSndoN29UVnRkRmIwUWl6RWpsbFdHd0dnRDBKQUxNQlRv?oc=5",
+   "date": "2026-12-05T11:03:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "De la rue Saint-Martin à la Citadelle : l'archéologie en souffrance à Tournai ? &nbsp;&nbsp; Notélé",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Régis Vallet, archéologue au CNRS : « Nos découvertes à Larsa sont un contact direct, physique, avec les gens issus d’un passé millénaire. Comme si le temps était aboli » - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPVkN2Y3otVFJwbmFVbVZra0hGTm56dUNOazhIZkFFVHFWV2xCTVFHTTQ0djNOTlNnS0RpQU9zZFhiRGcybC0zaHVwWkN3dGtsUmIyMkRQVTRWeUptQjhWSjRFZDhBaGdJRGxYNDlLellpX0xJZVVMT2E0NXJUZVpzaGlUNUVFRnB4d1VwUXdIZUpIZ2xiV0ZjYzY1dDkyNm5IN25TTDhlRWUzVGd5dDFsdkJRSmRld1o3U05OM2tMWDg2Nld4QUVlRXY0ZURpM3BhUVl2QmhuSURRNWcwRDNnNEZ1cDRRRm5sNEdEbENpM0hkekRScXB0M0x6ckVFWEJLcUlTNlp6V3JMeUtSWlMyZlJCSjhzV29Vcm9RNnROa0hDVzVCclZNM0ViVy1Oc3daQkdsaGZ4STAxaVlFLS1iR2NVZw?oc=5",
+   "date": "2026-12-05T10:40:01+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Régis Vallet, archéologue au CNRS : « Nos découvertes à Larsa sont un contact direct, physique, avec les gens issus d’un passé millénaire. Comme si le temps était aboli » &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Untouched Maya royal tombs in Guatemala hint at an early Teotihuacan presence",
+   "link": "https://archaeologymag.com/2026/12/maya-tombs-in-guatemala-early-teotihuacan-presence/",
+   "date": "2026-12-05T09:42:35+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "A team led by Tulane University archaeologist Francisco Estrada-Belli has uncovered two intact royal tombs and a mass burial site in the jungles of Guatemala. The discoveries give new insights into how Teotihuacan, a great city near present-day Mexico City, influenced the Maya. National Geographic posted details of the research online on Dec. 3, and [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "History puzzles advent calendar: 5 December",
+   "link": "https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-5-december/",
+   "date": "2026-12-05T09:00:20+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "It's day five of our advent calendar of history puzzles… View Riddle on the source website",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Santé mentale, l’invisible fardeau de nos aînés",
+   "link": "https://www.sciencesetavenir.fr/sante/sante-mentale-l-invisible-fardeau-de-nos-aines_196284?xtor=RSS-16",
+   "date": "2026-12-05T09:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Après soixante-dix ans, une personne sur sept vit avec un trouble mental. Souvent banalisée aggravée par l'isolement, cette souffrance reste taboue, même chez les premiers concernés. Pourtant, à l'instar de celle des jeunes, elle constitue un enjeu majeur de santé publique.",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Conférence immersive : Mu’s Leftovers : archéologie d’un jeu perdu - Vivre Nîmes",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDNHaVJ1c3pibVZWOFlXUldtVmZKX094SXVwNS1FdVdEaDF0M29nU2IxZm5yYllRUlZWZ04tSGllM0YtelVaa2thb1RaQjNxNHh1SWRpcnlreERiZmNWQ3l3LTJqZ0t2STgxejd4NUp4dVdBOVVqUDMyYlBDYW1JUzR2NmMzNWhESmF2NnY3TQ?oc=5",
+   "date": "2026-12-05T07:47:23+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Conférence immersive : Mu’s Leftovers : archéologie d’un jeu perdu &nbsp;&nbsp; Vivre Nîmes",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 5 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-05T07:00:14+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie. De Jbel Irhoud à Bizmoune, de nouvelles recherches éclairent l’évolution culturelle d’Homo sapiens - Le360",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPenptUnZoTjBWWFVpbENaVXV5Ym1HNWdQdlZaSEFGWmYwVnhXUjJmNXR6LTFtTFE4cDl4ZVRJOVNhdGFtczUxaEFITnQ1VGxpSzNMSU5vTU9aTEZ6M2lzd2U1eE5GRTRvTS1nZy1vU01rZnBFT2Z0MzRGNXY0NkU4N2RPSU5NaHRHR2gtbXVpUnBldjdBU0VWa3hMV3JCdzBJQ1I3UUZNWnF4NlkyVnBQUmswV0NmMEdTdkdsVHFhLTFKemdQcEhrVzIxeTZpb09FVG9mZ2hyakFaOThzck5FOS11YThHRU1iNTU4?oc=5",
+   "date": "2026-12-05T06:17:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie. De Jbel Irhoud à Bizmoune, de nouvelles recherches éclairent l’évolution culturelle d’Homo sapiens &nbsp;&nbsp; Le360",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Wallabies Carried by Humans Across the Sea 42,000 Years Ago",
+   "link": "https://www.anthropology.net/p/wallabies-carried-by-humans-across",
+   "date": "2026-12-05T01:45:29+00:00",
+   "source": "Anthropology.net",
+   "kind": "media",
+   "abstract": "Wallaby bones from a rock-shelter in Indonesia&#8217;s Tanimbar Islands push the oldest known animal translocation by sea back about 20,000 years. Two broken wallaby jaws from spit 20, the twentieth excavation level of a one-meter-square test pit at Elivavan rock-shelter on Fordata Island, in eastern Indonesia&#8217;s Tanimbar Islands, lie in deposits about 42,000 years old. If they are as old as the layer around them, they are the oldest evidence yet of wallabies carried by humans across open sea. One, catalogued EVV 20-1, holds three molars and comes from an agile wallaby ( Notamacropus agilis ). The other, EVV 20-2, is from a pademelon, a medium-sized wallaby in the genus Thylogale , young enough that its last molar had not yet erupted. Red-legged pademelon (Thylogale stigmatica). Credit: Michael McCoy. Tanimbar was never joined to Sahul, the Ice Age continent that linked Australia, New Guinea, and the Aru Islands when sea level was low, and the paper&#8217;s map puts Elivavan 133 kilometers from the Sahul shore 42,000 years ago. The earliest widely accepted cases of people moving animals between islands are far younger: the common cuscus ( Phalanger orientalis ), a marsupial ta…",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase",
+   "link": "https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html",
+   "date": "2026-12-05T00:20:01+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "A collaboration between an ancient historian and 3D imaging specialists at the University of Warwick has produced new insight into Roman history. In the 1990s, a widely accepted reconstruction of missing letters on Rome's Colosseum suggested that the text credited the emperor Vespasian and his son Titus with building the amphitheater, paid for \"ex manubiis\"—\"from the spoils of war.\" Warwick researchers are now proposing that the text is just as likely to have celebrated the remodeling of the arena by Vespasian's younger son, the emperor Domitian. The findings are published in the Journal of Roman Archaeology.",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
   {
    "title": "An extinct human species survived where scientists thought it couldn’t",
    "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
@@ -145,17 +310,6 @@
    }
   },
   {
-   "title": "Dunkerque : Un livre sur les 40 ans du Golf de Dunkerque vient de sortir - Delta FM",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2hSVXB2VEl6QzN6RjF4ZUhCUkxDVkczbXpsLXBoOXZkTnNEN0JHb2czTW9NMzdpYk9mMGxiQ2o3QWd3Zk9wcEpfQVlRaTRzdGRZd3pfVDZBM09CaVRyVzNmVWV4QnlOeWY1RmRhTzlLZGs4WFVpczEyOUZDVTNaSWp0ZV9EZkVTRW1mb3NId0xaUUhWMWpibQ?oc=5",
-   "date": "2026-12-04T17:41:14+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Dunkerque : Un livre sur les 40 ans du Golf de Dunkerque vient de sortir &nbsp;&nbsp; Delta FM",
-   "doi": null,
-   "first_seen": "2026-12-04T19:44:31+00:00",
-   "alt": null
-  },
-  {
    "title": "Egyptian king’s hidden burial chamber found after 190 years",
    "link": "https://archaeologymag.com/2026/12/egyptian-king-sahura-hidden-burial-chamber/",
    "date": "2026-12-04T17:27:20+00:00",
@@ -208,6 +362,17 @@
    "abstract": "For over a thousand years, goldsmiths in Bronze Age Ireland made discs, crescents, torcs and collars. They left no names, only their work and the methods it records. Beaten Thin: Discs and Lunulae Mary Cahill, who curated the National Museum of Ireland&#8217;s Bronze Age collection, dates the first phase of Irish goldworking to between 2200 ... Read more &#187;",
    "doi": null,
    "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "\"Une fouille d'une ampleur sans équivalent\" : un site du paléolithique moyen découvert dans le Pas-de-Calais - Actu.fr",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUXBDV3dZcDlUeXI0WmFac1VGbzlkbnRFdUtuU0k0c1BDcEF1WVRIeGtZREtsRUxfMHdfZmFrYXpKS0VyVnFRUndTeW0xUUU0a3NSUXZrLW04bVEyZC00SWFPN2J2MklJQXBJRHlqdWJ4ZzVtdlpCVGVVSEoxdWVmcEhOS21mQXJobmdkdElsdFQyZndYVF9IUVdNX3hvTjNGSF9FMkl3VDVaTm1KS25yMXBEVzBCNVNBaEV3T2dOWDkwUG9Fb05JTHBhNEZUc0l3Z1RoRXlKQ3lQdkRXMHpwemVCMWlrUFRqOXFlUUV5WTRlWEptRXRJdG1iaw?oc=5",
+   "date": "2026-12-04T16:42:01+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "\"Une fouille d'une ampleur sans équivalent\" : un site du paléolithique moyen découvert dans le Pas-de-Calais &nbsp;&nbsp; Actu.fr",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
    "alt": null
   },
   {
@@ -285,6 +450,17 @@
    "alt": null
   },
   {
+   "title": "L’un des plus grands mystères de l’archéologie sur le point d’être résolu ? La tombe d’Alexandre Le Grand aurait été retrouvée - RTL Info",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUThkNDdLTklTNmh0YlVGZHN2dkpVSHFUZFNYN0ZRaEx3N1QxcHFLckRCY0RMLWU0SmpCYkxCVnZiTWRpS3czSld4OV9DM2pSNkNmbkRsUDRxaG43LS1BVVBrd3kyUDRzcnJWVnB1ajMyellyeHk5RmhZbVVrSHdnTUNZaTg2VUNlM3p6Q0FuNVVRUVo3X3d6c2w5UGgzLU00V3pJalVXMF81UHU1WkxybWI1dGFqR2pEeDJIaWhMLWtwbmQ2bGJYM0hEMkRONXdmQ3RxZWN6ZDNvOS00V29mcGhfZw?oc=5",
+   "date": "2026-12-04T15:17:48+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "L’un des plus grands mystères de l’archéologie sur le point d’être résolu ? La tombe d’Alexandre Le Grand aurait été retrouvée &nbsp;&nbsp; RTL Info",
+   "doi": null,
+   "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
    "title": "El Niño : un épisode historique qui place la planète en territoire inconnu",
    "link": "https://www.sciencesetavenir.fr/nature-environnement/el-nino-est-le-plus-puissant-jamais-observe-selon-l-onu_196679?xtor=RSS-15",
    "date": "2026-12-04T15:02:41+00:00",
@@ -357,6 +533,17 @@
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Sur le chantier d’un futur centre culturel, les archéologues ont trouvé un caractère d’imprimerie gravé d’un « h » italique qui pourrait venir de l’une des premières imprimeries d’Estonie &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-04T19:44:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Dunkerque : Un livre sur les 40 ans du Golf de Dunkerque vient de sortir - Delta FM",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2hSVXB2VEl6QzN6RjF4ZUhCUkxDVkczbXpsLXBoOXZkTnNEN0JHb2czTW9NMzdpYk9mMGxiQ2o3QWd3Zk9wcEpfQVlRaTRzdGRZd3pfVDZBM09CaVRyVzNmVWV4QnlOeWY1RmRhTzlLZGs4WFVpczEyOUZDVTNaSWp0ZV9EZkVTRW1mb3NId0xaUUhWMWpibQ?oc=5",
+   "date": "2026-12-04T11:45:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Dunkerque : Un livre sur les 40 ans du Golf de Dunkerque vient de sortir &nbsp;&nbsp; Delta FM",
    "doi": null,
    "first_seen": "2026-12-04T19:44:31+00:00",
    "alt": null
@@ -505,17 +692,6 @@
    "alt": null
   },
   {
-   "title": "Daily Quiz: 4 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-04T07:00:12+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
    "title": "Coller les chromosomes pour lutter contre l’infertilité",
    "link": "https://www.sciencesetavenir.fr/sante/coller-les-chromosomes-pour-lutter-contre-l-infertilite_196647?xtor=RSS-16",
    "date": "2026-12-04T07:00:00+00:00",
@@ -551,7 +727,7 @@
   {
    "title": "Au Guatemala, des tombes royales mayas datant de plus de 1 500 ans découvertes dans la jungle - Libération",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSFpvWmU4WGx6UTJzemZjZVlTR3kwMjI5MjVBYWtUdVdVcUpLZnNiX2ZqcXVhWHRnYzVfVE93UWZ5LXBnQ2lDM1RsZ1FUMVlNVVd6WFdNSGFwZmEteEJzUW9yNFctdVE1bXNzd09oUG1DSV9uckhMM2pITGNHNVpGRm0wX19mc2lHdmVTQUlLZWRYVTA2blZJS01HaEtQM0V6T3FRMDZFYk5NdVpmaEZrODhSVHJLeGhpejdfS21sSmhqWVkxTC1tM3JHd3l6WUdVX3VwaXF1eDJoazZjWmZCWXBSR2tPcGhCZDdhZnBxQlptb0F4dFc5eXotQnRCaFBMQzJTdTNBUQ?oc=5",
-   "date": "2026-12-03T21:09:33+00:00",
+   "date": "2026-12-03T21:08:00+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Au Guatemala, des tombes royales mayas datant de plus de 1 500 ans découvertes dans la jungle &nbsp;&nbsp; Libération",
@@ -2071,6 +2247,17 @@
    "abstract": "Deux vaccins expérimentaux vont être testés dans l'est de la RDC où se trouve l'épicentre de l'épidémie d'Ebola qui sévit depuis le mois de mai. En priorité, ces essais cibleront les cas contacts et les personnes à haut risque d'infection.",
    "doi": null,
    "first_seen": "2026-11-30T17:01:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Données chiffrées de l’archéologie préventive - Ministère de la Culture",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUlc3b2xTYm9zejBHd2JlUjF5b2ozX2ZfTk5QMzNmck1FZnVCNm9LN0dCTEc1eDJfTVdVRGdwaGtoYXhXb2IwNGFDSFc5LWZJd01hYXRrckRRVWxBSHpzNlJVbi1telFTdnNkbVh1N2xYZzJFXzkwVWFxcURJVmdKT21VcXhUbnpXTUhmaGR4WnhKcGxSSHBudGpGNE1leE1IWXVDVEFuVzJDc0lwTnJVMWU0Y2daVkJXaEFCcEt5bUN1TkVxUkpaTXpmbEdZRTNrOU0wVG1uaVlxbkkzQ2FucmVkVFJOeU41RkxzZ1hB?oc=5",
+   "date": "2026-11-30T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Données chiffrées de l’archéologie préventive &nbsp;&nbsp; Ministère de la Culture",
+   "doi": null,
+   "first_seen": "2026-10-12T20:18:50+00:00",
    "alt": null
   },
   {
@@ -33398,17 +33585,6 @@
    "alt": null
   },
   {
-   "title": "Données chiffrées de l’archéologie préventive - Ministère de la Culture",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUlc3b2xTYm9zejBHd2JlUjF5b2ozX2ZfTk5QMzNmck1FZnVCNm9LN0dCTEc1eDJfTVdVRGdwaGtoYXhXb2IwNGFDSFc5LWZJd01hYXRrckRRVWxBSHpzNlJVbi1telFTdnNkbVh1N2xYZzJFXzkwVWFxcURJVmdKT21VcXhUbnpXTUhmaGR4WnhKcGxSSHBudGpGNE1leE1IWXVDVEFuVzJDc0lwTnJVMWU0Y2daVkJXaEFCcEt5bUN1TkVxUkpaTXpmbEdZRTNrOU0wVG1uaVlxbkkzQ2FucmVkVFJOeU41RkxzZ1hB?oc=5",
-   "date": "2026-10-12T08:06:49+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Données chiffrées de l’archéologie préventive &nbsp;&nbsp; Ministère de la Culture",
-   "doi": null,
-   "first_seen": "2026-10-12T20:18:50+00:00",
-   "alt": null
-  },
-  {
    "title": "Un El Niño exceptionnel entraîne des températures inédites dans le Pacifique",
    "link": "https://www.sciencesetavenir.fr/nature-environnement/un-el-nino-exceptionnel-entraine-des-temperatures-inedites-dans-le-pacifique_195327?xtor=RSS-15",
    "date": "2026-10-12T07:38:21+00:00",
@@ -48104,17 +48280,6 @@
    "abstract": "Un patrimoine à protéger: à la découverte de l’archéologie subaquatique &nbsp;&nbsp; L’actualité",
    "doi": null,
    "first_seen": "2026-09-30T11:12:22+00:00",
-   "alt": null
-  },
-  {
-   "title": "Scientists find unexpected life on Ötzi the Iceman’s 5,300-year-old body",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260806050721.htm",
-   "date": "2026-08-07T04:24:49+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "More than 5,000 years after his death, Ötzi the Iceman is still hosting a remarkable mix of ancient and modern microorganisms. Researchers separated microbes that lived in his body during his lifetime from those that arrived after his death, uncovering traces of his original gut bacteria and cold-loving yeasts that may have survived alongside him in the glacier for millennia.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   }
  ]
