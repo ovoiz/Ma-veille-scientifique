@@ -1,19 +1,52 @@
 {
- "generated_at": "2026-12-05T14:27:06+00:00",
+ "generated_at": "2026-12-05T19:18:56+00:00",
  "counts": {
-  "total": 3537,
+  "total": 3543,
   "journal": 1197,
-  "media": 2340,
-  "new_this_run": 53
+  "media": 2346,
+  "new_this_run": 43
  },
  "items": [
   {
-   "title": "Germany returns thousands of ‘lost’ prehistoric artefacts to Greece",
+   "title": "Roman builder’s footprint found at Alpheton villa in Suffolk, England",
+   "link": "https://archaeologymag.com/2026/12/roman-builders-footprint-found-in-alpheton/",
+   "date": "2026-12-05T18:39:52+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Archaeologists investigating a Roman villa close to the village of Alpheton have uncovered the impression of a hobnailed shoe, a footprint left by someone involved in building the villa&#8217;s bathhouse almost 2,000 years ago. The full extent of the bathhouse has now been revealed for the first time, following earlier investigations in 2018 and 2025. [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-05T19:18:56+00:00",
+   "alt": null
+  },
+  {
+   "title": "Pendant 3 000 ans, des chasseurs préhistoriques auraient précipité des bisons du haut d'une falaise - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZlFYZ0NwVVYxSndZZVNLVjkxS2lxSnVoVWtvUkRfM2FlVWYyVzJyWkdqcTRsMVg3eGdneUJEN1VIT1VhLUhCYU9KakFUQ3l4VUs2U3c2RHJrVEctMURtc3BQY3JqbXZ5bkUtdi05TFVZZGliVXdKLTVOUURkVDh3Rk83RHFLWkFxZTM0ZkdzZjBIMl9SMkZGMnhkdl9FbmlqeDFnX1R1c3pSbHNQSXZyQXlfbmxNVDBqYjh2UXRiWUtIdHBhNW0wNE1sSlpQSTk3NjBjTGtzUWtDNFV4VmhyLVJlS2JLQklneHB1UnhRYjE?oc=5",
+   "date": "2026-12-05T18:30:34+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Pendant 3 000 ans, des chasseurs préhistoriques auraient précipité des bisons du haut d'une falaise &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-05T19:18:56+00:00",
+   "alt": null
+  },
+  {
+   "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
+   "link": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+   "date": "2026-12-05T15:20:01+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "While civilizations along the Yellow and Yangtze rivers flourished during the mid-Holocene, areas in southwest (SW) China appear almost abandoned. No one is quite certain why so little archaeological evidence exists in SW China for this period, known as the \"missing millennia.\"",
+   "doi": null,
+   "first_seen": "2026-12-05T19:18:56+00:00",
+   "alt": null
+  },
+  {
+   "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
    "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
    "date": "2026-12-05T14:07:48+00:00",
    "source": "The Guardian — Archaeology",
    "kind": "media",
-   "abstract": "‘Crucial’ objects, missing for decades, were excavated from cave near Thebes during Nazi occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost. Continue reading...",
+   "abstract": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost. Continue reading...",
    "doi": null,
    "first_seen": "2026-12-05T14:27:06+00:00",
    "alt": null
@@ -148,6 +181,17 @@
    "abstract": "Archéologie. De Jbel Irhoud à Bizmoune, de nouvelles recherches éclairent l’évolution culturelle d’Homo sapiens &nbsp;&nbsp; Le360",
    "doi": null,
    "first_seen": "2026-12-05T14:27:06+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+   "date": "2026-12-05T05:21:30+00:00",
+   "source": "ScienceDaily — Archaeology",
+   "kind": "media",
+   "abstract": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
+   "doi": null,
+   "first_seen": "2026-12-05T19:18:56+00:00",
    "alt": null
   },
   {
@@ -1145,6 +1189,17 @@
    "abstract": "Le Nord et le Sud s’unissent pour préserver l’archéologie du pays &nbsp;&nbsp; Les Nouvelles Calédoniennes",
    "doi": null,
    "first_seen": "2026-12-03T05:09:14+00:00",
+   "alt": null
+  },
+  {
+   "title": "Documentaire \"Dans la peau des premiers agriculteurs français\" - Journée Annuelle de l'Actualité de l'Archéologie - jds.fr",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLVluNnpRYkNEMk93NFRSMWY3cWFhWEhCRmMwajI0Z0FLeEhwVXoxYnQxWV9FZm5BdWUxU1dDaTZVYjlPeHVYZGtZU2M5NXJrd05CWTh3dFZxbzJhZVdoVmdZRjA1czJ5bG54aUJORVp4VEdGUTBnakNyaklNMXZ2Q0hyNnctQzB2MlI4ZzVkRHQ5dWZTekdYWnlBTzd3OEpPNkt0cjJPMTRiUThmQXpXTUdlRUpHQkZTUjdMZm9VZjF6MGMzX2ZOWERTbXBZZ3lHNXcwT09Ld2RDYmxQdXV2QjhrRG1sTll5bmZHV3hxdW5DSWJ3MEtmMEtR?oc=5",
+   "date": "2026-12-03T03:37:51+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Documentaire \"Dans la peau des premiers agriculteurs français\" - Journée Annuelle de l'Actualité de l'Archéologie &nbsp;&nbsp; jds.fr",
+   "doi": null,
+   "first_seen": "2026-12-05T19:18:56+00:00",
    "alt": null
   },
   {
@@ -9406,6 +9461,17 @@
    "abstract": "A remarkable 125,000-year-old discovery in Saudi Arabia reveals that early humans once thrived beside enormous lakes filled with wildlife in what is now a vast desert. Thousands of stone tools and ancient plant remains suggest these prehistoric people used sophisticated hunting techniques, potentially including weapons enhanced with poisonous plant compounds.",
    "doi": null,
    "first_seen": "2026-11-18T14:09:48+00:00",
+   "alt": null
+  },
+  {
+   "title": "Festival du film d’Archéologie sous-marine et du Patrimoine maritime (Collioure Port-Vendres) - Ministère des Armées",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTdNU0VINWxUN2dSdVZtTnJZT29BTzE3eGVvem41MWpsakRTdEczSlloZTRsRFk5a0ZkbDNBRnBucUJmek1URGlqZ0ptc2xmMDhPUEdOSmtJR3NsS1ozMkVoeFRyMWF4c05iN0lFQU1jd3VNUXpYaUZUX0VUaFFsc2d0QUtYOUloYVJsRlEtT1Nqdi0zWkdITHdvaERNLUFyUkhONy1lXzZTRVlxR3dBYk1ZWDNiX2JxR3h5bFB4RXp2OUE4eFcw?oc=5",
+   "date": "2026-11-17T21:28:16+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Festival du film d’Archéologie sous-marine et du Patrimoine maritime (Collioure Port-Vendres) &nbsp;&nbsp; Ministère des Armées",
+   "doi": null,
+   "first_seen": "2026-12-05T19:18:56+00:00",
    "alt": null
   },
   {
