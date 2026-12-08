@@ -1,12 +1,265 @@
 {
- "generated_at": "2026-12-08T05:40:56+00:00",
+ "generated_at": "2026-12-08T16:49:18+00:00",
  "counts": {
-  "total": 3591,
+  "total": 3608,
   "journal": 1199,
-  "media": 2392,
-  "new_this_run": 37
+  "media": 2409,
+  "new_this_run": 59
  },
  "items": [
+  {
+   "title": "World’s earliest known incense burned by Arabian herders nearly 7,000 years ago",
+   "link": "https://archaeologymag.com/2026/12/earliest-known-incense-burned-by-arabian-herders/",
+   "date": "2026-12-08T15:11:08+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Long prior to trade in frankincense, nomadic people living in northern Arabia burnt resins in stone religious buildings. A new study has shown that incense was being used more than 1,000 years earlier than previously thought, around 4800 BCE. A group of scientists from the Max Planck Institute of Geoanthropology, Griffith University, Saudi Heritage Commission, [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "L'IA met en danger nos ressources en eau, alerte l'ONU",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/l-ia-ajoute-une-pression-supplementaire-sur-les-ressources-en-eau-alerte-le-chef-de-l-onu_196734?xtor=RSS-15",
+   "date": "2026-12-08T15:00:34+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Lors de la conférence de l'ONU sur l'eau qui s'est tenue à Abou Dhabi, son secrétaire général a alerté sur les différents risques pesant sur l'accès à l'eau. Dernier en date: la demande croissante des centres de données dédiés à l'intelligence artificielle.",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Mother-of-pearl gives colorful clues to its origin",
+   "link": "https://phys.org/news/2026-12-mother-pearl-clues.html",
+   "date": "2026-12-08T13:40:01+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "Mother-of-pearl, also known as nacre, has been used to decorate furniture, jewelry, lacquered items and sacred objects around the world for thousands of years. Researchers at the University Museum of the University of Tokyo have developed an affordable technique combining a light-detecting device, color analysis and machine learning to identify the type of mollusk shell used in inlay without needing to damage the object. This will help historians and curators in their efforts to trace the origin of nacre on delicate and irreplaceable artifacts and piece together the history of the ancient trade routes they traveled.",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "RDC : l'escalade de la violence rend \"presque impossible\" la lutte contre Ebola",
+   "link": "https://www.sciencesetavenir.fr/sante/rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola_196706?xtor=RSS-16",
+   "date": "2026-12-08T13:27:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Avec la recrudescence des affrontements en République démocratique du Congo, le contrôle de l'épidémie d'Ebola devient très difficile. A tel point que si le conflit ne cesse pas, contenir le virus deviendra vite \"impossible\" alerte l'OMS",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Sur le chantier d'un parc éolien, des archéologues ont découvert une flèche restée fichée entre les côtes d’un homme depuis 3 600 ans - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSDNaTUZEZ0F2QzZ5cThnZzVGTDYzYW5uekFUVE5tNkU4NVB1dDRyNnBQSkRFVFJFQ1lqTUl4VWs4NWxvR3U3UEZselNGQlhNN0hMM21qS1pPMk1za1B2c2tieVlBMF9CQTl0WkkyTm4wUzR1dFFaaGZVV2YwMWNmd1FFenRDemRyd1A2RkdQNTFHR0NSQXgwLXBPQWdoU2R6SHBJZHdQT2Y4TG14TWU3R1hVMUtpLVZUdkVtN1RYcUU2REY0aVYwS1V2RERBVXl5QnFlZ2s4alZpVWpxdkVROXVOSzZub3JtVV92M2Zic2JhYU9TYnltNTZ2N2FWTVByQ0VELWxhVVh4cTNzUnJVMjl4Sy1GWGFWOURyMA?oc=5",
+   "date": "2026-12-08T13:20:55+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Sur le chantier d'un parc éolien, des archéologues ont découvert une flèche restée fichée entre les côtes d’un homme depuis 3 600 ans &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Il y a 42 000 ans, des humains auraient transporté des wallabies par bateau jusqu’en Indonésie - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRHBSX2dCZW9TOC1pYlUxT2dwMG9xeEJ1Yi10dzE2bk5CUTc4SG41YzZaY19kY08wRmY5czhDRDdYV0c1RGVlLUhsMFdTUXFON1NKNDdRX0dyVnVyb2F0ODZOdFNpbUd3M0dOanV3ZEZnRXFfOC1NcWNDbnpPSjBONFZVMWE2TUJPYVpoSGNhZVlKd0JLTmNYdWVDT3FMbDFucXg0enRUbkFyQ2RNYmhKaVA5a25HRTVDZnBZZ0Z5XzFnTDFYTFp5c0tfU2RUdk9lTVdyZEE1cmFaWjVpTHMyZFNFSEw1RnZEN2c?oc=5",
+   "date": "2026-12-08T13:00:56+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Il y a 42 000 ans, des humains auraient transporté des wallabies par bateau jusqu’en Indonésie &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Three gilded funerary wreaths found in a looted Greek tomb on Romania’s Black Sea coast",
+   "link": "https://archaeologymag.com/2026/12/funerary-wreaths-found-in-greek-tomb-in-romania/",
+   "date": "2026-12-08T12:15:39+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Archaeologists in Romania have uncovered three gilded funerary wreaths in a Greek tomb that had been sealed for around 2,250 years. On July 4, 2025, archaeologists working at the tumulus necropolis of the ancient city of Callatis, around four miles north of Mangalia, found gold, bronze and glass jewelry and items of clothing. The tomb [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Anne Boleyn: The woman who refused to be a mistress",
+   "link": "https://www.historyextra.com/membership/six-wives-academy-tracy-borman-episode-2/",
+   "date": "2026-12-08T11:41:27+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "In the second episode of this HistoryExtra Academy on the Six Wives of Henry VIII, Professor Tracy Borman peels back the layers of propaganda surrounding Anne Boleyn, charting her journey from lady-in-waiting to the Traitors’ Gate – via, of course, the dizzying heights of religious reform Prepare to be surprised as you encounter the real Anne Boleyn behind the much-repeated legend of a scheming seductress who stopped at nothing to be queen. Religious radical, social reformer and political mastermind, she was more than a match for her royal husband – and his most powerful advisers. And her famously stormy relationship with Henry VIII was not quite the tragic love story it’s so often portrayed as. In the first episode of this HistoryExtra Academy on the Six Wives of Henry VIII, Professor Tracy Borman peels back the layers of propaganda surrounding Boleyn, charting her journey from lady-in-waiting (to none other than Catherine of Aragon) to the Traitors’ Gate at the Tower of London – via, of course, the dizzying heights of queendom and religious reform. View Green Video on the source website Want more from this series? Find more episodes below, then browse the rest of our HistoryExtra…",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Catherine of Aragon: The queen Henry VIII couldn’t break",
+   "link": "https://www.historyextra.com/period/tudor/six-wives-academy-tracy-borman-episode-1/",
+   "date": "2026-12-08T11:41:15+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "In the first episode of this HistoryExtra Academy on the Six Wives of Henry VIII, Professor Tracy Borman begins with with Henry’s first queen, the Spanish Princess renowned for her poise and piety “If not for her sex, she could have defied all the heroes of history.” So said Thomas Cromwell of Catherine of Aragon , the woman he helped to dethrone. Far from being simply the rejected first wife of Henry VIII, Catherine was a force to be reckoned with at the Tudor court. And when her marriage started to unravel she refused to go quietly. In the first episode of this HistoryExtra Academy on the Six Wives of Henry VIII, Professor Tracy Borman begins with with Henry’s first queen, the Spanish Princess renowned for her poise and piety, from her arrival in the Tudor court to wed Henry’s brother Arthur through to the fallout of the ‘Great Matter’ – Catherine of Aragon. View Green Video on the source website Want more from this series? Find more episodes below, then browse the rest of our HistoryExtra Academy series. Episode 2 – Anne Boleyn: The woman who refused to be a mistress Episode 3 – Arrives 15 Dec Episode 4 – Arrives 15 Dec Episode 5 – Arrives 22 Dec Episode 6 – Arrives 22 Dec Bonus…",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "The Six Wives of Henry VIII, with Professor Tracy Borman",
+   "link": "https://www.historyextra.com/period/tudor/the-six-wives-of-henry-viii-with-professor-tracy-borman/",
+   "date": "2026-12-08T11:35:08+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Join Professor Tracy Borman as she breaks down the myths surrounding the Six Wives of Henry VIII in our HistoryExtra Academy Divorced, beheaded, died. Divorced, beheaded, survived. For years, the familiar rhyme has acted as a prompt to remember the order and fates of Henry VIII’s six wives . It is also woefully reductive, ensuring that for the most part they are only remembered for the part they played – some fleeting, others more enduring – in the history of this much-married monarch. The six wives have been a source of endless fascination for 500 years and I have spent most of my career studying them. But almost without exception, they have been viewed solely from the perspective of the man who was their common denominator. Comparisons have inevitably been drawn, too. Who was the most beautiful? Who did Henry love the most? Who had the most influence? Amidst all of this, the women themselves have been lost. Yet, as my new HistoryExtra Academy video series reveals, the real story of these six remarkable women is so much more fascinating than the collective one that has been told for centuries. Each of the queens was highly individual. They were from different backgrounds, had wild…",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "390 human skulls found under Roman amphitheater in Cartagena, Spain",
+   "link": "https://archaeologymag.com/2026/12/skulls-found-under-roman-amphitheater-in-cartagena/",
+   "date": "2026-12-08T11:17:22+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Archaeologists in the Spanish city of Cartagena have discovered 390 human skulls and 22 horse skulls. Initial dating suggests that the remains were deposited approximately 2,200 years ago. Initial observations indicate that the individuals were predominantly males aged between 20 and 35 years. The mayor, Noelia Arroyo, has described the discovery as a &#8216;buried army&#8217; [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "En 2010, des plongeurs ont trouvé 168 bouteilles dans une épave : ce champagne vieux de 170 ans a ensuite été analysé et dégusté - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcHE0OURVYnJDZ21CU25YaVptaUxGcDUyQlY2NWo2OGFia3RXWTFNSE5WUHhGc3dabFhVQVg1QkRjYS1kMXFzR1FNN2pWUHd3WVQwTk9oYmVyQlpNLU90bnVsWnpZM3pvSHpwNVV6bmhxQ2NNcDkzRGN3SXdjOUNEZ3NLamU4eUlHZVk4QjBvMDJtMjBTN29ZSElsdGdlLW9LU08zSVhLRW9YaWtHLXdSTEJDTE0tckVZcXJLcmtkTmN0UmtYRS1JNS02eFNXd2YzVTRaTGc5VnRwVkdlUU5hYlItTXZxVFhLMWg3bnZJVUJWeHVDdVhGUE9iN2VraUEyWW9xTTNYeUQ0RnctMm1rc3hrVkFUUQ?oc=5",
+   "date": "2026-12-08T11:00:28+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 2010, des plongeurs ont trouvé 168 bouteilles dans une épave : ce champagne vieux de 170 ans a ensuite été analysé et dégusté &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "« M. Didon…, l’homme le plus érudit du Périgord » : l’incroyable destin du Périgourdin Louis Didon, le chef-cuisinier devenu pionnier de l’archéologie - Dordogne Libre",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOT0VwSUkxamtDaXFySFMyY013TjlQeld2MXZGM1N6VzdQYWU0MWNxa0pMT0FQRDJfQ1diSmMzWWViQzhWYW05WFBzMVhoOWJVLWlISEpDaExHM3M0VDNXcVRvYUtwRHNpblVVNnA1RHdDS0ZQOTNhR2JKR1NjYkJoZzdSd3lEczVlVXRmMTBRcmtaSmJ5NkU2M2E3YURfeC1JSXhyTkpraUpKR3dGTnJwYXpQUGtFampRaWVDellzMk13UUp4dkZ0RHd2TWFkU1JZc0pPYzlOMzNyWXhRSXBnaEZSWjJlWU1wSVpWc1BtYWNjdDVwWGdLZFRhbmdpbkp3YXFNVTkwVExEZ3JUcDRfSjU0WlNLSl9LbDllZlRra1NOZTlt?oc=5",
+   "date": "2026-12-08T11:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "« M. Didon…, l’homme le plus érudit du Périgord » : l’incroyable destin du Périgourdin Louis Didon, le chef-cuisinier devenu pionnier de l’archéologie &nbsp;&nbsp; Dordogne Libre",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes - INHA - Institut national d'histoire de l'art",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUNINGd2WTQxLW5CQWllZlkxRTJwVVBGWlZLcWJYcFNPc0RrdmdPRV9HVUVZRUlrMkN2Qml1bVdlUURueEJzc2g4aUh0Zk54ZkZaeVY3MHhLN3VpdU5OcWtJMlpwdmlfVGwzUUtBT2JTQXRPTGlHRjhQdThuRUJpRFNGS01oQUxPWWxpU1FDVTA1THNxWFNFT3FjYU5zdkppRWFzX283c1UxUTJ6NFpYSDhCbHo1dUxXekxyYVc3ZEY?oc=5",
+   "date": "2026-12-08T10:45:53+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes &nbsp;&nbsp; INHA - Institut national d'histoire de l'art",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Lire l'histoire à travers les preuves archéologiques. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQnI0UHFOUm1mcmJHYnlDMFBuSDR4aUlxRTFGcl9jUXJVQldtcVpwbVdsNkxSUG9xTGY3MkZVMlItOWYtcVVNUUp6ajZYOThwUUpOOThuaW5vdTQ3RHlocGphb0d1eEd6dnlESHJTVlFxUQ?oc=5",
+   "date": "2026-12-08T10:22:33+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Lire l'histoire à travers les preuves archéologiques. &nbsp;&nbsp; Vietnam.vn",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Colorants et contaminants alimentaires : deux études françaises identifient des risques associés",
+   "link": "https://www.sciencesetavenir.fr/nutrition/sante-contaminants-et-colorants-alimentaires-peuvent-favoriser-certaines-maladies-chroniques-suggerent-deux-etudes-francaises_196725?xtor=RSS-28",
+   "date": "2026-12-08T10:01:53+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Deux études françaises pointent une association entre certains colorants et contaminants chimiques présents dans notre alimentation et un risque accru d’hypertension, de maladies cardiovasculaires et de diabète de type 2.",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Sous l’amphithéâtre de Carthagène, 390 crânes humains pourraient garder la trace d’une bataille entre Rome et Carthage - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTWljWUg0MTU1QTUzRFRQN0w3VjB1WmJ0QTdWX1J2Rm5LckF1Qi1BSFVjaC04MnNSTWlXRWZxZXBhYm5oeFU5eGs1dFc4aFZrZG43azBFRURBdWNSa3B1akVodGVsUDFkSS1MUmthUjUwVW9XWHpHaHRsSEFmTUY0VnR3TlcyX1VOUV9rUXNQWVFrNVY0a0NraWhwNXV0NzFsMXROZEJXUXd0a2lNMk5kcFRGSUg5S2I1VUxJaS1sNkVqQmFWM0Z5aDhPemEyUi1xai16aURxQ3NMTHg5UEhPRm9vVzEySjduNmJaTzQxakdWWnlHcm1sQ0UtbUtjb0F0RHJYZEdPTU4?oc=5",
+   "date": "2026-12-08T10:00:39+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Sous l’amphithéâtre de Carthagène, 390 crânes humains pourraient garder la trace d’une bataille entre Rome et Carthage &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "How to survive in Henry VIII’s court",
+   "link": "https://www.historyextra.com/membership/how-to-survive-in-henry-viiis-court/",
+   "date": "2026-12-08T09:57:53+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Tracy Borman walks us through the perils of Henry VIII’s court – and reveals what it took to survive, whether you were a queen or a cook Flatter the king, change your beliefs, and never get too attached to anyone: according to Tracy Borman, Chief Historian at Historic Royal Palaces, that’s how you survived in the snake pit of Henry VIII’s court. Speaking to Kev Lochun, Tracy revisits a toxic environment in which favour could vanish in a moment and one whispered word could send you to the Tower of London – and reveals how a delicate dance of survival was required to stay ahead of a king known for agreeing with whoever spoke to him last.",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Malawi: avec la crise du carburant, certains se tournent vers l'électrique",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/malawi-avec-la-crise-du-carburant-certains-se-tournent-vers-l-electrique_196724?xtor=RSS-15",
+   "date": "2026-12-08T09:35:42+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Dans ce pays d'Afrique australe où l'essence est hors de prix, une activité de motos électriques s'est développée. Encore limitée, elle a changé la vie de ceux qui ont pu franchir le pas.",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "La Nasa dévoile les premières images de son télescope spatial Roman",
+   "link": "https://www.sciencesetavenir.fr/espace/les-premieres-images-du-telescope-de-la-nasa-qui-cartographie-le-cosmos-devoilees_196722?xtor=RSS-9",
+   "date": "2026-12-08T08:49:55+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Conçu pour réaliser de vastes observations à grande échelle, le télescope spatial Roman lancé fin aout par la Nasa, vient de dévoiler ses premières images.",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Tokyo sous l'eau comme jamais en 2026",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/tokyo-sous-l-eau-comme-jamais-en-2026_196723?xtor=RSS-15",
+   "date": "2026-12-08T08:07:41+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Il n'avait jamais autant plu sur le Japon depuis 1875. Des épisodes torrentiels qui ont causé de nombreux dégâts et entrainé des pertes de récoltes et une baisse de la qualité des végétaux. Et cela n'est probablement pas fini avec El Niño en cours.",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "History puzzles advent calendar: 8 December",
+   "link": "https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-8-december/",
+   "date": "2026-12-08T08:00:28+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "It's day eight of our advent calendar of history puzzles… View Riddle on the source website",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 8 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-08T07:00:12+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
   {
    "title": "Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland",
    "link": "https://phys.org/news/2026-12-army-roman-food-networks-britain.html",
@@ -341,17 +594,6 @@
     "url": "",
     "checked_at": "2026-12-07T17:09:07+00:00"
    }
-  },
-  {
-   "title": "Daily Quiz: 7 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-07T07:00:07+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
   },
   {
    "title": "A monumental day: couples to get the chance to marry at Stonehenge",
@@ -48841,61 +49083,6 @@
    "source": "ScienceDaily — Archaeology",
    "kind": "media",
    "abstract": "Researchers can now recover DNA from centuries-old parchment without damaging the manuscripts, turning historic documents into unexpected genetic time capsules. The hidden clues could reveal ancient trade routes, livestock history, manuscript origins, and details of everyday life stretching back more than a thousand years.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "This Box of 300 Love Letters Showed Up Out of the Blue. Who Was the Whimsical World War II Soldier Who Wrote Them?",
-   "link": "https://www.smithsonianmag.com/history/this-box-of-300-love-letters-showed-up-out-of-the-blue-who-was-the-whimsical-world-war-ii-soldier-who-wrote-them-180989300/",
-   "date": "2026-08-10T15:02:12+00:00",
-   "source": "Smithsonian — History",
-   "kind": "media",
-   "abstract": "Nobody knows who dropped Speedy Weber's correspondence at a USO office in 2022. Researchers have finally tracked down two living relatives who remember him",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "240-million-year-old reptile fossil reveals a lost chapter before dinosaurs and crocodiles",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260808234956.htm",
-   "date": "2026-08-10T11:40:02+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "A 240-million-year-old reptile discovered in Brazil is revealing what evolution looked like just before the rise of dinosaurs and crocodiles. The small predator had unusually positioned legs that may have allowed it to move more efficiently than many earlier reptiles. Its close relatives were previously known mostly from other continents, suggesting these ancient animals spread much farther across the Triassic world than scientists realized.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Roman shipwreck with 500 amphorae found off coast of Sicily",
-   "link": "https://www.theguardian.com/science/2026/aug/10/roman-shipwreck-with-500-amphorae-found-off-coast-of-sicily",
-   "date": "2026-08-10T10:44:54+00:00",
-   "source": "The Guardian — Archaeology",
-   "kind": "media",
-   "abstract": "Discovery of 2,100-year-old vessel hailed as ‘one of the most important underwater archaeological discoveries of recent years’ A 2,100-year-old Roman shipwreck carrying about 500 amphorae has been discovered 3 miles off the coast of Mazara del Vallo in Sicily. Italy’s Carabinieri cultural heritage protection squad investigated the wreck with the help of divers and underwater cameras after receiving a tip-off from fishers. The vessel was found at a depth of about 46 metres (151ft) and was carrying hundreds of amphorae – ancient two-handled ceramic jars with a narrow neck – thought to have been used mainly to transport wine. Continue reading...",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Ancient Roman pottery discovered in shipwreck off Sicilian coast – video",
-   "link": "https://www.theguardian.com/world/video/2026/aug/10/ancient-roman-pottery-discovered-in-shipwreck-off-sicilian-coast-video",
-   "date": "2026-08-10T08:22:26+00:00",
-   "source": "The Guardian — Archaeology",
-   "kind": "media",
-   "abstract": "Italy's Carabinieri cultural protection unit has discovered the wreck of a Roman ship off Sicily. Divers found hundreds of amphorae and parts of anchors inside the vessel, which was located about 3 miles off the coast of Mazara del Vallo. Sicily, colonised by the ancient Greeks from around the eighth century BC, and conquered by the Romans in about 240BC, was an important centre of trade in the ancient world Continue reading...",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "For 15,000 years, humans and dogs have been changing each other",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260810015700.htm",
-   "date": "2026-08-10T05:57:00+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Dogs have been shaping—and being shaped by—humans for about 15,000 years, evolving from early partners of hunter-gatherers into an astonishing range of specialized companions. Across the globe, they adapted alongside people to wildly different environments and needs, from powerful Arctic sled dogs and agile rainforest hunters to high-altitude dogs with genetic traits for surviving thin air. Some were even bred for wool, while others played important spiritual or ceremonial roles.",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
