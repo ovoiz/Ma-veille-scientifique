@@ -1,12 +1,56 @@
 {
- "generated_at": "2026-12-08T22:26:09+00:00",
+ "generated_at": "2026-12-09T02:37:50+00:00",
  "counts": {
-  "total": 3615,
+  "total": 3618,
   "journal": 1199,
-  "media": 2416,
-  "new_this_run": 44
+  "media": 2419,
+  "new_this_run": 41
  },
  "items": [
+  {
+   "title": "Learn to count like an ancient Indo‑European",
+   "link": "https://phys.org/news/2026-12-ancient-indoeuropean.html",
+   "date": "2026-12-08T23:20:01+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "The history of writing likely began with numbers, not words. Long before societies began to write down laws, history or poems, they needed a reliable way of recording quantities, which was vital for trade, bartering and keeping track of goods.",
+   "doi": null,
+   "first_seen": "2026-12-09T02:37:50+00:00",
+   "alt": null
+  },
+  {
+   "title": "Alesia: What the Ground Revealed About Caesar’s Siege of Vercingetorix",
+   "link": "https://popular-archaeology.com/article/alesia-what-the-ground-revealed-about-caesars-siege-of-vercingetorix/",
+   "date": "2026-12-08T22:52:47+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "In the late summer of 52 BC, Julius Caesar trapped the Gallic war leader Vercingetorix on a hilltop in Burgundy and starved him into surrender. For two thousand years the story rested on one witness: Caesar himself, in Book Seven of his Commentaries on the Gallic War. Then came the spades. Over 150 years of digging, ... Read more &#187;",
+   "doi": null,
+   "first_seen": "2026-12-09T02:37:50+00:00",
+   "alt": null
+  },
+  {
+   "title": "First Steps in the Field: How Internships Help Students Build a Future in Archaeology and Heritage",
+   "link": "https://popular-archaeology.com/article/first-steps-in-the-field-how-internships-help-students-build-a-future-in-archaeology-and-heritage/",
+   "date": "2026-12-08T22:48:05+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "On a summer excavation, the newest members of the team are easy to spot. They kneel a little stiffly at the edge of the trench, hold the trowel the way someone showed them that morning, and ask careful questions about every change in soil colour. A few weeks later, many of them are recording features ... Read more &#187;",
+   "doi": null,
+   "first_seen": "2026-12-09T02:37:50+00:00",
+   "alt": null
+  },
+  {
+   "title": "Seeing Without Opening: How Micro-CT Is Helping Archaeologists Look Inside Ancient Objects",
+   "link": "https://popular-archaeology.com/article/seeing-without-opening-how-micro-ct-is-helping-archaeologists-look-inside-ancient-objects/",
+   "date": "2026-12-08T22:29:43+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "A corroded lump of iron comes out of the trench with soil and rust fused to its surface. It could be a knife, a buckle, or part of a tool, but nobody can say for sure. Cleaning it might reveal the shape, yet the corrosion could crumble and take delicate details with it. The same ... Read more &#187;",
+   "doi": null,
+   "first_seen": "2026-12-09T02:37:50+00:00",
+   "alt": null
+  },
   {
    "title": "Panossas. Une année riche pour l’association d’archéologie de la commune - Le Dauphiné Libéré",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHU5elkzUXdManMtN1ZYSG8zbzA2d09MOG1sa2E4a1l1SDNnZ25VdVVLekR3LWY0VTlpRGpOeTU4cEcybk0teS1kSE5NUVB4Wndic1pqUnVtaG9ULUN2bVpnSmJMcWhjMVBKR2Q5WjZmQzc1bnl6aUN1YVFPYkIzYkZGTUFwX2RBSlVIc0dyZExjN3dYX0c5SkEwOVljejJZX255OXA5MGpUOEtqZi1aVkVrdDU1RlE?oc=5",
@@ -49159,17 +49203,6 @@
    "abstract": "Archéologie : en Sicile, une épave romaine découverte par hasard livre un trésor de 100 amphores vieilles de plus de 2000 ans &nbsp;&nbsp; Connaissance des Arts",
    "doi": null,
    "first_seen": "2026-10-06T21:38:17+00:00",
-   "alt": null
-  },
-  {
-   "title": "The secret hidden in these ancient manuscripts isn’t written in ink",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260810015723.htm",
-   "date": "2026-08-11T02:08:08+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Researchers can now recover DNA from centuries-old parchment without damaging the manuscripts, turning historic documents into unexpected genetic time capsules. The hidden clues could reveal ancient trade routes, livestock history, manuscript origins, and details of everyday life stretching back more than a thousand years.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   }
  ]
