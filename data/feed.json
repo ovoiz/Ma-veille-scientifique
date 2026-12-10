@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T01:32:00+00:00",
+ "generated_at": "2026-12-10T06:52:38+00:00",
  "counts": {
-  "total": 3736,
+  "total": 3735,
   "journal": 1281,
-  "media": 2455,
-  "new_this_run": 50
+  "media": 2454,
+  "new_this_run": 38
  },
  "items": [
   {
@@ -5878,17 +5878,6 @@
    "alt": null
   },
   {
-   "title": "Archéologie : une exposition pour découvrir les trésors enfouis au lycée du Neubourg - Actu.fr",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeHpsTllKWVBMWlA5M251M045d3g2T1dTaUt2WDQ1bnF4ZEs3dnRTZ2ZoT2d1X2kxWjBxM3pLRHlXLWs1eWduQk5aRTlockk2SldweV9xSHdyQ2J3WmJmc0NQa3VzbDFFQTZNYWVJeVR5QXJ1N3czUXdTS21jenpTSE1JZ192bVdmXzBaYXJVTjBCUHI0UnV0UllBVl9kLUN1LVlXN2dodWdVNzRaeXdKaFpfemNQSmFDV3ZhMkRkREF4XzQwNVVBbU05bTQwWlo1LVdTZzZnMA?oc=5",
-   "date": "2026-11-27T12:16:02+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Archéologie : une exposition pour découvrir les trésors enfouis au lycée du Neubourg &nbsp;&nbsp; Actu.fr",
-   "doi": null,
-   "first_seen": "2026-11-27T15:11:33+00:00",
-   "alt": null
-  },
-  {
    "title": "Depuis 130 ans, les archéologues ne savent toujours pas l'identité ni le sexe d'une statue romaine retrouvée à Pampelune - Science et vie",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQX1ozRGEyQlFJS0lmNGcySGVwR0NmRGxLYUpzVWVJdlZ2bFJLaUZnX1RvRDFfMHVCcmdDUlo0N2pCZTI5WDRXYVZ1cEJCeDU3dkZxb3hPSE9tNGZuMFhXTWJ4clNmYVFOdngwRmIwbm9YdERSSjFISHNXSzVMZ2dqRUdwMWVrRWVoNUJPcTZtNmVJN3Zqc2V6MTF3aDM0TkYwV1VtZlRGN0hBdG5RMTlTRjluaUxySE80WWxrVXN3YlFvNnVoNzBlZFlOcXo4X0R4NHJtWjRkMUdIYWpCcHgwblZ4SHA5amE0S1hlMGVBWmZ3d2FfQi1VTDU0T2N2cnJPLWRUQWlqVllpcVE?oc=5",
    "date": "2026-11-27T12:00:45+00:00",
@@ -6049,6 +6038,17 @@
    "source": "Sciences et Avenir — Archéo & paléo",
    "kind": "media",
    "abstract": "La sonde Hera a dévoilé les premières images de Dimorphos, quatre ans après l'impact volontaire d'un vaisseau de la Nasa destiné à dévier sa trajectoire. Les clichés révèlent des transformations inattendues.",
+   "doi": null,
+   "first_seen": "2026-11-27T15:11:33+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie : une exposition pour découvrir les trésors enfouis au lycée du Neubourg - Actu.fr",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeHpsTllKWVBMWlA5M251M045d3g2T1dTaUt2WDQ1bnF4ZEs3dnRTZ2ZoT2d1X2kxWjBxM3pLRHlXLWs1eWduQk5aRTlockk2SldweV9xSHdyQ2J3WmJmc0NQa3VzbDFFQTZNYWVJeVR5QXJ1N3czUXdTS21jenpTSE1JZ192bVdmXzBaYXJVTjBCUHI0UnV0UllBVl9kLUN1LVlXN2dodWdVNzRaeXdKaFpfemNQSmFDV3ZhMkRkREF4XzQwNVVBbU05bTQwWlo1LVdTZzZnMA?oc=5",
+   "date": "2026-11-27T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie : une exposition pour découvrir les trésors enfouis au lycée du Neubourg &nbsp;&nbsp; Actu.fr",
    "doi": null,
    "first_seen": "2026-11-27T15:11:33+00:00",
    "alt": null
@@ -51152,17 +51152,6 @@
    "source": "ScienceDaily — Archaeology",
    "kind": "media",
    "abstract": "Ancient remains from Vietnam suggest diseases like yaws may have been passed from mother to child thousands of years ago, a form of transmission often assumed to indicate syphilis. The discovery could overturn how scientists interpret ancient infections and complicate the long-running mystery of syphilis’s origins.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Scientists find evidence for two origins of life on Earth",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260811011134.htm",
-   "date": "2026-08-12T05:32:21+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Scientists probing life’s deepest origins have uncovered evidence that the first free-living cells may have emerged not once, but twice. The findings suggest a striking possibility: life may share one ancient genetic code, yet have undergone two separate transitions into free-living existence.",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
