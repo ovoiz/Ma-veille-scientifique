@@ -1,12 +1,306 @@
 {
- "generated_at": "2026-12-10T06:52:38+00:00",
+ "generated_at": "2026-12-10T20:57:30+00:00",
  "counts": {
-  "total": 3735,
-  "journal": 1281,
-  "media": 2454,
-  "new_this_run": 38
+  "total": 3760,
+  "journal": 1283,
+  "media": 2477,
+  "new_this_run": 63
  },
  "items": [
+  {
+   "title": "Editorial Board",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0278416526000917?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Anthropological Archaeology",
+   "kind": "journal",
+   "abstract": "Publication date: December 2026 Source: Journal of Anthropological Archaeology, Volume 84 Author(s):",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Marble Sculpture of Horse’s Head Found in Libya",
+   "link": "https://archaeology.org/news/2026/12/10/marble-sculpture-of-horses-head-found-in-libya/",
+   "date": "2026-12-10T19:00:00+00:00",
+   "source": "Archaeology Magazine",
+   "kind": "media",
+   "abstract": "SUSA, LIBYA—According to the Greek Reporter, a storm in the Mediterranean Sea exposed part of [&#8230;] The post Marble Sculpture of Horse’s Head Found in Libya appeared first on Archaeology Magazine . Marble horse head SUSA, LIBYA—According to the Greek Reporter , a storm in the Mediterranean Sea exposed part of a coastal wall and an ancient sculpture at the site of the ancient Greek city of Apollonia in eastern Libya. The port city was established in the seventh century B.C. About one-third of the site is now underwater. Talal al-Uweiri of the Susa Antiquities Office said that the white marble sculpture depicts a horse’s head. It is not known when the statue was carved, or when the head was reused in construction of the wall. The head may have been part of an equestrian statue or a larger sculpture, al-Uweiri explained. To read about recent archaeological research in northeastern Libya’s ancient city of Ptolemais, go to “ Game On .” The post Marble Sculpture of Horse’s Head Found in Libya appeared first on Archaeology Magazine .",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Neanderthals Processed Hides with Red Ocher",
+   "link": "https://archaeology.org/news/2026/12/10/neanderthals-processed-hides-with-red-ocher/",
+   "date": "2026-12-10T18:30:00+00:00",
+   "source": "Archaeology Magazine",
+   "kind": "media",
+   "abstract": "MAINZ, GERMANY—According to a statement released by the University of Mainz, Neanderthals in northern Germany [&#8230;] The post Neanderthals Processed Hides with Red Ocher appeared first on Archaeology Magazine . A microscopic image of one of the three horse rib tools shows red, iron-rich mineral residues embedded in cracks and grooves. MAINZ, GERMANY—According to a statement released by the University of Mainz , Neanderthals in northern Germany used red ocher to process animal hides some 51,000 years ago. A team of researchers led by Sabine Gaudzinski-Windheuser of the Johannes Gutenberg University Mainz detected ocher on three tools made from horse ribs that were uncovered at the Salzgitter-Lebenstedt site in the 1950s. The tools were identified among flint artifacts and the butchered bones of more than 80 reindeer and eight horses. The horse ribs were likely chosen for tools because they are longer and stronger than reindeer ribs, Gaudzinski-Windheuser explained. They would have been used to smooth animal hides by repeated rubbing and application of pressure. Microscopic examination of the tools revealed rounded working edges, polished surfaces, and striations consistent with w…",
+   "doi": "10.1126/sciadv.aej0132",
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-10T20:57:30+00:00"
+   }
+  },
+  {
+   "title": "What Did the Roman Army in Britannia Eat?",
+   "link": "https://archaeology.org/news/2026/12/10/what-did-the-roman-army-in-britannia-eat/",
+   "date": "2026-12-10T18:00:00+00:00",
+   "source": "Archaeology Magazine",
+   "kind": "media",
+   "abstract": "CARDIFF, WALES—La Brújula Verde reports that soldiers in the Roman army in Britannia were fed [&#8230;] The post What Did the Roman Army in Britannia Eat? appeared first on Archaeology Magazine . CARDIFF, WALES— La Brújula Verde reports that soldiers in the Roman army in Britannia were fed livestock transported over long distances. Carbon, nitrogen, and strontium isotope analysis of more than 450 animal bones and teeth uncovered at 15 sites spread over south Wales, Hadrian’s Wall in northern England, and the Antonine Wall in Scotland was conducted by a team of researchers led by Richard Madgwick of Cardiff University. The study indicates that soldiers stationed along Hadrian’s Wall and the Antonine Wall consumed animals raised in the frontier, in northern Scotland. Meanwhile, soldiers at the fortress of Caerleon in Wales consumed supplies produced in southwest England. Overall, cattle traveled the farthest to feed Roman troops. Sheep that had been raised on good pasture were also moved great distances. The care of pigs that fed the soldiers seems to have varied. “Our findings indicate that there was no formal, standardized network and no single way of raising livestock,” Madgwick s…",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Did People Integrate Ancient Discoveries Into Their Worlds? Making Sense of an Unknown Past",
+   "link": "https://popular-archaeology.com/article/did-people-integrate-ancient-discoveries-into-their-worlds-making-sense-of-an-unknown-past/",
+   "date": "2026-12-10T17:57:21+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "Throughout history, civilizations around the world have attached profound significance to their ancestors’ lives, often building collective identities around their experiences. But when did humanity first become aware of the antiquity of their lineage?",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "What does Hitler's art really tell us about the darkness of his politics?",
+   "link": "https://www.historyextra.com/period/second-world-war/hitler-artworks/",
+   "date": "2026-12-10T17:08:46+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "The Nazi leader enjoyed depicting scenes that seem far removed from the violence of his regime, but their subjects hint at his political ideals Imagine you’re in an art gallery, and your eye lingers on a series of watercolours. One shows a quiet courtyard in a stony medieval residence. Other subjects include a palace, a church, a grand beer hall, a castle. In each, there’s a tangible stillness – the tranquillity of an old European city. When you learn that these pieces were the work of Adolf Hitler , painted while a struggling artist before the First World War , does it change how you assess what you’ve seen? Should you judge these pictures by their composition, colour and technical accomplishment – or does their creator’s identity inevitably affect your opinion? “Artworks are not just bundles of forms on a canvas or text in a novel or poem,” says Daisy Dixon, senior lecturer in philosophy at Cardiff University. “Those forms were put there by a person at a particular point in time. So external factors are part of the identity and the meaning of that artwork.” Born in Austria in 1889, Hitler pursued artistic ambitions before entering politics. Vienna’s Academy of Fine Arts rejected …",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Portée par des passionnées, l'archéologie à le vent en poupe en Balagne - Stampa Paese",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1pCYnV1R2FmVGl5MDlyeVZwaFZrWS1WX2gzdlFvOWNTT3FZdkVCdU5LTDloTk9PR1pEZmtoSmFYNjhqcGtOVW1SdWUxeVB4S3R1bzJaN3psSzlfaWJrOU9KWEEycGhNcUFOVFlGaEFPcDVxRld3aGRpY0VYN3ZVUTV0dUxlUy1iUV8zNmw3cUJ5a00xREl0X20yalFZTmk0cDFLUkZNUlZ0ZXZpRjMzOHVqME0zYXkxUG5QdGtKNUF4QQ?oc=5",
+   "date": "2026-12-10T16:26:23+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Portée par des passionnées, l'archéologie à le vent en poupe en Balagne &nbsp;&nbsp; Stampa Paese",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Du martin-pêcheur au train à grande vitesse : quand la nature inspire les ingénieurs",
+   "link": "https://www.sciencesetavenir.fr/decouvrir/expositions/du-martin-pecheur-au-train-a-grande-vitesse-quand-la-nature-inspire-les-ingenieurs_196809?xtor=RSS-27",
+   "date": "2026-12-10T16:21:06+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Comment la carapace d’une tortue peut-elle améliorer les performances d’un ski ? Et la trompe d’un moustique rendre une piqûre moins douloureuse ? À Lausanne, en Suisse, l’exposition Mimêsis, la nature aux origines de l’innovation explore les riches ressources du biomimétisme.",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "En 2019, un stagiaire de 17 ans à la NASA a repéré une planète qui orbite autour de deux étoiles dès son troisième jour : les physiciens l'avaient ratée - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNY3NaV2w2ckc1TndQcHJXZlhiNm93U1d1STMxamF5QnJCa1FHaUFiSG8xXzZ1X01PWWp0aUxEWWVTLW13RGxSX2Y2VjNPaTh0VHBPYWtqbzdiUTA5dzF6d2ZwM3ZuczI1M2k2NjU0T2pVZlJPdlFodERRRnNVQkttU0FYcEc3SDRnQVVWVjlOa085ZzBYX0NJSS1sTER0cjFESjNfdXZHc1FmSEJMOGc2eVFzdEJqY0RxQ2FkZkVrVW9OME1iTkhwd3pwSHR5LUg4YXJCWTh2NHQ5S1d5MzZpLXhHUmpTU2o2blNJd2VackxBMVpnSzBFZ3oxQWtUUjJVYVY3ZDRkMlNQVUotVXBOSld4TXE0YWx0TDFSSUxuRzZpdkh1eVNFVFpMNW1vT284eVNkQ3RLd0FJNWE1RVJQVGJpRHE1Zw?oc=5",
+   "date": "2026-12-10T16:20:06+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 2019, un stagiaire de 17 ans à la NASA a repéré une planète qui orbite autour de deux étoiles dès son troisième jour : les physiciens l'avaient ratée &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Bronze Age villages on Italy’s Adriatic coast used shared hearths to cook, drink, and feast",
+   "link": "https://archaeologymag.com/2026/12/bronze-age-villages-on-adriatic-coast-shared-hearths/",
+   "date": "2026-12-10T16:16:11+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Archaeologists analyzed two seaside villages on Italy&#8217;s Adriatic coast. Hearths reveal information regarding meal-sharing. Canale Anfora is in the northeast, close to the Grado lagoon. Coppa Nevigata is further south and is next to a former lagoon. Both villages existed for many hundreds of years, and operated in the Middle and Recent Bronze Ages. Both [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "On a identifié les ciseaux qui coupent l’ADN mitochondrial des spermatozoïdes",
+   "link": "https://www.sciencesetavenir.fr/fondamental/on-a-identifie-les-ciseaux-qui-coupent-l-adn-des-mitochondries-des-spermatozoides_196808?xtor=RSS-10",
+   "date": "2026-12-10T15:42:58+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Les cellules sexuelles masculines détruisent leur ADN mitochondrial pour que l’embryon ne garde que celui de l’ovule. Maintenant on sait comment cette destruction est faite, même si on ne comprend pas encore tout à fait pourquoi cela est nécessaire.",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Many dog breeds have roots in the Middle Ages, ancient DNA shows",
+   "link": "https://archaeologymag.com/2026/12/many-dog-breeds-have-roots-in-the-middle-ages/",
+   "date": "2026-12-10T14:37:55+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Modern dog breeds were developed in the 1800s. People selected which characteristics dogs displayed, then controlled breeding and crossbred dogs. These actions created a genetic &#8220;mess,&#8221; meaning that analyzing present-day genomes alone is not enough. However, a recent Nature study has revealed that divergence of dog lineages took place hundreds of years earlier, during the [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "En 2021, un garçon de six ans croyait avoir trouvé une dent de dragon : c’était celle d’un mastodonte - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOazJOV1lpWWhQbDU5ZmlCR01fTnJ0T1RzWDV4MGttb1diaU9yaFRHUV9CSUk4R2s4WU9yTG44enAzLWpkbDRnalloSFpSSlFUNjdKQkJEemRYWW1xWkpUcDZYMnJUbm1XRGdmUzM0SVpuc3BtY2pFR0VPUkRBekhaNDFiSzk3Q193eEJISnhHbDJ6S29BQXNFSmZXTGtRS1cyM0tkUDlYRVBHb1ZHenc3M0owTnlMX2djWjhGcU9zU1gxSWp0Z3VnTlI5Q3VQeFJNNE4yUzhCVmpNSEliLUhGR3NKeVRwajMzNzc2Yk03UkExb280NlBTekxuX21HUQ?oc=5",
+   "date": "2026-12-10T14:00:32+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 2021, un garçon de six ans croyait avoir trouvé une dent de dragon : c’était celle d’un mastodonte &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "En Ouganda, un concours de beauté pour lutter contre la stigmatisation du VIH/sida",
+   "link": "https://www.sciencesetavenir.fr/sante/en-ouganda-un-concours-de-beaute-pour-lutter-contre-la-stigmatisation-du-vih-sida_196764?xtor=RSS-16",
+   "date": "2026-12-10T13:52:14+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Dans l'un des pays les plus touchés au monde par l'épidémie de Sida, les porteurs du VIH continuent d'être discriminés. Pour lutter contre cette stigmatisation, un concours de beauté y est organisé depuis 2014.",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Un projet collectif de recherche pour combler les lacunes sur l’archéologie du Clairvaux médiéval - L'Est éclair",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbVlZU0xLTnJoX1otRmI5cmUzaFRhcHhQQzZuWFpnSUxoR3VkVmlxN2F6RXBBVHdzYUFHZnFIbHNhNEk2Q3ZfM3h2VEE5QW4xVU1sbDJiZ1l6X1pSNG1oYm45a0ZJbmFBREdNdmhLbXlUbjFuNEZOdzZrREtEZFdnQy1mTDdNS09XQmdKUjhVWGMtM0U0dTVfOXRvQVduTXdCakpyaXVQdGQ2eVNoOEtpZ1p6aE9qNnZUMjQ4VV9tdVA4SVlTeFRNSUNaVjBFdw?oc=5",
+   "date": "2026-12-10T11:42:40+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Un projet collectif de recherche pour combler les lacunes sur l’archéologie du Clairvaux médiéval &nbsp;&nbsp; L'Est éclair",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Neanderthals used red ochre to process animal hides 51,000 years ago, bone tools show",
+   "link": "https://archaeologymag.com/2026/12/neanderthals-used-red-ochre-to-process-animal-hides/",
+   "date": "2026-12-10T11:11:06+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Neanderthals applied red ochre to animal hides in northern Germany more than 51,000 years ago. This is shown by research on three bone tools uncovered at the Salzgitter-Lebenstedt riverside site, which has been excavated since 1952. The research was reported in Science Advances and led by Sabine Gaudzinski-Windheuser of Johannes Gutenberg University Mainz. Red ochre, [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Il y a 2,6 millions d'années, les premiers humains dépeçaient déjà des éléphants.",
+   "link": "https://www.sciencesetavenir.fr/archeo-paleo/en-ethiopie-la-plus-ancienne-trace-connue-de-depecage-d-un-elephant_196770?xtor=RSS-4",
+   "date": "2026-12-10T10:40:46+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "En Éthiopie, la découverte exceptionnelle d'une carcasse d'éléphant vieille de 2,6 millions d'années, entourée de centaines d'outils en pierre taillée, offre un instantané inédit de la vie de nos lointains ancêtres.",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "\"Nous voulons des plastiques parfaits à l’usage, mais qui disparaissent ensuite\"",
+   "link": "https://www.sciencesetavenir.fr/fondamental/materiaux/nous-voulons-des-plastiques-parfaits-a-l-usage-mais-qui-disparaissent-ensuite_196771?xtor=RSS-10",
+   "date": "2026-12-10T10:40:45+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Lauréats du prix Balzan 2026 pour leurs recherches sur les polymères biodégradables, les chimistes américains Geoffrey W. Coates et Marc A. Hillmyer travaillent à l’élaboration d’une nouvelle génération de plastiques.",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Saudi Arabian Sands Yield Ancient Chemical-Coated Weapons",
+   "link": "https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.html",
+   "date": "2026-12-10T10:01:58+00:00",
+   "source": "New York Times — Archaeology",
+   "kind": "media",
+   "abstract": "Stone tips dated to 125,000 years ago seem to have been dipped in poison, pushing back the earliest known use of such tools by millenniums.",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Des découvertes archéologiques surprenantes retrouvées à Gannat - RCF",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTWZOS3c5ckhnUnMwWXl1ZERMUnB0SElMcks1MHIySmtZeGxsaW5VdncxSVlma0V1eElBUlFvc0JhWWdYZ0lCdFVfdXlQYi10dWVRRjlqdFZBV0kyeWl2NGZWRTFGWnhFX3hKeW94NUJnazh3MEtnTEpncGtMaF9NcGR3SVpSNm9uNk9LaUZJcnpsMzg5NzBTd2FWVFhGenpxSzU4?oc=5",
+   "date": "2026-12-10T10:01:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Des découvertes archéologiques surprenantes retrouvées à Gannat &nbsp;&nbsp; RCF",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "OpenAI chiffre la consommation de ChatGPT, mais laisse de côté l'essentiel",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/openai-leve-le-voile-sur-l-impact-de-chatgpt-sans-reveler-sa-consommation-totale_196768?xtor=RSS-15",
+   "date": "2026-12-10T09:11:17+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "OpenAI publie une étude inédite sur l'empreinte environnementale de ChatGPT, fondée sur l'analyse de 0,1 % des requêtes. &nbsp;Si elle détaille leur consommation d'eau et d'électricité, elle laisse de côté des postes particulièrement énergivores, comme l'entraînement des nouveaux modèles, et ne permet pas de mesurer l'empreinte globale de l'entreprise.",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "The long shadow of the Black Death",
+   "link": "https://www.historyextra.com/membership/the-long-shadow-of-the-black-death/",
+   "date": "2026-12-10T09:00:15+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Thomas Asbridge reveals how the Black Death reshaped the medieval world, transforming societies in ways that would be felt for centuries When the first wave of the Black Death finally subsided, what sort of world did it leave behind? How did societies adapt in the decades that followed? And what lessons did this medieval catastrophe hold for future generations? In this final episode of our Sunday Series on the deadly disease, Emily Briffett and historian Thomas Asbridge – author of new book The Black Death: A Global History , published by Allen Lane – consider how the pandemic transformed economies, beliefs and everyday life, and assess its longer legacy. Watch now, or listen ad-free below: View Green Video on the source website Go beyond the podcast If you’d like to find out more about the Black Death and its impact on the medieval world, Emily Briffett has put together some essential reading, listening and viewing from the HistoryExtra archive to help deepen your understanding .",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "History puzzles advent calendar: 10 December",
+   "link": "https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-10-december/",
+   "date": "2026-12-10T08:23:54+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "It's the tenth day of our advent calendar of history puzzles… View Riddle on the source website",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Soumission chimique : les labos invités à rendre certains médicaments plus détectables",
+   "link": "https://www.sciencesetavenir.fr/sciences/soumission-chimique-les-labos-invites-a-rendre-certains-medicaments-plus-detectables_196765?xtor=RSS-18",
+   "date": "2026-12-10T08:12:51+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Dans le continuité de l'affaire Pelicot, et pour renforcer la lutte contre la soumission chimique, l'Agence du médicament souhaite que les médicaments soient mieux repérables par les victimes potentielles. Plusieurs changements de galénique sont à l'étude.",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "À 2 600 m d'altitude dans les Alpes suisses, des archéologues déterrent un collier de bronze laissé là il y a 4 000 ans et qui raconte les voyages de l'époque - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNNW5zYnJ4UjBESW5BWjJ0cVFoOUtvVkE5SHBvNDd6RVlYQ0pkanN3bHVnQUM0Yjh0LXlDNmNTbUxnT0JJbjItc285STJqMjRpYm1wVFJ1RS1vWGRoV1BJNzJMS1pJU3JJVVBrQlpFSUE0c2ZaUU9LTkUzdTNyR3E4UU1XdExNYm0tSDBsWEdmbGRsRGozeEtZYktOQ3FjQ3I5bUdHX3c1dTktdTJrYWU3TEo5bmJMVTE2Z3BudmVLMlZueHRWMnFzTUFZVGNfaElSd0hSeGRTaXNvYnRPWVQ0UmRGa0YtS1lhRGtWWkNmLVZRUHpJRVdxQWVKQWdWdTdiYWhET0VSaHlIOEpGa0FrZzQ3S0Rpc3FvMDdQWHJCOFlMQ0hndzlrZW9BOEI1bkJmZ2cwYmZGOHprYkNiMFE?oc=5",
+   "date": "2026-12-10T07:00:37+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "À 2 600 m d'altitude dans les Alpes suisses, des archéologues déterrent un collier de bronze laissé là il y a 4 000 ans et qui raconte les voyages de l'époque &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 10 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-10T07:00:14+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
   {
    "title": "The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money",
    "link": "https://phys.org/news/2026-12-phd-years-ancient-greek-money.html",
@@ -28,6 +322,25 @@
    "doi": null,
    "first_seen": "2026-12-10T01:32:00+00:00",
    "alt": null
+  },
+  {
+   "title": "Training activists in nonviolent action reduced state violence in Sudan",
+   "link": "https://www.nature.com/articles/s41562-026-02633-y",
+   "date": "2026-12-10T00:00:00+00:00",
+   "source": "Nature Human Behaviour",
+   "kind": "journal",
+   "abstract": "Nature Human Behaviour, Published online: 10 December 2026; doi:10.1038/s41562-026-02633-y In this study, Amat et al. show that training activists in nonviolent action can reduce state violence in Sudan, while effects on individual attitudes, efficacy and non-state violence are mixed. Nature Human Behaviour, Published online: 10 December 2026; doi:10.1038/s41562-026-02633-y In this study, Amat et al. show that training activists in nonviolent action can reduce state violence in Sudan, while effects on individual attitudes, efficacy and non-state violence are mixed.",
+   "doi": "10.1038/s41562-026-02633-y",
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-10T20:57:30+00:00"
+   }
   },
   {
    "title": "La langue des Gaulois viendrait d’Europe centrale : pour Philippe Charlier, c’est « une réelle réécriture de notre histoire linguistique » - Science et vie",
@@ -227,7 +540,7 @@
   {
    "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
    "link": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
-   "date": "2026-12-09T16:00:05+00:00",
+   "date": "2026-12-09T16:00:06+00:00",
    "source": "New York Times — Archaeology",
    "kind": "media",
    "abstract": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
@@ -409,17 +722,6 @@
    "abstract": "It's day nine of our advent calendar of history puzzles… View Riddle on the source website",
    "doi": null,
    "first_seen": "2026-12-09T19:02:03+00:00",
-   "alt": null
-  },
-  {
-   "title": "Daily Quiz: 9 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-09T07:00:14+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   },
   {
@@ -1334,7 +1636,7 @@
   {
    "title": "Molsheim. La Société d’histoire et d’archéologie a publié son annuaire 2026 - Les Dernières Nouvelles d'Alsace",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOV8xbElTazdJTXJFUWRXa0NZdHdnOTlZMlRSSkg2SlFsdVpTN2VjUHVEUjFIdWs2cWVXb0dmaXRZZ2hNb3U1UG5ITzJxaDVIcjZUOHV5dlk4bUxNeU95U0Mxb1dGMjFtaDU4ZDlSdnVZa3FOcnNJOFk4V01PNVloWjNqZ1NTUVVUSTJCZkZtYUt2WkY2dmtVVjlPNGdJZ1R3RzFtb1ZtUWU1RHVGOV9DbQ?oc=5",
-   "date": "2026-12-06T10:04:13+00:00",
+   "date": "2026-12-06T10:00:00+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Molsheim. La Société d’histoire et d’archéologie a publié son annuaire 2026 &nbsp;&nbsp; Les Dernières Nouvelles d'Alsace",
@@ -7665,17 +7967,6 @@
    "alt": null
   },
   {
-   "title": "Données archéologiques obtenues par la fouille d'une vingtaine de conteneurs enterrés de la ville de Vienne - Inrap",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2l0cmFmejVzOU1nald4bzZnc3QtbWg0OWJ3cFgyNTlQclpBU3BxU1QyWXlfYW5sb0cwVml2UFNJUEsza2MwZ191RWV1UF9vMEk5TTZldlYwWTVKbHlpWjVRaEtKNVRlOEZ3cEZmdXlvT2JVR0lSZ3ZPUmhmWVVnYk9aZVQ1dkk2Rm8tZk5oQ2F0LUticTR3LXd6ZmJkb1lDc2dSNjlR?oc=5",
-   "date": "2026-11-24T15:50:55+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Données archéologiques obtenues par la fouille d'une vingtaine de conteneurs enterrés de la ville de Vienne &nbsp;&nbsp; Inrap",
-   "doi": null,
-   "first_seen": "2026-11-24T21:17:02+00:00",
-   "alt": null
-  },
-  {
    "title": "L'alcool progresse chez les mineurs et reste meurtrier sur les routes",
    "link": "https://www.sciencesetavenir.fr/sante/l-alcool-progresse-chez-les-mineurs-et-reste-meurtrier-sur-les-routes_196379?xtor=RSS-16",
    "date": "2026-11-24T15:37:48+00:00",
@@ -7893,6 +8184,17 @@
    "abstract": "Collioure et Port-Vendres sous le label \"400 ans de la marine\" accroché par le Festival du film d’archéologie sous-marine &nbsp;&nbsp; L'Indépendant",
    "doi": null,
    "first_seen": "2026-11-24T15:57:09+00:00",
+   "alt": null
+  },
+  {
+   "title": "Données archéologiques obtenues par la fouille d'une vingtaine de conteneurs enterrés de la ville de Vienne - Inrap",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2l0cmFmejVzOU1nald4bzZnc3QtbWg0OWJ3cFgyNTlQclpBU3BxU1QyWXlfYW5sb0cwVml2UFNJUEsza2MwZ191RWV1UF9vMEk5TTZldlYwWTVKbHlpWjVRaEtKNVRlOEZ3cEZmdXlvT2JVR0lSZ3ZPUmhmWVVnYk9aZVQ1dkk2Rm8tZk5oQ2F0LUticTR3LXd6ZmJkb1lDc2dSNjlR?oc=5",
+   "date": "2026-11-24T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Données archéologiques obtenues par la fouille d'une vingtaine de conteneurs enterrés de la ville de Vienne &nbsp;&nbsp; Inrap",
+   "doi": null,
+   "first_seen": "2026-11-24T21:17:02+00:00",
    "alt": null
   },
   {
@@ -10425,17 +10727,6 @@
    "alt": null
   },
   {
-   "title": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies - Le Département de la Dordogne",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOHdDN3BOeWpiRHpnZEc5Mi1PX05jZl84M2t1c0dLWGNXRjR6X2ViY1cxeV9rTXkzYkxOZmpHZjRjYUdpWHhwSFhGM3BrWjY3QlFDUmVHU3hjUTk1amVzV0pIbzREVkhmNFpsaVpZc3QtZlBET1NrOVNKWFZaWVZMTUdEZVpPYnlkY0sway1pR1FfY08xRDRET0cxRXFCQWJPdkNhY29sTVlmd1pqblhWdnJzX3czdUZEekVpU1JzdmVnbEY0TTY5Q1lRZUpSRk5DQVE?oc=5",
-   "date": "2026-11-20T11:50:55+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies &nbsp;&nbsp; Le Département de la Dordogne",
-   "doi": null,
-   "first_seen": "2026-11-20T14:05:54+00:00",
-   "alt": null
-  },
-  {
    "title": "How WW2 pushed the world to the brink",
    "link": "https://www.historyextra.com/membership/how-ww2-pushed-world-to-brink-podcast/",
    "date": "2026-11-20T09:53:28+00:00",
@@ -10464,6 +10755,17 @@
    "source": "BBC HistoryExtra",
    "kind": "media",
    "abstract": "",
+   "doi": null,
+   "first_seen": "2026-11-20T14:05:54+00:00",
+   "alt": null
+  },
+  {
+   "title": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies - Dordogne.fr",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOHdDN3BOeWpiRHpnZEc5Mi1PX05jZl84M2t1c0dLWGNXRjR6X2ViY1cxeV9rTXkzYkxOZmpHZjRjYUdpWHhwSFhGM3BrWjY3QlFDUmVHU3hjUTk1amVzV0pIbzREVkhmNFpsaVpZc3QtZlBET1NrOVNKWFZaWVZMTUdEZVpPYnlkY0sway1pR1FfY08xRDRET0cxRXFCQWJPdkNhY29sTVlmd1pqblhWdnJzX3czdUZEekVpU1JzdmVnbEY0TTY5Q1lRZUpSRk5DQVE?oc=5",
+   "date": "2026-11-20T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies &nbsp;&nbsp; Dordogne.fr",
    "doi": null,
    "first_seen": "2026-11-20T14:05:54+00:00",
    "alt": null
@@ -15810,7 +16112,7 @@
    "date": null,
    "source": "Journal of Anthropological Archaeology",
    "kind": "journal",
-   "abstract": "Publication date: Available online 12 November 2026 Source: Journal of Anthropological Archaeology Author(s): Mikael Fauvelle, Mikkel Nørtoft",
+   "abstract": "Publication date: December 2026 Source: Journal of Anthropological Archaeology, Volume 84 Author(s): Mikael Fauvelle, Mikkel Nørtoft",
    "doi": null,
    "first_seen": "2026-11-12T18:57:58+00:00",
    "alt": null
@@ -51141,17 +51443,6 @@
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Archéologie : six sépultures antiques dont une particulièrement rare, destinée à un jeune défunt, découvertes dans l’Aisne &nbsp;&nbsp; historia.fr",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "3,500-year-old skeletons challenge what scientists thought they knew about syphilis",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260811011143.htm",
-   "date": "2026-08-12T13:05:58+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Ancient remains from Vietnam suggest diseases like yaws may have been passed from mother to child thousands of years ago, a form of transmission often assumed to indicate syphilis. The discovery could overturn how scientists interpret ancient infections and complicate the long-running mystery of syphilis’s origins.",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
