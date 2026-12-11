@@ -1,12 +1,34 @@
 {
- "generated_at": "2026-12-10T20:57:30+00:00",
+ "generated_at": "2026-12-11T04:27:05+00:00",
  "counts": {
-  "total": 3760,
+  "total": 3762,
   "journal": 1283,
-  "media": 2477,
-  "new_this_run": 63
+  "media": 2479,
+  "new_this_run": 39
  },
  "items": [
+  {
+   "title": "Perfume recreated by researchers using ancient techniques enters the world's largest fragrance archive",
+   "link": "https://phys.org/news/2026-12-perfume-recreated-ancient-techniques-world.html",
+   "date": "2026-12-10T22:20:11+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "For the first time in its history, the Osmothèque, the internationally renowned fragrance archive in Versailles, France, has added a perfume made using ancient production techniques to its permanent collection. The perfume, known in antiquity as Susinum, was recreated by researchers at the Czech Academy of Sciences after more than three years of historical research and laboratory experimentation.",
+   "doi": null,
+   "first_seen": "2026-12-11T04:27:05+00:00",
+   "alt": null
+  },
+  {
+   "title": "More than 50 meters of Phoenician wall and two new defensive towers uncovered at La Fonteta in Spain",
+   "link": "https://phys.org/news/2026-12-meters-phoenician-wall-defensive-towers.html",
+   "date": "2026-12-10T22:20:01+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "The University of Alicante (UA) and Guardamar del Segura Town Council, in Spain, uncovered a new 52-meter (171-foot) stretch of the Phoenician wall at the La Fonteta archaeological site in October, including two square towers. The excavation, in the southwestern sector of the settlement, has revealed one of the most significant defensive complexes of Iberian protohistory, notable for both its scale and its state of preservation.",
+   "doi": null,
+   "first_seen": "2026-12-11T04:27:05+00:00",
+   "alt": null
+  },
   {
    "title": "Editorial Board",
    "link": "https://www.sciencedirect.com/science/article/pii/S0278416526000917?dgcid=rss_sd_all",
@@ -82,17 +104,6 @@
    "alt": null
   },
   {
-   "title": "Portée par des passionnées, l'archéologie à le vent en poupe en Balagne - Stampa Paese",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1pCYnV1R2FmVGl5MDlyeVZwaFZrWS1WX2gzdlFvOWNTT3FZdkVCdU5LTDloTk9PR1pEZmtoSmFYNjhqcGtOVW1SdWUxeVB4S3R1bzJaN3psSzlfaWJrOU9KWEEycGhNcUFOVFlGaEFPcDVxRld3aGRpY0VYN3ZVUTV0dUxlUy1iUV8zNmw3cUJ5a00xREl0X20yalFZTmk0cDFLUkZNUlZ0ZXZpRjMzOHVqME0zYXkxUG5QdGtKNUF4QQ?oc=5",
-   "date": "2026-12-10T16:26:23+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Portée par des passionnées, l'archéologie à le vent en poupe en Balagne &nbsp;&nbsp; Stampa Paese",
-   "doi": null,
-   "first_seen": "2026-12-10T20:57:30+00:00",
-   "alt": null
-  },
-  {
    "title": "Du martin-pêcheur au train à grande vitesse : quand la nature inspire les ingénieurs",
    "link": "https://www.sciencesetavenir.fr/decouvrir/expositions/du-martin-pecheur-au-train-a-grande-vitesse-quand-la-nature-inspire-les-ingenieurs_196809?xtor=RSS-27",
    "date": "2026-12-10T16:21:06+00:00",
@@ -148,6 +159,17 @@
    "alt": null
   },
   {
+   "title": "Portée par des passionnées, l'archéologie à le vent en poupe en Balagne - Stampa Paese",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1pCYnV1R2FmVGl5MDlyeVZwaFZrWS1WX2gzdlFvOWNTT3FZdkVCdU5LTDloTk9PR1pEZmtoSmFYNjhqcGtOVW1SdWUxeVB4S3R1bzJaN3psSzlfaWJrOU9KWEEycGhNcUFOVFlGaEFPcDVxRld3aGRpY0VYN3ZVUTV0dUxlUy1iUV8zNmw3cUJ5a00xREl0X20yalFZTmk0cDFLUkZNUlZ0ZXZpRjMzOHVqME0zYXkxUG5QdGtKNUF4QQ?oc=5",
+   "date": "2026-12-10T14:07:53+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Portée par des passionnées, l'archéologie à le vent en poupe en Balagne &nbsp;&nbsp; Stampa Paese",
+   "doi": null,
+   "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
    "title": "En 2021, un garçon de six ans croyait avoir trouvé une dent de dragon : c’était celle d’un mastodonte - Science et vie",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOazJOV1lpWWhQbDU5ZmlCR01fTnJ0T1RzWDV4MGttb1diaU9yaFRHUV9CSUk4R2s4WU9yTG44enAzLWpkbDRnalloSFpSSlFUNjdKQkJEemRYWW1xWkpUcDZYMnJUbm1XRGdmUzM0SVpuc3BtY2pFR0VPUkRBekhaNDFiSzk3Q193eEJISnhHbDJ6S29BQXNFSmZXTGtRS1cyM0tkUDlYRVBHb1ZHenc3M0owTnlMX2djWjhGcU9zU1gxSWp0Z3VnTlI5Q3VQeFJNNE4yUzhCVmpNSEliLUhGR3NKeVRwajMzNzc2Yk03UkExb280NlBTekxuX21HUQ?oc=5",
    "date": "2026-12-10T14:00:32+00:00",
@@ -189,6 +211,17 @@
    "abstract": "Neanderthals applied red ochre to animal hides in northern Germany more than 51,000 years ago. This is shown by research on three bone tools uncovered at the Salzgitter-Lebenstedt riverside site, which has been excavated since 1952. The research was reported in Science Advances and led by Sabine Gaudzinski-Windheuser of Johannes Gutenberg University Mainz. Red ochre, [&#8230;]",
    "doi": null,
    "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes - INHA - Institut national d'histoire de l'art",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUNINGd2WTQxLW5CQWllZlkxRTJwVVBGWlZLcWJYcFNPc0RrdmdPRV9HVUVZRUlrMkN2Qml1bVdlUURueEJzc2g4aUh0Zk54ZkZaeVY3MHhLN3VpdU5OcWtJMlpwdmlfVGwzUUtBT2JTQXRPTGlHRjhQdThuRUJpRFNGS01oQUxPWWxpU1FDVTA1THNxWFNFT3FjYU5zdkppRWFzX283c1UxUTJ6NFpYSDhCbHo1dUxXekxyYVc3ZEY?oc=5",
+   "date": "2026-12-10T10:45:53+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes &nbsp;&nbsp; INHA - Institut national d'histoire de l'art",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
    "alt": null
   },
   {
@@ -1014,17 +1047,6 @@
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "« M. Didon…, l’homme le plus érudit du Périgord » : l’incroyable destin du Périgourdin Louis Didon, le chef-cuisinier devenu pionnier de l’archéologie &nbsp;&nbsp; Dordogne Libre",
-   "doi": null,
-   "first_seen": "2026-12-08T16:49:18+00:00",
-   "alt": null
-  },
-  {
-   "title": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes - INHA - Institut national d'histoire de l'art",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUNINGd2WTQxLW5CQWllZlkxRTJwVVBGWlZLcWJYcFNPc0RrdmdPRV9HVUVZRUlrMkN2Qml1bVdlUURueEJzc2g4aUh0Zk54ZkZaeVY3MHhLN3VpdU5OcWtJMlpwdmlfVGwzUUtBT2JTQXRPTGlHRjhQdThuRUJpRFNGS01oQUxPWWxpU1FDVTA1THNxWFNFT3FjYU5zdkppRWFzX283c1UxUTJ6NFpYSDhCbHo1dUxXekxyYVc3ZEY?oc=5",
-   "date": "2026-12-08T10:45:53+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes &nbsp;&nbsp; INHA - Institut national d'histoire de l'art",
    "doi": null,
    "first_seen": "2026-12-08T16:49:18+00:00",
    "alt": null
@@ -5504,17 +5526,6 @@
    "alt": null
   },
   {
-   "title": "Un impressionnant complexe archéologique avec des tunnels et des mosaïques datant d'il y a environ 2 000 ans inauguré - Actu.fr",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYzlaTTh4QXBMT2l1OFdQd1QzUnBldU02X0J5WHVxR1ZKcVpwR3lGRExhVXlBYXotWlQ2NnhNd1ZzSC1YdW93STlIcVhXQ2FZVFZIV0Rod2xQcFZWM0dsM0NXd0xzSUIxR0cwdDVUT1lLUHYyU2pBalZoNDNRS0RMYm80OGJlcURXOFhvWHRnOUFRMGJ6TFNUcENkQXR6Ukh2c3RyUmtKZTJidV9lOWV4NzI0RHRQOUVDUERyLTFSN1VpekcyaWpJN01kRmdhUjlFV3VxUHpqVWVSTm1HWWJzWFZJN0U1ck1BNURuV3AwUjdFcUxlWlN2QWFiOVg0em5RclRJaG1zdGRJbG8?oc=5",
-   "date": "2026-11-29T18:28:01+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Un impressionnant complexe archéologique avec des tunnels et des mosaïques datant d'il y a environ 2 000 ans inauguré &nbsp;&nbsp; Actu.fr",
-   "doi": null,
-   "first_seen": "2026-11-29T19:19:16+00:00",
-   "alt": null
-  },
-  {
    "title": "Quatorze sportifs français arrêtés pour la profanation d'un site archéologique au Chili - CNews",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3NoeGdkRHBFOE5WMVdPLWxWMVBOM0MycGJWdDVfMW5oZU1DUW5WTnVZNDI2SHRBbkRORXV4M0JRR3F3MU9wSU1PcDhybllpRU5qZC1NbTFiVEI1Qkx5Y2Zpc2k0bVlic1AwVm5zTTRyWHFDX1J5WXl3YW5wV1EtV05MQWw5Skt2THZVVTlDS1UzZ25rQTRkY1JKZURSMFA5QnNXb1lxZHUtejJkNjFzTFVDYkRCRURwdGc?oc=5",
    "date": "2026-11-29T18:27:59+00:00",
@@ -5707,6 +5718,17 @@
    "abstract": "Désormais gonflés à l’hélium, un gaz non inflammable contrairement à l’hydrogène, ces ballons plus légers que l’air ont à nouveau le vent en poupe. Une solution écologique pour remplacer l’avion ou l’hélicoptère sur certaines missions.",
    "doi": null,
    "first_seen": "2026-11-29T14:20:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Un impressionnant complexe archéologique avec des tunnels et des mosaïques datant d'il y a environ 2 000 ans inauguré - Actu.fr",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYzlaTTh4QXBMT2l1OFdQd1QzUnBldU02X0J5WHVxR1ZKcVpwR3lGRExhVXlBYXotWlQ2NnhNd1ZzSC1YdW93STlIcVhXQ2FZVFZIV0Rod2xQcFZWM0dsM0NXd0xzSUIxR0cwdDVUT1lLUHYyU2pBalZoNDNRS0RMYm80OGJlcURXOFhvWHRnOUFRMGJ6TFNUcENkQXR6Ukh2c3RyUmtKZTJidV9lOWV4NzI0RHRQOUVDUERyLTFSN1VpekcyaWpJN01kRmdhUjlFV3VxUHpqVWVSTm1HWWJzWFZJN0U1ck1BNURuV3AwUjdFcUxlWlN2QWFiOVg0em5RclRJaG1zdGRJbG8?oc=5",
+   "date": "2026-11-29T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Un impressionnant complexe archéologique avec des tunnels et des mosaïques datant d'il y a environ 2 000 ans inauguré &nbsp;&nbsp; Actu.fr",
+   "doi": null,
+   "first_seen": "2026-11-29T19:19:16+00:00",
    "alt": null
   },
   {
@@ -10760,12 +10782,12 @@
    "alt": null
   },
   {
-   "title": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies - Dordogne.fr",
+   "title": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies - Conseil départemental de la Dordogne",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOHdDN3BOeWpiRHpnZEc5Mi1PX05jZl84M2t1c0dLWGNXRjR6X2ViY1cxeV9rTXkzYkxOZmpHZjRjYUdpWHhwSFhGM3BrWjY3QlFDUmVHU3hjUTk1amVzV0pIbzREVkhmNFpsaVpZc3QtZlBET1NrOVNKWFZaWVZMTUdEZVpPYnlkY0sway1pR1FfY08xRDRET0cxRXFCQWJPdkNhY29sTVlmd1pqblhWdnJzX3czdUZEekVpU1JzdmVnbEY0TTY5Q1lRZUpSRk5DQVE?oc=5",
    "date": "2026-11-20T08:00:00+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
-   "abstract": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies &nbsp;&nbsp; Dordogne.fr",
+   "abstract": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies &nbsp;&nbsp; Conseil départemental de la Dordogne",
    "doi": null,
    "first_seen": "2026-11-20T14:05:54+00:00",
    "alt": null
@@ -36755,6 +36777,17 @@
    }
   },
   {
+   "title": "Des archéologues ont découvert d'étranges cercles de pierre, vieux de plusieurs milliers d'années, dans une nécropole norvégienne - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORm94RFROWFVtbHlmZ3o2WjlUZzQ2U20tNVFHZldFOGNFNHF2aDAxYl85VHFOblVnRDN6cTVORDFHM1Z6YzAzTEpkSEh5elNLckF6ZnNqUXVFN0dTUm5lSkFEU29ZdnEzOWVYbm5pYnJzbXB2VzNUamZhdEcwdHRYUzRFRVY4bEwzWFotcHJmZUQyMHhyU2Q2eDZvQXZRb045T1dDZ3JwekxMbi0xbUlSdFlTMzNxUzZqcDhGdGhubUVkTHRlNmRfY0Y1dHVXRHYycE5xSTlyei1SWEJLTEpyX3VEcE9LYXNxcUVMOUxDcW5iTWthTHh3YkxsUVU4UGwtSDJKYW9VZV9DTDlER2Jfc0xxejY?oc=5",
+   "date": "2026-10-12T16:45:59+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Des archéologues ont découvert d'étranges cercles de pierre, vieux de plusieurs milliers d'années, dans une nécropole norvégienne &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-10-18T09:40:56+00:00",
+   "alt": null
+  },
+  {
    "title": "Letters reveal forgotten role of Baghdad antiquities dealers in early 20th-century Kish excavations",
    "link": "https://phys.org/news/2026-10-letters-reveal-forgotten-role-baghdad.html",
    "date": "2026-10-12T16:40:06+00:00",
@@ -36972,17 +37005,6 @@
    "abstract": "Ces incroyables vestiges vieux de 60.000 ans révèlent une facette méconnue des Néandertaliens &nbsp;&nbsp; Slate.fr",
    "doi": null,
    "first_seen": "2026-10-12T20:18:50+00:00",
-   "alt": null
-  },
-  {
-   "title": "Des archéologues ont découvert d'étranges cercles de pierre, vieux de plusieurs milliers d'années, dans une nécropole norvégienne - Science et vie",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORm94RFROWFVtbHlmZ3o2WjlUZzQ2U20tNVFHZldFOGNFNHF2aDAxYl85VHFOblVnRDN6cTVORDFHM1Z6YzAzTEpkSEh5elNLckF6ZnNqUXVFN0dTUm5lSkFEU29ZdnEzOWVYbm5pYnJzbXB2VzNUamZhdEcwdHRYUzRFRVY4bEwzWFotcHJmZUQyMHhyU2Q2eDZvQXZRb045T1dDZ3JwekxMbi0xbUlSdFlTMzNxUzZqcDhGdGhubUVkTHRlNmRfY0Y1dHVXRHYycE5xSTlyei1SWEJLTEpyX3VEcE9LYXNxcUVMOUxDcW5iTWthTHh3YkxsUVU4UGwtSDJKYW9VZV9DTDlER2Jfc0xxejY?oc=5",
-   "date": "2026-10-12T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Des archéologues ont découvert d'étranges cercles de pierre, vieux de plusieurs milliers d'années, dans une nécropole norvégienne &nbsp;&nbsp; Science et vie",
-   "doi": null,
-   "first_seen": "2026-10-18T09:40:56+00:00",
    "alt": null
   },
   {
