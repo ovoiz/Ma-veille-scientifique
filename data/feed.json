@@ -1,12 +1,133 @@
 {
- "generated_at": "2026-12-12T08:46:07+00:00",
+ "generated_at": "2026-12-12T20:49:51+00:00",
  "counts": {
-  "total": 3808,
-  "journal": 1283,
-  "media": 2525,
-  "new_this_run": 38
+  "total": 3819,
+  "journal": 1284,
+  "media": 2535,
+  "new_this_run": 48
  },
  "items": [
+  {
+   "title": "Going through changes: The impact of seasonal multifactor costs for modelling past mobility and understanding Roman urbanism",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002815?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Andrew McLean, Hèctor A. Orengo",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Le Temps sous nos pieds, Site archéologique Saint-Antoine (SaSA), Genève – 15 janvier 2027 - Unidivers",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSU9qd2RULW00SWZsbGpKekxaWXh0TXNzQWp6aW9xUXNrWEQ5aF9wUDRXMS1jMXAwZEswQmVuVEdmczFHRnFmY2lTUGc0Y0FfbkVCdWFLOUE2S1NwSVNBQVo1N2kwR1Y1X0xPdHA2NEw5WkVRUFBnc2lCQ3VuTmtvWUJjc1RWVG9FTDNwR3hWRmRLb3FhdjlrU1Y0Ykl2WTNUZy1sc3NMcFRXb1RyVGVYY3RjNjRFeTBkSmc?oc=5",
+   "date": "2026-12-12T19:32:53+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Le Temps sous nos pieds, Site archéologique Saint-Antoine (SaSA), Genève – 15 janvier 2027 &nbsp;&nbsp; Unidivers",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "On connait enfin le régime des dinosaures il y a 150 millions d'années : des chercheurs ont fait parler l'émail de leurs dents - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMVVMeGJSeXpBYTJIVGxOU2xYeEM2VTV4QzlsaTh0WWUzYlRqLUNCclgzbVFTalFZVVlHaGJlUWZWLTZERVV5d0dabjRwZEVUbWF3R29JNk1ETl9aSV9wQ09vQ3RvMHdHMFE3OHEyTjJUTTB2WGFLcm9PX3pVRDBfR09ZRnFoOWh4VDlXRnpsYUNOWFF3Mmx1NU5lTXZCeEhIQmZUUm1hMGZOUDFvc1RJbkxhZlNOcGZXeUNEUXdNNGV3bjNXVVpxOWIyUmhWZHd0dXNkWUt0NXRyOWxBT2VsZl9BU2hkZmlVUjR2dDBZZUl5LTlDYU5KMlZWYVN5R1NHMzBPQ2U5dEcyanphVUJXWHBR?oc=5",
+   "date": "2026-12-12T18:30:08+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "On connait enfin le régime des dinosaures il y a 150 millions d'années : des chercheurs ont fait parler l'émail de leurs dents &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Dans une grotte espagnole, des archéologues ont découvert des outils en pierre qui pourraient être vieux d'un million d’années - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTkZUWnhXOHo2NW1Wb0o0NkdJY3FiY1hYRk9aVEIxdzNYbDFFbXUtNWE4dWdWbXhaSWRLU0l0WHJnNnk5WUMyeTExX2E4dTdTNjZaRUFhTlpnQmdmOHEzV2VEdmNpLThTeHVqekVlcTBKZzItMmJFdUNheU1MTnBxMHBOalZmZFcza254R0RTdjdjV3JHQ1Fhb3RJQ2RiVjg1a3Y1RDlNcUdiS2JhWGtKa1hHQ1dZdkNCQUVBZEQ0aXk2X0xUa2RydnhocW42S2pMdXdYY3d3TmZudmJSdUpNUjBlT0pNN2dxdmhWbXZRX2dlTlhncGpVU3NJWXhLamhBSHlQdmRfREwxeTV0VkZNOFhQaw?oc=5",
+   "date": "2026-12-12T18:00:49+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Dans une grotte espagnole, des archéologues ont découvert des outils en pierre qui pourraient être vieux d'un million d’années &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior",
+   "link": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
+   "date": "2026-12-12T17:30:01+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "The air must have been laden with flies and the odor of rotting flesh. Here along the drying lakeshore, there was food, but also danger.",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "En 2015, un randonneur faisait une pause dans les montagnes norvégiennes : il a découvert une épée viking estimée à plus de 1 200 ans - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQN25SaHNoNXFWakJIX2VYXzlxcFhDSVlRMi0zS2xCS1BBT1Zoa2p1ZGI2dGV4ZUREWHRSUlpWSWduQl9RWV9IT0NTajlJTy1HWl9YWDdsc1dISURoTHhVR1Ezd1paWllSLUQ0eEVhbDVGNldObTRzTzJ0NTI2SUR1Vm5rTjVxUUhlRWtLUndZai1jQm9NY2p0eHZwWlhYUzZLOE5WTjRKektBSElYSmRGVFY5cXd2TVFzMHdXMmNEdWllTHE4MXVQaUJ0eF9BQU93NWJEWms0bGRRbVZXR0xFQ2RXeUYtLUlwVWtpbmFVS3NmbWFpb1R2NXdQZjBXcG94T2pDRUstWGlmbFBwY21EUE44a2VRMW15VFJvNQ?oc=5",
+   "date": "2026-12-12T16:40:08+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 2015, un randonneur faisait une pause dans les montagnes norvégiennes : il a découvert une épée viking estimée à plus de 1 200 ans &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Mes premiers pas au musée – Le chien Porcelaine fait de l’archéologie Musée national Adrien Dubouché Limoges - Unidivers",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUUpyOFJoSjJsSU5NSkpxcWp0NFNDYWF1TDBMc19keTVZQ09lQXozQkVzaTBHOGxmN1FRVnBBcTN1NzBhclp0aWhMODNITFdrSWxBN05nV0w2WW1VRS1mYU9ERWFuMzJkaG9tYjRWV3VDbVRXVVJnOHIyOUdtREtfWHVQRWlKd2duVUZ1U2pBeTdhSzcyazlxTUo3bmNuYTBUeGRUejJkYUp3N1VWeXlEUE5GSjRmUGJSQ1RPZ0lYdmZ1dmZf?oc=5",
+   "date": "2026-12-12T14:47:48+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Mes premiers pas au musée – Le chien Porcelaine fait de l’archéologie Musée national Adrien Dubouché Limoges &nbsp;&nbsp; Unidivers",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "3,500-year-old tomb of Egyptian governor found intact near Queen Hatshepsut’s temple in Luxor",
+   "link": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/",
+   "date": "2026-12-12T13:10:36+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Archaeologists have discovered an intact tomb of a senior official called Tetinefer close to the temple of Queen Hatshepsut at Deir el-Bahari (Luxor). A joint team from the Supreme Council of Antiquities and the Zahi Hawass Foundation for Antiquities and Heritage uncovered the tomb in the East Assasif region on the west bank of the [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Éoliennes en mer : une première expertise scientifique sur les effets sur la biodiversité",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/developpement-durable/la-biodiversite-a-l-epreuve-des-eoliennes-marines_196280?xtor=RSS-15",
+   "date": "2026-12-12T13:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Alors que les éoliennes se multiplient au large des côtes françaises, leurs effets sur la faune marine restent mal connus. Une vaste expertise scientifique révèle les lacunes de la recherche et appelle à dépasser les études menées parc par parc pour mieux évaluer les risques.",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "Des archéologues ont découvert la plus vieille fleur de palmier du monde : elle était cachée dans un caillou de musée depuis 130 ans - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQV0VwTGEzR2dRU1dfX1J5cE5BYTFBdmxfVmN5Snk4YkpQZkJyUDAzbDRmT2hMN0RobHRnNjJQVjJHak05RGlnbERUYWZzZU8wamdZcUJHeVBEUWJsTXFJMDlyakZSNk1qbTA3NTRoeThMb0hSVFBoalUxdTVoSjlIS3FFbzdSczVvVnZoVHE3NUtaVm10VUR2ZWd4eXRtWEgtcGNlR2pDdVNyazhTWThSdXR1Mm1pdlAxMHBqUF85MjJ6aE9zYXVHazdFRVpOUzFGVUVWUVZ0bFluZkVXWVJmWFB2NDFMS2dSR25YdjJZUV9iSURaYjlxdXBpTGhqd1ZJdnVibVk1ZHNlTUZHOEdGQzJaLWlQeUNGMVdiZQ?oc=5",
+   "date": "2026-12-12T12:00:54+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Des archéologues ont découvert la plus vieille fleur de palmier du monde : elle était cachée dans un caillou de musée depuis 130 ans &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
+  {
+   "title": "L’IA défie les mathématiciens : révolution ou menace pour la recherche ?",
+   "link": "https://www.sciencesetavenir.fr/fondamental/l-ia-fait-des-miracles-en-maths-mais-les-chercheurs-peinent-a-suivre_196276?xtor=RSS-10",
+   "date": "2026-12-12T09:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "En quelques mois, les géants de l'intelligence artificielle se sont imposés au cœur de la recherche mathématique., annonçant la résolution de problèmes sur lesquels butaient les chercheurs. Entre fascination et inquiétude, la communauté se divise face à cette emprise croissante.",
+   "doi": null,
+   "first_seen": "2026-12-12T20:49:51+00:00",
+   "alt": null
+  },
   {
    "title": "History puzzles advent calendar: 12 December",
    "link": "https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-12-december/",
@@ -239,23 +360,23 @@
    "alt": null
   },
   {
+   "title": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars - Libération",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcDlBS2FzZC1yckV2cWNNZk5US2RJSDFkU1JlLVZBU0xQbnVUOFVMM1BjTU5GZEd0cXYzcjJTbEMycEFCWk5HcTJiTm5xcnlselZobW9iU2JxcnVnM3duUVRJNW8xTWY2alJrMThCVjRycVVKSFJ2NnhjVUhwRHF0TkVodkxndUhPdFVpTGFaSGM5WmFRdGd1QUhBTnRPbFp2eWkzZDREV1JYdV9xQ0MycmozM3VmWU0wOWlCT0piY3JBcWotdWwtblVJSW1YaG1SN0tJZmd2QlJWTE5zZnhzSTl1cXBQRXktUTZuNng5dHh1bmJEcFBPdVRHckdNdnlfSXduY0UtdzdsYlpfLThldkdqQ2UyVEIz?oc=5",
+   "date": "2026-12-11T13:26:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars &nbsp;&nbsp; Libération",
+   "doi": null,
+   "first_seen": "2026-12-11T22:02:56+00:00",
+   "alt": null
+  },
+  {
    "title": "Ancient burials on Alor Island show tooth removal tradition reached farther into eastern Indonesia than thought",
    "link": "https://phys.org/news/2026-12-ancient-burials-alor-island-tooth.html",
    "date": "2026-12-11T13:20:01+00:00",
    "source": "Phys.org — Archéologie & fossiles",
    "kind": "media",
    "abstract": "While digging in an ancient cemetery in Indonesia, archaeologists uncovered the remains of four people, each with the same striking smile. Four upper teeth had been removed, but was it an accident, or had it been done on purpose?",
-   "doi": null,
-   "first_seen": "2026-12-11T22:02:56+00:00",
-   "alt": null
-  },
-  {
-   "title": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars - Libération",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcDlBS2FzZC1yckV2cWNNZk5US2RJSDFkU1JlLVZBU0xQbnVUOFVMM1BjTU5GZEd0cXYzcjJTbEMycEFCWk5HcTJiTm5xcnlselZobW9iU2JxcnVnM3duUVRJNW8xTWY2alJrMThCVjRycVVKSFJ2NnhjVUhwRHF0TkVodkxndUhPdFVpTGFaSGM5WmFRdGd1QUhBTnRPbFp2eWkzZDREV1JYdV9xQ0MycmozM3VmWU0wOWlCT0piY3JBcWotdWwtblVJSW1YaG1SN0tJZmd2QlJWTE5zZnhzSTl1cXBQRXktUTZuNng5dHh1bmJEcFBPdVRHckdNdnlfSXduY0UtdzdsYlpfLThldkdqQ2UyVEIz?oc=5",
-   "date": "2026-12-11T13:18:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars &nbsp;&nbsp; Libération",
    "doi": null,
    "first_seen": "2026-12-11T22:02:56+00:00",
    "alt": null
@@ -379,6 +500,17 @@
    "alt": null
   },
   {
+   "title": "Hanouka : Une Fillette Découvre Une Lampe À Huile Vieille De 2 100 Ans En Samarie - i24NEWS",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzJRcExoaFNyYzJZcGtlRGI5QVIyckFOUkstUWtOanF5MnZ0U3FqNkllM0cxVEZSeWlGTDZMalJWVHgyYnFZSGlCNjlPeFFka056dWMzbDJiYVlQUXN4eGd4NlRKY3hrd0djTmFuLU96WFJ3RUhubEt5UFdFYVNqM0hhR1B1MkJQWWp4Z1RndzFQSFZBb2dKNzZKaE9FNHRJVFllajNUaHdENE54WTctbmFaUzQtLUxzdFZYQWVrMA?oc=5",
+   "date": "2026-12-11T10:39:49+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Hanouka : Une Fillette Découvre Une Lampe À Huile Vieille De 2 100 Ans En Samarie &nbsp;&nbsp; i24NEWS",
+   "doi": null,
+   "first_seen": "2026-12-11T22:02:56+00:00",
+   "alt": null
+  },
+  {
    "title": "La mission BepiColombo franchit une étape-clé en orbite de Mercure",
    "link": "https://www.sciencesetavenir.fr/espace/la-mission-bepicolombo_196774?xtor=RSS-9",
    "date": "2026-12-11T10:33:41+00:00",
@@ -396,17 +528,6 @@
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Alors qu'il se baignait au large de Majorque, un habitant a découvert la première épave d'époque islamique des Baléares et, surprise, elle était chargée de bois de cerf &nbsp;&nbsp; Science et vie",
-   "doi": null,
-   "first_seen": "2026-12-11T22:02:56+00:00",
-   "alt": null
-  },
-  {
-   "title": "Hanouka : Une Fillette Découvre Une Lampe À Huile Vieille De 2 100 Ans En Samarie - i24NEWS",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzJRcExoaFNyYzJZcGtlRGI5QVIyckFOUkstUWtOanF5MnZ0U3FqNkllM0cxVEZSeWlGTDZMalJWVHgyYnFZSGlCNjlPeFFka056dWMzbDJiYVlQUXN4eGd4NlRKY3hrd0djTmFuLU96WFJ3RUhubEt5UFdFYVNqM0hhR1B1MkJQWWp4Z1RndzFQSFZBb2dKNzZKaE9FNHRJVFllajNUaHdENE54WTctbmFaUzQtLUxzdFZYQWVrMA?oc=5",
-   "date": "2026-12-11T10:27:31+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Hanouka : Une Fillette Découvre Une Lampe À Huile Vieille De 2 100 Ans En Samarie &nbsp;&nbsp; i24NEWS",
    "doi": null,
    "first_seen": "2026-12-11T22:02:56+00:00",
    "alt": null
@@ -3675,6 +3796,17 @@
    }
   },
   {
+   "title": "Archéologie : sur la trace des esclaves en fuite en replay - C pas si loin - France TV",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2QyTndqSElhU3N4NXF6dkNVeV9ZX1Z4Vnc0amVxRVh3ajZHeTdjOEZBTXZNLWJVbHJJZGhVM1pIaTJ6cFZvUDc4T3NNa0VqSWtxY3ZwS3hxVHRGVjFPbEFuUXZVOVpoYXI5OTVzZ3gzNzd4ME1FUDRWQUoyTGRIRExSdHlQdGJrMVlsWW5VbExUbE9obWVYbEo4a2pTUWNOLVdKbmFIdw?oc=5",
+   "date": "2026-12-03T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie : sur la trace des esclaves en fuite en replay - C pas si loin &nbsp;&nbsp; France TV",
+   "doi": null,
+   "first_seen": "2026-12-03T05:09:14+00:00",
+   "alt": null
+  },
+  {
    "title": "Fouilles archéologiques sur la ligne C du métro de Toulouse : à la recherche d'une route perdue… - ladepeche.fr",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV3ZGSGtualJ2bHlWdWtwN0t6YlcxYnZSNXpmUlpHRUdLdjNmOGVTR0dtM29scklrdkFzbjFBdmpWZXhTZXFfS0EyZTdmNlVxVmtITVNHRTdBSEtJcHdLeGJTMVBWdkxLRXBBcDRlelBWR2pWNkhyQlVYS185TWRXWUdFalJRQk9Ca2pwN2Vfc0JFUEprYnRhdkhOS1NqMExRazhzcmxuMlJlNDA1a0R5TjYyaHpkTEx2RmM1UjZtRFh3dlhKWXJuNlVNUUNzNXdFV2p5LVF0V2o?oc=5",
    "date": "2026-12-03T06:13:00+00:00",
@@ -3716,17 +3848,6 @@
    "abstract": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of four-lens telescopes by more than a decade. It could also provide unprecedented insight into Galileo’s experiments with optical technology.",
    "doi": null,
    "first_seen": "2026-12-03T13:31:17+00:00",
-   "alt": null
-  },
-  {
-   "title": "Archéologie : sur la trace des esclaves en fuite en replay - C pas si loin - France TV",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2QyTndqSElhU3N4NXF6dkNVeV9ZX1Z4Vnc0amVxRVh3ajZHeTdjOEZBTXZNLWJVbHJJZGhVM1pIaTJ6cFZvUDc4T3NNa0VqSWtxY3ZwS3hxVHRGVjFPbEFuUXZVOVpoYXI5OTVzZ3gzNzd4ME1FUDRWQUoyTGRIRExSdHlQdGJrMVlsWW5VbExUbE9obWVYbEo4a2pTUWNOLVdKbmFIdw?oc=5",
-   "date": "2026-12-03T00:00:32+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Archéologie : sur la trace des esclaves en fuite en replay - C pas si loin &nbsp;&nbsp; France TV",
-   "doi": null,
-   "first_seen": "2026-12-03T05:09:14+00:00",
    "alt": null
   },
   {
