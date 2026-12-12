@@ -1,12 +1,34 @@
 {
- "generated_at": "2026-12-12T04:15:57+00:00",
+ "generated_at": "2026-12-12T08:46:07+00:00",
  "counts": {
   "total": 3808,
   "journal": 1283,
   "media": 2525,
-  "new_this_run": 39
+  "new_this_run": 38
  },
  "items": [
+  {
+   "title": "History puzzles advent calendar: 12 December",
+   "link": "https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-12-december/",
+   "date": "2026-12-12T08:00:17+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "It's day twelve of our advent calendar of history puzzles… View Riddle on the source website",
+   "doi": null,
+   "first_seen": "2026-12-12T08:46:07+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 12 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-12T07:00:12+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
   {
    "title": "Le Temps sous nos pieds, Site archéologique Saint-Antoine (SaSA), Genève – 14 janvier 2027 - Unidivers",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONFFmdm1yMGpOaTFPS1VtcHBzc25zV2NKdnYzNzBxQ2tOVEU0UFY2VEFMZGxJbkYxWER6UVNob3VwbHFOakpEeW5YdTNfSVBYWnV5YUdYTUgyUy1BN3ZGa3NoM0NrRjJYNC0tWGxXVHEyRHM5Qzg5ZWp3ODNURDBXWFJRT2JkWl83S20ydFZrX21YVnpZVzFnS0NjWFJuTVY2bXpza01VR0ZQLVd1RlhONjRpOVJLXzBSRlE?oc=5",
@@ -140,17 +162,6 @@
    "alt": null
   },
   {
-   "title": "Génicourt-sur-Meuse. Archéologie : les écoliers découvrent la préhistoire - L'Est Républicain",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM1FWRFZubzZWdXpLZzV4ZUVHemY5MUh4RTJGZFNUeno0OFFGalIyclBuQUdUWUdBZ0tXcm80dUtZYlV3X1lRWVk3ZEdfNUR5d1FYcXR3THJOdnY2ZGxkYlh0cVJtbFU0THJBdTU3QlBmcHRyQTd1a05TNThrUjZVa1dBbnZFSC1kQzhLTzBWc2R2N3JXM0pPc3h5NjdZSXg4?oc=5",
-   "date": "2026-12-11T16:40:26+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Génicourt-sur-Meuse. Archéologie : les écoliers découvrent la préhistoire &nbsp;&nbsp; L'Est Républicain",
-   "doi": null,
-   "first_seen": "2026-12-11T22:02:56+00:00",
-   "alt": null
-  },
-  {
    "title": "Meet the brutal crusaders who used stale urine to fight a legendary medieval weapon",
    "link": "https://www.historyextra.com/period/medieval/fifth-crusade-legendary-weapon/",
    "date": "2026-12-11T16:30:56+00:00",
@@ -228,23 +239,23 @@
    "alt": null
   },
   {
-   "title": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars - Libération",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcDlBS2FzZC1yckV2cWNNZk5US2RJSDFkU1JlLVZBU0xQbnVUOFVMM1BjTU5GZEd0cXYzcjJTbEMycEFCWk5HcTJiTm5xcnlselZobW9iU2JxcnVnM3duUVRJNW8xTWY2alJrMThCVjRycVVKSFJ2NnhjVUhwRHF0TkVodkxndUhPdFVpTGFaSGM5WmFRdGd1QUhBTnRPbFp2eWkzZDREV1JYdV9xQ0MycmozM3VmWU0wOWlCT0piY3JBcWotdWwtblVJSW1YaG1SN0tJZmd2QlJWTE5zZnhzSTl1cXBQRXktUTZuNng5dHh1bmJEcFBPdVRHckdNdnlfSXduY0UtdzdsYlpfLThldkdqQ2UyVEIz?oc=5",
-   "date": "2026-12-11T13:26:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars &nbsp;&nbsp; Libération",
-   "doi": null,
-   "first_seen": "2026-12-11T22:02:56+00:00",
-   "alt": null
-  },
-  {
    "title": "Ancient burials on Alor Island show tooth removal tradition reached farther into eastern Indonesia than thought",
    "link": "https://phys.org/news/2026-12-ancient-burials-alor-island-tooth.html",
    "date": "2026-12-11T13:20:01+00:00",
    "source": "Phys.org — Archéologie & fossiles",
    "kind": "media",
    "abstract": "While digging in an ancient cemetery in Indonesia, archaeologists uncovered the remains of four people, each with the same striking smile. Four upper teeth had been removed, but was it an accident, or had it been done on purpose?",
+   "doi": null,
+   "first_seen": "2026-12-11T22:02:56+00:00",
+   "alt": null
+  },
+  {
+   "title": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars - Libération",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcDlBS2FzZC1yckV2cWNNZk5US2RJSDFkU1JlLVZBU0xQbnVUOFVMM1BjTU5GZEd0cXYzcjJTbEMycEFCWk5HcTJiTm5xcnlselZobW9iU2JxcnVnM3duUVRJNW8xTWY2alJrMThCVjRycVVKSFJ2NnhjVUhwRHF0TkVodkxndUhPdFVpTGFaSGM5WmFRdGd1QUhBTnRPbFp2eWkzZDREV1JYdV9xQ0MycmozM3VmWU0wOWlCT0piY3JBcWotdWwtblVJSW1YaG1SN0tJZmd2QlJWTE5zZnhzSTl1cXBQRXktUTZuNng5dHh1bmJEcFBPdVRHckdNdnlfSXduY0UtdzdsYlpfLThldkdqQ2UyVEIz?oc=5",
+   "date": "2026-12-11T13:18:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars &nbsp;&nbsp; Libération",
    "doi": null,
    "first_seen": "2026-12-11T22:02:56+00:00",
    "alt": null
@@ -522,17 +533,6 @@
    "alt": null
   },
   {
-   "title": "Daily Quiz: 11 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-11T07:00:09+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
    "title": "Notre sélection de 11 livres pour faire plaisir à Noël",
    "link": "https://www.sciencesetavenir.fr/decouvrir/la-selection-de-livres-de-noel_196688?xtor=RSS-27",
    "date": "2026-12-11T07:00:00+00:00",
@@ -541,6 +541,17 @@
    "abstract": "À la recherche d’un cadeau de Noël qui sorte de l’ordinaire ? Sciences et Avenir a sélectionné 11 livres pour éveiller la curiosité et nourrir la passion de la découverte.&nbsp;",
    "doi": null,
    "first_seen": "2026-12-11T08:32:03+00:00",
+   "alt": null
+  },
+  {
+   "title": "Génicourt-sur-Meuse. Archéologie : les écoliers découvrent la préhistoire - L'Est Républicain",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM1FWRFZubzZWdXpLZzV4ZUVHemY5MUh4RTJGZFNUeno0OFFGalIyclBuQUdUWUdBZ0tXcm80dUtZYlV3X1lRWVk3ZEdfNUR5d1FYcXR3THJOdnY2ZGxkYlh0cVJtbFU0THJBdTU3QlBmcHRyQTd1a05TNThrUjZVa1dBbnZFSC1kQzhLTzBWc2R2N3JXM0pPc3h5NjdZSXg4?oc=5",
+   "date": "2026-12-11T06:38:41+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Génicourt-sur-Meuse. Archéologie : les écoliers découvrent la préhistoire &nbsp;&nbsp; L'Est Républicain",
+   "doi": null,
+   "first_seen": "2026-12-11T22:02:56+00:00",
    "alt": null
   },
   {
@@ -11318,12 +11329,12 @@
    "alt": null
   },
   {
-   "title": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies - Dordogne.fr",
+   "title": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies - Le Département de la Dordogne",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOHdDN3BOeWpiRHpnZEc5Mi1PX05jZl84M2t1c0dLWGNXRjR6X2ViY1cxeV9rTXkzYkxOZmpHZjRjYUdpWHhwSFhGM3BrWjY3QlFDUmVHU3hjUTk1amVzV0pIbzREVkhmNFpsaVpZc3QtZlBET1NrOVNKWFZaWVZMTUdEZVpPYnlkY0sway1pR1FfY08xRDRET0cxRXFCQWJPdkNhY29sTVlmd1pqblhWdnJzX3czdUZEekVpU1JzdmVnbEY0TTY5Q1lRZUpSRk5DQVE?oc=5",
    "date": "2026-11-20T08:00:00+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
-   "abstract": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies &nbsp;&nbsp; Dordogne.fr",
+   "abstract": "Journée de l'archéologie en Dordogne dimanche 22 novembre aux Eyzies &nbsp;&nbsp; Le Département de la Dordogne",
    "doi": null,
    "first_seen": "2026-11-20T14:05:54+00:00",
    "alt": null
@@ -51968,17 +51979,6 @@
    "source": "ScienceDaily — Archaeology",
    "kind": "media",
    "abstract": "Scientists have discovered a new extinct amphibian species hiding in the fossil collections of Los Angeles’ La Brea Tar Pits. Named Spea labreae, the Ice Age spadefoot toad is an exceptionally rare find—only one other extinct Pleistocene amphibian has ever been identified in North America. Its bones had been sitting in collections since the 1950s before a researcher noticed features that set it apart from known species.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Archéologie : en Turquie, un exceptionnel colosse de marbre de 2500 ans découvert sur un site classé au patrimoine mondial de l'Unesco - Connaissance des Arts",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNU3BlLTlnbmJKOVhkLXp2cGhTVTVXa1RfRU1xVjNncUpRS0UxQW5uMjhOY3E4NXVKdHdOV3lzazY1Q0UwQ2c2NnZUS2F2VGFpaC05Rmlqa25TR0dnMk5YVENQajhZYzdTSExLMEZEZGt4ZGpHRXdkd3NESnhaUFVRakZBTGxNTlVQWlV6d1dLb2dLa1NfcjRhRV8yRVB4c2RwSEZ5TmRaVTlVZl9VM1A1azZkX3VKbEpiTUQ2ZVUzcFR0b19jR1F3N2lKM0JXcnkzcXF5TzVPU0NGQjdFUHFkVHBzSWVrV1NYMHFLQ01VUFJYbmI3bGJURGZfV1pHRzRJWDFEcmtqQ0hnRklSX01WQWtpbFRuSGZpSUhVUnU4TkFXcXJYaVdOZThmd2xfd2djVXhJ?oc=5",
-   "date": "2026-08-14T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Archéologie : en Turquie, un exceptionnel colosse de marbre de 2500 ans découvert sur un site classé au patrimoine mondial de l'Unesco &nbsp;&nbsp; Connaissance des Arts",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
