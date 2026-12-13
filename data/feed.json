@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T20:49:51+00:00",
+ "generated_at": "2026-12-13T02:58:32+00:00",
  "counts": {
-  "total": 3819,
+  "total": 3820,
   "journal": 1284,
-  "media": 2535,
-  "new_this_run": 48
+  "media": 2536,
+  "new_this_run": 38
  },
  "items": [
   {
@@ -360,23 +360,23 @@
    "alt": null
   },
   {
-   "title": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars - Libération",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcDlBS2FzZC1yckV2cWNNZk5US2RJSDFkU1JlLVZBU0xQbnVUOFVMM1BjTU5GZEd0cXYzcjJTbEMycEFCWk5HcTJiTm5xcnlselZobW9iU2JxcnVnM3duUVRJNW8xTWY2alJrMThCVjRycVVKSFJ2NnhjVUhwRHF0TkVodkxndUhPdFVpTGFaSGM5WmFRdGd1QUhBTnRPbFp2eWkzZDREV1JYdV9xQ0MycmozM3VmWU0wOWlCT0piY3JBcWotdWwtblVJSW1YaG1SN0tJZmd2QlJWTE5zZnhzSTl1cXBQRXktUTZuNng5dHh1bmJEcFBPdVRHckdNdnlfSXduY0UtdzdsYlpfLThldkdqQ2UyVEIz?oc=5",
-   "date": "2026-12-11T13:26:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars &nbsp;&nbsp; Libération",
-   "doi": null,
-   "first_seen": "2026-12-11T22:02:56+00:00",
-   "alt": null
-  },
-  {
    "title": "Ancient burials on Alor Island show tooth removal tradition reached farther into eastern Indonesia than thought",
    "link": "https://phys.org/news/2026-12-ancient-burials-alor-island-tooth.html",
    "date": "2026-12-11T13:20:01+00:00",
    "source": "Phys.org — Archéologie & fossiles",
    "kind": "media",
    "abstract": "While digging in an ancient cemetery in Indonesia, archaeologists uncovered the remains of four people, each with the same striking smile. Four upper teeth had been removed, but was it an accident, or had it been done on purpose?",
+   "doi": null,
+   "first_seen": "2026-12-11T22:02:56+00:00",
+   "alt": null
+  },
+  {
+   "title": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars - Libération",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcDlBS2FzZC1yckV2cWNNZk5US2RJSDFkU1JlLVZBU0xQbnVUOFVMM1BjTU5GZEd0cXYzcjJTbEMycEFCWk5HcTJiTm5xcnlselZobW9iU2JxcnVnM3duUVRJNW8xTWY2alJrMThCVjRycVVKSFJ2NnhjVUhwRHF0TkVodkxndUhPdFVpTGFaSGM5WmFRdGd1QUhBTnRPbFp2eWkzZDREV1JYdV9xQ0MycmozM3VmWU0wOWlCT0piY3JBcWotdWwtblVJSW1YaG1SN0tJZmd2QlJWTE5zZnhzSTl1cXBQRXktUTZuNng5dHh1bmJEcFBPdVRHckdNdnlfSXduY0UtdzdsYlpfLThldkdqQ2UyVEIz?oc=5",
+   "date": "2026-12-11T13:18:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "L’étude s’annonce passionnante» : les restes de Guillaume le Conquérant et de Mathilde de Flandre exhumés en mars &nbsp;&nbsp; Libération",
    "doi": null,
    "first_seen": "2026-12-11T22:02:56+00:00",
    "alt": null
@@ -1434,6 +1434,17 @@
    "abstract": "It's day nine of our advent calendar of history puzzles… View Riddle on the source website",
    "doi": null,
    "first_seen": "2026-12-09T19:02:03+00:00",
+   "alt": null
+  },
+  {
+   "title": "Les monts Al-Tuwal, un patrimoine archéologique remarquable au nord de Hail - وكالة الأنباء السعودية",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtWXBqUHFWWnBLNi1Pc01wUDdxRTJFLVppQV85M05VaGY3LTRJb05YcFNhNXA4Zk5tWVdnUnNPaVF3VW1ETE1heVpn?oc=5",
+   "date": "2026-12-09T06:57:34+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Les monts Al-Tuwal, un patrimoine archéologique remarquable au nord de Hail &nbsp;&nbsp; وكالة الأنباء السعودية",
+   "doi": null,
+   "first_seen": "2026-12-13T02:58:32+00:00",
    "alt": null
   },
   {
@@ -7486,6 +7497,17 @@
    "alt": null
   },
   {
+   "title": "L’argent au château. XXXIVe colloque des Rencontres d’archéologie et d’histoire en Périgord (Périgueux) - Fabula, la recherche en littérature",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb01FRjV3WXpEVnd1WndFUHVOMVhBc2tTNTF5bTZmMjlJYURGZHBTcGFDZG1ISVZ2UDJvcUxWS1NXWG9QZE5iQUlqQlFaVWtZaFA0NUUySTEySFlvNnh1YnF4YndEX1F4OFR3X1pPbEpGdF9SUGlIckVTeXgtNmNVZW5ZVzZxU3RVNm9vTXE3d1B2SWhlZi01MUREeWt5aWFoTFRNMEhuTzVaTDNuTl9DQUN0OUxrX3JRLVA4ZC1mM0lCUQ?oc=5",
+   "date": "2026-11-26T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "L’argent au château. XXXIVe colloque des Rencontres d’archéologie et d’histoire en Périgord (Périgueux) &nbsp;&nbsp; Fabula, la recherche en littérature",
+   "doi": null,
+   "first_seen": "2026-11-28T14:17:21+00:00",
+   "alt": null
+  },
+  {
    "title": "Des guerriers qui aimaient la coiffure : une figurine viking retrouvée dans les réserves d'un musée bouleverse notre image des Vikings, révèle une étude - Science et vie",
    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQanFDWVNEWjVsRXZpMWVnWFN2M0dkQTM1d0ZBVUU2aEZsMVRYb2Z5SHE2cmZadERFZmxuMVNaVjNzUE5pNzRRM3QtMkVyb0p4TU1Melh1TUxWeFNrSWtENFhYNkptNUJxX3N0OTRvUFNKSkw1b25UTE5QTmtHZE8zTlVFM3pxZmt1ZUxHWF9vWXhrN1ZrRi13aXU1M2Z4c0hrcDVZTWRqdXBlV3hFa29NM2ZRM3g5cFhjeHZqYURFeUlBazJhMnFKZ0N5dC1PMEFueFpsUklWOFlLc0JtNEw5bkN3cFhPb3Q1VHE1bXFVbmpLM2JLdmI2X0xCeUxrdFNOXzBKVXJTYTM5ZDlDVEJEMFlmY1JrOFhaMV9GQ3g4ME1YalRiUU96ZTNzVjhpVXhiUXR1enI4WHhHVnRuOEdXMWFqTk9nQQ?oc=5",
    "date": "2026-11-26T06:00:21+00:00",
@@ -7494,17 +7516,6 @@
    "abstract": "Des guerriers qui aimaient la coiffure : une figurine viking retrouvée dans les réserves d'un musée bouleverse notre image des Vikings, révèle une étude &nbsp;&nbsp; Science et vie",
    "doi": null,
    "first_seen": "2026-11-30T17:01:30+00:00",
-   "alt": null
-  },
-  {
-   "title": "L’argent au château. XXXIVe colloque des Rencontres d’archéologie et d’histoire en Périgord (Périgueux) - Fabula, la recherche en littérature",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb01FRjV3WXpEVnd1WndFUHVOMVhBc2tTNTF5bTZmMjlJYURGZHBTcGFDZG1ISVZ2UDJvcUxWS1NXWG9QZE5iQUlqQlFaVWtZaFA0NUUySTEySFlvNnh1YnF4YndEX1F4OFR3X1pPbEpGdF9SUGlIckVTeXgtNmNVZW5ZVzZxU3RVNm9vTXE3d1B2SWhlZi01MUREeWt5aWFoTFRNMEhuTzVaTDNuTl9DQUN0OUxrX3JRLVA4ZC1mM0lCUQ?oc=5",
-   "date": "2026-11-26T05:41:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "L’argent au château. XXXIVe colloque des Rencontres d’archéologie et d’histoire en Périgord (Périgueux) &nbsp;&nbsp; Fabula, la recherche en littérature",
-   "doi": null,
-   "first_seen": "2026-11-28T14:17:21+00:00",
    "alt": null
   },
   {
