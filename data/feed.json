@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T02:58:32+00:00",
+ "generated_at": "2026-12-13T06:51:04+00:00",
  "counts": {
-  "total": 3820,
+  "total": 3821,
   "journal": 1284,
-  "media": 2536,
+  "media": 2537,
   "new_this_run": 38
  },
  "items": [
@@ -148,6 +148,17 @@
    "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Bordeaux : un laboratoire d’archéologie dans une boîte de 77 cm - laclepublique.fr",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOanVPTFpTMHk1T3lMdUNYTHZlNmgtbGtsUzNSekllVnhsanpqQnQyQXVlZjVvOS1jZXdpVGJZa0NxMWlNNlFjQzB4Q2w2aHZqWDJMbzNVMWlDUF96aHJDNHN0WVluM1pwVWZkLUtfWjRhSTJZTUNYQjFwYnRQWVVtQ0RmWXowQzR0ZDNPbTNzSmZSaTNrdWhzbEkzTm8?oc=5",
+   "date": "2026-12-12T02:55:58+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Bordeaux : un laboratoire d’archéologie dans une boîte de 77 cm &nbsp;&nbsp; laclepublique.fr",
+   "doi": null,
+   "first_seen": "2026-12-13T06:51:04+00:00",
    "alt": null
   },
   {
