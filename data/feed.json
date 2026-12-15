@@ -1,12 +1,56 @@
 {
- "generated_at": "2026-12-14T22:50:28+00:00",
+ "generated_at": "2026-12-15T08:42:20+00:00",
  "counts": {
-  "total": 3858,
+  "total": 3859,
   "journal": 1285,
-  "media": 2573,
-  "new_this_run": 62
+  "media": 2574,
+  "new_this_run": 39
  },
  "items": [
+  {
+   "title": "Ursides : une pluie d'étoiles filantes en cadeau de fin d'année",
+   "link": "https://www.sciencesetavenir.fr/espace/systeme-solaire/ursides-la-pluie-d-etoiles-filantes-qui-amorce-la-fin-d-annee_196854?xtor=RSS-9",
+   "date": "2026-12-15T07:53:21+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Actif du 17 au 26 décembre, l'essaim de météores des Ursides devrait atteindre&nbsp;son maximum en 2026 dans la nuit du 22 au 23 décembre. Cette pluie d'étoiles filantes se déplace très lentement, à environ 33 kilomètres par seconde.",
+   "doi": null,
+   "first_seen": "2026-12-15T08:42:20+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 15 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-15T07:00:08+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Des échanges culturels mais aussi génétiques existaient dans toute l’Europe au Gravettien, il y a 30 000 ans - Pour la Science",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbWZWTnFDaUN1MHNBU2d6eDJZWHJzWkpsdGdVekxkZ2pCNnFyaFF5S0lraTVibHAwZDFRV1Zhb0MwV3RoX1drRFE3T2lwNkV6OE9uT1JNbGE2LXZ2VkJ4SWh5cHdmWjdBaHJJZ1ppN2JGay03MlZ0QWFPZFhoSDNsZTRZMElHNGQyLUJCRmZQRWVYc3I2T3lYWnFyUnUzZERHRGsyTFlldWpKZV8wQ1plYjdWeGhkdG1ndmh6X0t6WDdqMjRJcnVSeVVoMzg0Z1dPTW9pakJxUkViY0R2U2dDUVVHZjQ?oc=5",
+   "date": "2026-12-15T07:00:02+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Des échanges culturels mais aussi génétiques existaient dans toute l’Europe au Gravettien, il y a 30 000 ans &nbsp;&nbsp; Pour la Science",
+   "doi": null,
+   "first_seen": "2026-12-15T08:42:20+00:00",
+   "alt": null
+  },
+  {
+   "title": "Italie : une épée vieille de 3 300 ans découverte au fond d’un lac est encore tranchante - Epoch Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVZnUGRqR19fVmMzMXFIOG5OempuUG1WMVFpZVVfWXo1WkVRVVY1ZDFlYU0yVEdsSDJIb2JzNHU0VzFkSS1HYzZHRXpLcnczZ2E3c1lDU0RRdWZXQnRCanRZRnlXTzkxalVvcmRuWm5OSFF1aFB6bnVLTEoybUpTUG0tRzE3VXpYZGRoOW95dkZGdGl1cTE1YUxTX25wQXY0ZXhPVGthQ2xiNk81ZTJsYkM3emdhajZQeVFVcmxn?oc=5",
+   "date": "2026-12-15T06:35:05+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Italie : une épée vieille de 3 300 ans découverte au fond d’un lac est encore tranchante &nbsp;&nbsp; Epoch Times",
+   "doi": null,
+   "first_seen": "2026-12-14T22:50:28+00:00",
+   "alt": null
+  },
   {
    "title": "Three-dimensional pore morphology and the reconstruction of water conditions in bronze casting mould production",
    "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002840?dgcid=rss_sd_all",
@@ -14,17 +58,6 @@
    "source": "Journal of Archaeological Science",
    "kind": "journal",
    "abstract": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Yi Gao, Zhenfei Sun, Aoyu Guo, Yongqiang Yu, Siran Liu",
-   "doi": null,
-   "first_seen": "2026-12-14T22:50:28+00:00",
-   "alt": null
-  },
-  {
-   "title": "Italie : une épée vieille de 3 300 ans découverte au fond d’un lac est encore tranchante - Epoch Times",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVZnUGRqR19fVmMzMXFIOG5OempuUG1WMVFpZVVfWXo1WkVRVVY1ZDFlYU0yVEdsSDJIb2JzNHU0VzFkSS1HYzZHRXpLcnczZ2E3c1lDU0RRdWZXQnRCanRZRnlXTzkxalVvcmRuWm5OSFF1aFB6bnVLTEoybUpTUG0tRzE3VXpYZGRoOW95dkZGdGl1cTE1YUxTX25wQXY0ZXhPVGthQ2xiNk81ZTJsYkM3emdhajZQeVFVcmxn?oc=5",
-   "date": "2026-12-14T21:59:57+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Italie : une épée vieille de 3 300 ans découverte au fond d’un lac est encore tranchante &nbsp;&nbsp; Epoch Times",
    "doi": null,
    "first_seen": "2026-12-14T22:50:28+00:00",
    "alt": null
@@ -258,17 +291,6 @@
    "abstract": "Chez les bonobos, les femelles sont les principales chasseuses. Une observation qui fait écho à une question complexe : les femmes préhistoriques chassaient-elles elles aussi ? Les découvertes archéologiques récentes invitent à revoir le modèle traditionnel de « l'homme chasseur ».",
    "doi": null,
    "first_seen": "2026-12-14T22:50:28+00:00",
-   "alt": null
-  },
-  {
-   "title": "Daily Quiz: 14 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-14T07:00:08+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   },
   {
@@ -52518,17 +52540,6 @@
    "source": "Smithsonian — History",
    "kind": "media",
    "abstract": "Newly uncovered documents reveal the story of David Maltbie, who relayed intelligence to the patriots in 1776, narrowly avoiding execution as a spy",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Données chiffrées de l’archéologie préventive au 1er août 2026 - Ministère de la Culture",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMll2Zi1MQkdwaUgzMzNCWHllZ1lYTWRycG1LeWlYa1d3R1NsWDZ1OEtGM3dlMFBPZGdQVmFZU29WMVZfbHdSSk8zUEY5ZHptazFkYnlyY0U3N1V6N1BwWVhjbmlaZ1JJT1MyLWE3UGt2NHNxaFN4MTNmejJmNkFBR19rTkNEay1YV25wVHVnWjlvNno2NzRtU1NrajVJS1d3eVZ4dVlMMHNZV1phX1lXS1dzQUlMWTlLMVdJdHhxcVpQSmNVLVlpdXhrYjgyR2d2Y05SU3kzaTB2RC1lcVhEQzhxOE9EcXJiUkxkTGsxTW5qM2xyVjh2Um9TTGNORlQ3ajRxdA?oc=5",
-   "date": "2026-08-17T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Données chiffrées de l’archéologie préventive au 1er août 2026 &nbsp;&nbsp; Ministère de la Culture",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
