@@ -1,12 +1,34 @@
 {
- "generated_at": "2026-12-16T05:03:05+00:00",
+ "generated_at": "2026-12-16T08:03:58+00:00",
  "counts": {
-  "total": 3904,
-  "journal": 1300,
+  "total": 3994,
+  "journal": 1390,
   "media": 2604,
-  "new_this_run": 36
+  "new_this_run": 127
  },
  "items": [
+  {
+   "title": "Daily Quiz: 16 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-16T07:00:14+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Une innovation à base de coquillages pour rafraîchir les toitures",
+   "link": "https://www.sciencesetavenir.fr/fondamental/des-coquilles-de-mollusques-pour-rafraichir-les-toits_196565?xtor=RSS-10",
+   "date": "2026-12-16T07:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "La peinture blanche sur les toits réfléchit la chaleur du soleil et rafraîchit ainsi les bâtiments. Une start-up utilise des coquilles de mollusque pour la produire, un procédé plus écologique que l’extraction de la craie.",
+   "doi": null,
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": null
+  },
   {
    "title": "Pottery of the Asurini do Xingu indigenous people: Ethnoarchaeology among an amazonian community of practice",
    "link": "https://www.sciencedirect.com/science/article/pii/S0278416526000863?dgcid=rss_sd_all",
@@ -499,6 +521,25 @@
    "alt": null
   },
   {
+   "title": "In This Issue",
+   "link": "https://www.pnas.org/doi/abs/10.1073/iti5026123?af=R",
+   "date": "2026-12-15T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/iti5026123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
    "title": "Ursides : une pluie d'étoiles filantes en cadeau de fin d'année",
    "link": "https://www.sciencesetavenir.fr/espace/systeme-solaire/ursides-la-pluie-d-etoiles-filantes-qui-amorce-la-fin-d-annee_196854?xtor=RSS-9",
    "date": "2026-12-15T07:53:21+00:00",
@@ -507,17 +548,6 @@
    "abstract": "Actif du 17 au 26 décembre, l'essaim de météores des Ursides devrait atteindre&nbsp;son maximum en 2026 dans la nuit du 22 au 23 décembre. Cette pluie d'étoiles filantes se déplace très lentement, à environ 33 kilomètres par seconde.",
    "doi": null,
    "first_seen": "2026-12-15T08:42:20+00:00",
-   "alt": null
-  },
-  {
-   "title": "Daily Quiz: 15 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-15T07:00:08+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   },
   {
@@ -1678,6 +1708,120 @@
    "alt": null
   },
   {
+   "title": "Phenotypic noise drives evolutionary dynamics in adapting populations",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623381123?af=R",
+   "date": "2026-12-11T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceFor over six decades, diffusion approximations in evolutionary dynamics have enabled fundamental results and methods in population genetics, for example, by helping form the basis of many predictive frameworks for microbial evolution. However, ...",
+   "doi": "10.1073/pnas.2623381123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "An ancestral mitochondrial DNA insertion disrupts RNAi and enables persistence of a novel mycovirus in Cryptococcus neoformans",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2632969123?af=R",
+   "date": "2026-12-11T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceDespite its broad conservation, RNA interference (RNAi) has been repeatedly lost across fungal lineages, yet the biological consequences remain poorly understood. We previously found that RNAi loss leads to hypermutation and antimicrobial drug ...",
+   "doi": "10.1073/pnas.2632969123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Heterogeneity of immune escape mechanisms in adult de novo acute myeloid leukemia",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2631923123?af=R",
+   "date": "2026-12-11T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceTo better understand mechanisms of immune escape in Acute Myeloid Leukemia (AML), we evaluated the lymphoid cells in the presentation bone marrow samples from 59 AML patients. We identified a subset of patients with nonactivated (“naïve”-like) ...",
+   "doi": "10.1073/pnas.2631923123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Beyond the flat-band paradigm: Open orbits as a route to correlated states in dispersive moiré minibands",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2627298123?af=R",
+   "date": "2026-12-11T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceFractional Chern insulators, exotic states in which electrons organize into topological phases carrying fractional charge, have largely been understood within a flat-band framework. We identify a mechanism by which the essential ingredients ...",
+   "doi": "10.1073/pnas.2627298123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Field-controlled dissipationless transport in bilayer M2X3: A route to topological transistors",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2619494123?af=R",
+   "date": "2026-12-11T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceExternal-field control of dissipationless topological states is a key challenge for energy-efficient electronics. We identify bilayer M2X3Kagome lattices as a tunable platform. Using a neural-network-optimized model, we show that an external ...",
+   "doi": "10.1073/pnas.2619494123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Wind farms as sensor arrays of turbulent boundary layer spatiotemporal flow structure",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623677123?af=R",
+   "date": "2026-12-11T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceWind farms supply an increasing share of the world’s electricity, but the temporal variability of the supplied power poses inherent challenges, because fluctuations can affect grid balancing, and reliability. There is great interest in ...",
+   "doi": "10.1073/pnas.2623677123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
    "title": "Décès lors d'un appel au Samu : les femmes \"davantage confrontées à une minimisation de leurs symptômes\"",
    "link": "https://www.sciencesetavenir.fr/sante/deces-lors-d-un-appel-au-samu-les-femmes-davantage-confrontees-a-une-psychologisation-de-leurs-symptomes_196810?xtor=RSS-16",
    "date": "2026-12-11T07:34:27+00:00",
@@ -2080,6 +2224,234 @@
    "doi": null,
    "first_seen": "2026-12-10T20:57:30+00:00",
    "alt": null
+  },
+  {
+   "title": "Arrested order propagation in amorphous assemblies of anisometric colloids",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620332123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceStructural disorder is a functional feature in many materials, enabling properties that perfect crystals cannot provide. Yet how particle-level irregularity stabilizes noncrystalline states remains difficult to establish because atomic and ...",
+   "doi": "10.1073/pnas.2620332123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Uncovering the cryptic dual-anchor mechanism underlying exceptional membrane stability of α-hemolysin",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2621954123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. Significanceα-Hemolysin is the pore-forming toxin that launched nanopore DNA sequencing. It retains its stability even at boiling temperatures and in harsh chemicals. This robustness has long been attributed solely to its small transmembrane β-barrel, but ...",
+   "doi": "10.1073/pnas.2621954123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Activation of KCNQ4 reveals a peripheral inhibitory mechanism for visceral pain",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2621107123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceVisceral pain remains a major clinical challenge with limited nonopioid therapeutic options. In this study, we identify KCNQ4, a voltage-gated potassium channel, as a druggable regulator of visceral nociception, with functional roles in both ...",
+   "doi": "10.1073/pnas.2621107123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Global nonlinear thresholds and seasonal timing of urban vegetation cooling",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620906123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceMore vegetation can cool cities, but the benefit varies geographically and does not increase indefinitely. Modeled cooling was strongest under hot, dry, and high-radiation conditions, while progressively larger increases in vegetation ...",
+   "doi": "10.1073/pnas.2620906123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Synergistic action of tandem RRM domains directs tethered repetitive binding of hnRNPA1 on telomeric ssDNA for the RPA-to-POT1 switch",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2612587123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceTelomere maintenance requires the timely exchange of single-stranded DNA–binding proteins to coordinate genome replication and chromosome end protection. However, how such protein replacement occurs efficiently despite large differences in ...",
+   "doi": "10.1073/pnas.2612587123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Flapping wings amplify pitch stability: Insights from a robotic bird",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2614647123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificancePassive stability has important implications for flight control in birds and bats as it describes how a flier naturally responds to perturbations. Here we show that increasing the frequency or amplitude of flapping shifts the flier toward a ...",
+   "doi": "10.1073/pnas.2614647123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "A cluster-level rheological mechanism for flow-accelerated α-synuclein fibrillation",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2617222123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceAmyloid fibrillation is usually discussed in terms of protein sequence, structure, and biochemical interactions, whereas the role of physical flow in living tissues has received much less attention. Here we show that weak deformation flow can ...",
+   "doi": "10.1073/pnas.2617222123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Minimally disturbed terrestrial ecosystems continued to function as carbon sinks during 2000–2024",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2611696123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceMinimally disturbed terrestrial ecosystems have served as carbon sinks over the past century, yet their magnitude and stability in recent decades remain poorly understood. By integrating eddy covariance observations, remote sensing, and ...",
+   "doi": "10.1073/pnas.2611696123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Unlocking the potential of rice ratooning for sustainable global rice supply",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2630328123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceGlobal rice cultivation faces multiple challenges: labor shortage, water scarcity, low profitability, and the need to greatly reduce negative environmental impacts. Here we demonstrate that modern rice ratooning technologies have substantial ...",
+   "doi": "10.1073/pnas.2630328123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Active displacement: A mechanism for peptide self-editing by major histocompatibility complex class I molecules",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2618223123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceBy binding peptides, major histocompatibility complex class I (MHC-I) molecules can initiate adaptive immune responses. The genes encoding MHC-I are highly polymorphic, producing MHC-I proteins with different peptide binding preferences and ...",
+   "doi": "10.1073/pnas.2618223123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Novelty-driven explorer entry fuels the collective acceleration of innovation",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2610358123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceInnovation often exhibits explosive, “hockey-stick” growth, suggesting an acceleration in human creativity. While collective output surges, individual productivity remains stable, bounded by cognitive and temporal constraints. We provide a ...",
+   "doi": "10.1073/pnas.2610358123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Federated attention for collective intelligence in large language models",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623763123?af=R",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceCollective intelligence is moving into machines. When self-driving cars merge or hospitals weigh a diagnosis, today’s systems force a choice between pooling private inputs into a central model and reasoning from incomplete local views. We show ...",
+   "doi": "10.1073/pnas.2623763123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
   },
   {
    "title": "À 2 600 m d'altitude dans les Alpes suisses, des archéologues déterrent un collier de bronze laissé là il y a 4 000 ans et qui raconte les voyages de l'époque - Science et vie",
@@ -2516,6 +2888,329 @@
    "alt": null
   },
   {
+   "title": "Science diplomacy games help researchers prepare for an increasingly complex world",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2641327123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2641327123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Profile of Francis Halzen: 2026 Nobel laureate in Physics",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2637349123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. Francis Halzen is a Belgian-American theoretical physicist who after his PhD spent several years at various major research centers before becoming a professor at the University of Wisconsin-Madison. He is known for his work in elementary particle theory ...",
+   "doi": "10.1073/pnas.2637349123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Digital literacy alters engagement with emotionally manipulative political content on social media",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2618942123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceAlgorithmically curated short-video platforms reward emotional manipulation, threatening the quality of political discourse—particularly in elections, where political actors instrumentalize such content. Whether brief, scalable interventions ...",
+   "doi": "10.1073/pnas.2618942123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Fissiogenic xenon reveals extensive degassing of Earth’s deep mantle",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2622392123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificancePrimitive helium and neon isotope signatures in mantle plume sources have long been interpreted as evidence that Earth’s deep mantle preserves an isolated, largely undegassed reservoir of primordial volatiles. Xenon provides a more direct test ...",
+   "doi": "10.1073/pnas.2622392123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Inducible activation of small GTPases reveals direct effector recruitment and signaling dynamics",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2625598123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceRAS GTPases control numerous cellular processes, but identifying which downstream proteins they engage in cells remains challenging. Growth factors activate multiple pathways simultaneously, obscuring responses driven by individual RAS family ...",
+   "doi": "10.1073/pnas.2625598123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "How fault-zone damage geometry controls earthquake rupture regimes",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2619762123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceNatural faults are surrounded by a damage zone that can influence rupture type and intensity, yet its role in earthquake rupture dynamics is poorly constrained. Using laboratory earthquake experiments with controlled off-fault damage ...",
+   "doi": "10.1073/pnas.2619762123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Self-targeting hydrophobic tagging degrader for STEAP1 in prostate cancer therapy",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2627945123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceWe report tetra[4-(carboxyl)piperidin-1-yl]C60epoxide (TCPC) as a first-in-class self-targeting hydrophobic tagging degrader for Six-transmembrane epithelial antigen of the prostate 1 (STEAP1), a transmembrane oncoprotein overexpressed in ...",
+   "doi": "10.1073/pnas.2627945123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Exact online learning of deep spatiotemporal neural networks via decoupled and scalable dependency traces",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2617464123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceReal-time online learning from streaming data is central to developing autonomous AI systems and understanding how biological neural circuits adapt continuously. Yet current online learning methods are often restricted to shallow or ...",
+   "doi": "10.1073/pnas.2617464123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Diet-induced MASH liver fibrosis promoted by EphB2 can be targeted by a small-molecule tetramerization inhibitor",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2608076123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceThe Eph/Ephrin signaling system is now emerging as a central player in the pathogenesis of organ fibrosis. We found that EPHB2 was overexpressed in the livers of patients with advanced metabolic dysfunction-associated steatohepatitis (MASH) ...",
+   "doi": "10.1073/pnas.2608076123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4–PHR1 module",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2615019123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceSoil phosphorus availability severely constrains crop productivity. Despite significant progress in dissecting plant phosphate starvation signaling pathways, whether heterotrimeric G proteins, key signal transducers in eukaryotes, participate ...",
+   "doi": "10.1073/pnas.2615019123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Kinetically and thermodynamically driven spontaneous formation of PtCu-based core–shell nano-octahedra for enhanced oxygen reduction",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2619662123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceCore–shell metal nanostructures have attracted increasing interest because their structural and compositional versatility enables enhanced catalytic properties. However, one-pot synthesis of morphology-controlled core–shell nanocrystals ...",
+   "doi": "10.1073/pnas.2619662123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Optimal interactions for addressable self-assembly",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623361123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceAddressable self-assembly is a physical process where a collection of distinct building blocks in a fluid spontaneously forms a target structure. It forms the foundation of DNA nanotechnology, and it models how complex molecules assemble ...",
+   "doi": "10.1073/pnas.2623361123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Programmable symbiotic 3D biointerfaces for volumetric tissue interrogation",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2615830123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceBioelectronic interfaces capable of accessing signals throughout three-dimensional (3D) tissues are important for tissue engineering and organ-on-chip systems. However, existing technologies are often limited to surface recordings or require ...",
+   "doi": "10.1073/pnas.2615830123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "A conserved type III effector protein modulates pathogen-associated organ abscission in apple and Arabidopsis",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2614794123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificancePlants can shed infected organs through abscission, physically removing tissues that support pathogen growth and spread. Whether bacterial pathogens actively manipulate this defense has remained unclear. Here, we show that bacterial T3Es can ...",
+   "doi": "10.1073/pnas.2614794123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2627256123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceNative plastid gene expression relies on protein-dependent RNA processing, which often creates competition with host genes and limits engineering efficiency. Here, we introduce a hepatitis delta virus ribozyme (HDVR) as a protein-independent ...",
+   "doi": "10.1073/pnas.2627256123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "A plant virus–derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2632785123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceCircular RNAs encoded by viruses have been increasingly recognized as regulators of infection in animal systems, but their function in plant–virus interactions remain poorly understood. Here, we identify and functionally characterize rice ...",
+   "doi": "10.1073/pnas.2632785123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Protease-driven remodeling of stabilization networks during adenovirus assembly",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2625588123?af=R",
+   "date": "2026-12-09T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceAdenoviruses cause disease and are major platforms for gene delivery, yet how their capsids are built and primed for infection remains incompletely understood. High-resolution cryo-EM structures of empty particles arrested at successive ...",
+   "doi": "10.1073/pnas.2625588123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
    "title": "Les monts Al-Tuwal, un patrimoine archéologique remarquable au nord de Hail - وكالة الأنباء السعودية",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtWXBqUHFWWnBLNi1Pc01wUDdxRTJFLVppQV85M05VaGY3LTRJb05YcFNhNXA4Zk5tWVdnUnNPaVF3VW1ETE1heVpn?oc=5",
    "date": "2026-12-09T06:57:34+00:00",
@@ -2928,6 +3623,348 @@
    }
   },
   {
+   "title": "Extrasynaptic GABAergic inhibition scales with extracellular space volume",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2600875123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceExtrasynaptic tonic γ-aminobutyric acid (GABA) mediated inhibition is a fundamental modulator of excitability throughout the brain. It is commonly investigated from the stance of GABA release mechanisms, receptors, and transporters, though ...",
+   "doi": "10.1073/pnas.2600875123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Roles of seeding and memory in fibril formation of serum amyloid A protein",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2614139123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceAmyloid A (AA) amyloidosis is characterized by the deposition of amyloid fibrils composed of serum amyloid A (SAA) protein. Multiple polymorphic structures of murine SAA fibrils have been resolved by cryo-EM. However, the origin of the ...",
+   "doi": "10.1073/pnas.2614139123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "MRI-based dental maturity in newborns reflects prenatal exposures and predicts timing of primary tooth eruption",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2618120123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificancePrimary tooth development begins before birth and is shaped by intrauterine experience, with consequences for eruption timing, enamel quality, childhood caries, and lifelong oral health. Yet newborn dentition has been difficult to study ...",
+   "doi": "10.1073/pnas.2618120123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Hybrid human–AI societies balance creativity and diversity",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2610278123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceAs generative AI becomes increasingly embedded in human societies, understanding its impact requires looking beyond individual humans and machines to the collective systems they create. We embedded human and AI participants within social ...",
+   "doi": "10.1073/pnas.2610278123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Fractional phase slips across the charge-density-wave domain walls in 1T-TiSe2",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2619386123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceCharge-density waves are among the most important collective electronic states in quantum materials, yet their microscopic origin often remains difficult to determine because lattice and electronic effects are strongly intertwined. In ...",
+   "doi": "10.1073/pnas.2619386123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "H2AK5 acetylation supports Lgr1 transcription required for male courtship target selectivity in Drosophila",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2616794123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceThe physiological functions of individual histone acetylation sites remain difficult to define because chromatin regulators generally act on many substrates and genes. During broader characterization of histone mutants, we unexpectedly found ...",
+   "doi": "10.1073/pnas.2616794123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Structure-informed evolutionary analysis of the meiotic recombination machinery",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2536189123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceMeiotic recombination—the shuffling of genetic material during reproductive cell formation—is essential for fertility across all sexually reproducing organisms. Paradoxically, the proteins mediating recombination evolve rapidly despite their ...",
+   "doi": "10.1073/pnas.2536189123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Controlled delivery of a neurotrophic factor in the adult mouse brain using engineered microglia",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2525956123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceEngineered microglia could provide a powerful platform for delivering biologic therapies within the brain, potentially overcoming limitations imposed by the blood–brain barrier. Here, we show that transplanted microglia engineered to express ...",
+   "doi": "10.1073/pnas.2525956123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "USP8 deubiquitinates Neuroligin 2 to control inhibitory synapse stability and autism-like behavior",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2616319123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceNeural circuits rely on a precise balance between excitation and inhibition, and disruption of this balance contributes to autism spectrum disorders. However, the mechanisms that maintain inhibitory connections remain poorly understood. Here, ...",
+   "doi": "10.1073/pnas.2616319123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Sulfide is a keystone metabolite for gut immunity and oral immunization",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2624745123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceThe metabolic output of the microbiome is a key regulator of homeostasis in the body and is responsible for many of the positive impacts associated with commensal microbes. Here, we describe how a highly concentrated gaseous metabolite in the ...",
+   "doi": "10.1073/pnas.2624745123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Giant magnetocaloric effect in a high-spin Shastry–Sutherland dipolar magnet",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2603196123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceIn the design of advanced magnetic refrigerants, simultaneously achieving an ultra-low cooling temperature and a large entropy change remains a significant challenge. Frustrated magnets have recently emerged as promising sub-Kelvin coolants. ...",
+   "doi": "10.1073/pnas.2603196123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "G proteins of the G12 family function as key regulators of the activity of mouse AgRP neurons",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2625707123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceObesity and obesity-associated disorders have emerged as a global health emergency. Agouti-related peptide (AgRP) neurons of the hypothalamus play a central role in promoting food intake. The activity of these neurons is critically regulated ...",
+   "doi": "10.1073/pnas.2625707123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "PRISM: A conserved transcription factor module diversifies plant phytoalexin metabolism",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2609981123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificancePlants respond to pathogens using conserved signaling pathways, yet different species produce distinct antimicrobial metabolites called phytoalexins. The basis for this divergence has remained unclear. Here, we identify Phytoalexin Regulators ...",
+   "doi": "10.1073/pnas.2609981123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Decoding bispecific antibody developability: Design rules and predictive models from a 160-member library",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2629543123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceBispecific antibodies enable unique therapeutic mechanisms, yet combining validated parental antibodies into functional multichain architectures often triggers unpredictable biophysical liabilities. Using a systematic dataset of 160 bispecific ...",
+   "doi": "10.1073/pnas.2629543123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Structural and functional consequences of two Leigh syndrome mutations in respiratory complex I",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2628855123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceMitochondrial diseases like Leigh syndrome disrupt cellular energy production, causing severe neurological decline in children. Mutations in respiratory complex I, an essential enzyme in this process, are a major cause, but their precise ...",
+   "doi": "10.1073/pnas.2628855123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "On the origin and adaptation of alkaliphilic bacteria in deep geological time",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620858123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceAlkaliphilic bacteria occur across distantly related bacterial lineages, raising the question of how adaptation to high-pH environments evolved repeatedly. By reconstructing ancestral habitats and gene content, we show that alkaliphily arose ...",
+   "doi": "10.1073/pnas.2620858123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Can grant evaluation still distinguish scientific excellence?",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623433123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. Grant peer review increasingly depends on fine-grained numerical scores to rank many formally excellent proposals. In the era of generative and agentic AI, this architecture may be losing resolution. We analyze score-distribution data from European Union ...",
+   "doi": "10.1073/pnas.2623433123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Increased US tropical cyclone risk in the wake of a “super” El Niño event",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2628740123?af=R",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. The El Niño-Southern Oscillation (ENSO) is among the most influential modes of climate variability on Earth, dramatically reshaping global weather patterns. It is therefore a driver of regional extremes and has been recognized as a key risk predictor for ...",
+   "doi": "10.1073/pnas.2628740123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
    "title": "Pamiers au fil de l’eau : l’eau et les lavoirs (6) - ladepeche.fr",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0REMGpBMFRDRk8tc0dzSlJsUnRGTTdiSEdyclJtXzZpbENEVFgwT0ZFWUZEdUQyVlNuSHIwdHRuLXNkWlVvX1JCYU9BZTg1WjEtVFEzaFExbXQxV0x2QnNZMXJITHREOUxoWDFmTXNQa3oyRzhGZUZyWjdTMmlhR1M1M2F2blhlMFBHMTJYbjdHRFNfZlIyeQ?oc=5",
    "date": "2026-12-08T04:15:00+00:00",
@@ -3271,6 +4308,576 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-12-07T17:09:07+00:00"
+   }
+  },
+  {
+   "title": "Real-time embodied inference in social interaction supports early word learning",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2625301123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceHuman culture is transmitted with remarkable efficiency through everyday interaction, including the interactions through which children learn language. Yet how these interactions support learning moment-to-moment remains difficult to capture. ...",
+   "doi": "10.1073/pnas.2625301123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "A molecular switch in ORF3a drives the sustained attenuation of post-BA.1 Omicron",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2633046123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceSevere Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Omicron variant combines high transmissibility with low virulence, a phenotype typically attributed to Spike mutations. We found that a single conserved non-Spike mutation, ORF3a ...",
+   "doi": "10.1073/pnas.2633046123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Matrix stiffness directs ER–mitochondria calcium coupling through αTAT1-dependent microtubule acetylation to regulate biomineralization",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2605810123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceMechanical stiffening is a defining feature of tissue development and disease; however, the mechanism by which tissue-level forces are translated into intracellular calcium handling that powers mineral formation remains unclear. We identify a ...",
+   "doi": "10.1073/pnas.2605810123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "LRP4 and VLDLR are host entry factors for Rift Valley fever virus",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2621327123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceRift Valley fever virus (RVFV) poses a growing global threat with no approved human therapies. LRP1 has already been reported to be a bona fide entry factor for RVFV. This work further reveals that RVFV hijacks two members of the low-density ...",
+   "doi": "10.1073/pnas.2621327123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Microfluidic probe for drug response analysis in intact patient-derived brain-tumor slices",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2625636123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceWhile brain tumors exhibit pronounced heterogeneity and are often associated with poor prognosis, tools to guide patient-specific therapy remain limited. To address this issue, we have developed an open space microfluidic platform that enables ...",
+   "doi": "10.1073/pnas.2625636123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "The deubiquitinase AMSH3 maintains Arabidopsis immune homeostasis by deubiquitinating and stabilizing the MAPK kinase kinase MEKK1",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2614709123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificancePlant immune homeostasis ensures the balance between immunity and growth and thus is essential for plant fitness and survival. Protein ubiquitination antagonistically regulated by ubiquitinating and deubiquitinating enzymes (DUBs) plays ...",
+   "doi": "10.1073/pnas.2614709123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Insufficient tRNA triggering ribosome-associated quality control causes male sterility in a two-line hybrid rice",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2634456123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceThermo-sensitive genic male sterility 5(tms5) mutants, which are widely employed in two-line hybrid rice breeding, lead to lower levels of mature transfer RNAs (tRNAs) at restrictive temperatures. But how tRNA insufficiency specifically ...",
+   "doi": "10.1073/pnas.2634456123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Bottom–up and generative computations uniquely explain neural responses across distinct social brain regions",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceThe ability to recognize social interactions is central to humans’ daily lives and engages brain regions supporting social perception and mental-state-inference. The neural computations underlying this ability, however, are poorly understood. ...",
+   "doi": "10.1073/pnas.2538046123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Structural basis of multimodal adsorption and infection initiation by Vibrio phage Peru-2",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620378123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceVibriophages play important ecological and evolutionary roles, yet the structural basis underlying their host recognition and adsorption strategies has remained poorly understood. Here, we determine the overall architecture ofVibriophage ...",
+   "doi": "10.1073/pnas.2620378123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Agency boosts sensitivity to social interactions through active information seeking",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2538054123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceHumans are especially attuned to social information in their environment. While people can quickly and accurately detect social interactions using limited visual information, it is not fully clear if and how sensitivity to this information ...",
+   "doi": "10.1073/pnas.2538054123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Private value of mangrove coastal protection benefits",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2611407123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceEcosystem benefits are rarely valued quantitatively. Despite substantial benefits accruing to individuals and businesses, private investment in habitat conservation and restoration is limited. Mangrove forests have been shown in risk industry ...",
+   "doi": "10.1073/pnas.2611407123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Systematic evaluation of nation-state propaganda in LLM outputs",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2617315123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceLarge language models (LLMs) are an increasingly prominent medium for information seeking. Academics and policymakers are concerned these models may be spreading low-quality information and nation-state propaganda. Existing studies mostly use ...",
+   "doi": "10.1073/pnas.2617315123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Community participation mitigates the negative impact of smartphone adoption on older adults’ subjective well-being",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2612796123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceWe analyze the impact of smartphone use on the subjective well-being (SWB) of the Chinese population aged 16 to 90, with a particular focus on older adults. We confirm the strong digital divide in smartphone adoption. For older adults who ...",
+   "doi": "10.1073/pnas.2612796123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "People integrate physical simulation in social perception: A computational model",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2538058123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificancePeople infer agents’ goals and relationships by considering both what agents want and what their physical interactions make possible. We propose a computational model which reasons about agents’ goals and social relations while accounting for ...",
+   "doi": "10.1073/pnas.2538058123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Repeated divergence of 13- and 17-year cicada life cycles through nonidentical genomic changes",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2622116123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceRevealing the evolutionary history and genetic basis of the repeated divergence of 13- and 17-year life cycles in three species groups ofMagicicadais a longstanding challenge in evolutionary biology. Using whole-genome sequence data, we show ...",
+   "doi": "10.1073/pnas.2622116123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Functional evolution of hindlimb feathers in dinosaurs and birds",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2630188123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceComplex morphological traits can be lost, reappear, and acquire functions far removed from their original roles. By integrating fossils with data from 95% of living bird species, we trace tarsal feathers, which cover the lower hindlimb, across ...",
+   "doi": "10.1073/pnas.2630188123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Half of atoll land becomes unsafe under half a meter of sea level rise due to wave-driven flooding",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2600851123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceLow-lying atoll land has long been recognized as highly susceptible to sea level rise (SLR) and wave-driven flooding. Yet sparse data and limits in resolving wave-driven flooding have constrained efforts to quantify this threat across atolls ...",
+   "doi": "10.1073/pnas.2600851123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Cellular protrusion diversity parallels excitable wave architecture",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2617747123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceCell migration is critical for embryogenesis, immune response, wound healing, cancer metastasis, and a host of other physiological and pathological processes. A diverse array of protrusions has been described to explain different modes of ...",
+   "doi": "10.1073/pnas.2617747123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Reactivating spinal circuits to enable voluntary movement after clinically complete paralysis",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2617723123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceIndividuals diagnosed with motor complete spinal cord injury are typically considered to have little to no potential for voluntary movement, limiting rehabilitation goals and treatment options. Here, we demonstrate that all participants in a ...",
+   "doi": "10.1073/pnas.2617723123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Functional landscape of enhancers that control the blood–brain barrier",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2632220123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceBlood vessels that supply the central nervous system (CNS) possess a specialized permeability barrier named the blood–brain barrier (BBB). DNA segments that control the distinctive pattern of gene expression underlying the BBB have been ...",
+   "doi": "10.1073/pnas.2632220123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Discovery of an antiferromagnetic topological nodal-line Kondo semimetal",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2610245123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceWe present CeCo2P2, a compound that exhibits a coexistence of antiferromagnetic order, Kondo effect, and nontrivial topology. Our work shows it is the only known Kondo lattice where magnetic order arises from nonheavy electrons, with the ...",
+   "doi": "10.1073/pnas.2610245123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Dynamic force representations underlie visual perception of social movements",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2538055123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceForce is often used as a metaphor in describing social relations. We say certain people have a “gravitational pull” that draws others toward them. Conversely, when two people clash, we say they “repel” one another. Here, we show that force is ...",
+   "doi": "10.1073/pnas.2538055123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Computational approaches to perceiving and interpreting social motion",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2637741123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2637741123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Mussels sort metals to build resilient underwater adhesives",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2637864123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2637864123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Pumilio proteins as fine-tuners of the pluripotency-to-lineage transition",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2637862123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2637862123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Rising lake synchrony may portend global resilience loss",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2638862123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2638862123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Does serological boosting establish widespread homotypic dengue reinfection?",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2637098123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2637098123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Correction for Joshi et al., Polycomb Repressive Complex 2 drives flow-sensitive endothelial states underlying vascular inflammation and disease",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2639154123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2639154123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Correction for Tang et al., A deep learning–enabled smart garment for accurate and versatile monitoring of sleep conditions in daily life",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2638566123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2638566123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Reply to Aguiar: The timing and frequency of boosts support immune-mediated protection",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2638594123?af=R",
+   "date": "2026-12-07T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2638594123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
    }
   },
   {
@@ -4248,6 +5855,101 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-12-09T19:02:03+00:00"
+   }
+  },
+  {
+   "title": "Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2600085123?af=R",
+   "date": "2026-12-04T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. Marine heterotrophic bacteria are hidden architects of Earth’s biogeochemical cycles. Through their metabolic networks, they route organic carbon toward growth, respiration, or exudation, regenerate nutrients, and regulate oxygen and carbon dioxide ...",
+   "doi": "10.1073/pnas.2600085123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2535035123?af=R",
+   "date": "2026-12-04T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. Increasing fire activity in the Amazon has garnered widespread scientific and media attention because of the risk it poses to the resilience of some of Earth’s most biodiverse and carbon-rich ecosystems. Satellite data also show increasing fire activity ...",
+   "doi": "10.1073/pnas.2535035123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2628017123?af=R",
+   "date": "2026-12-04T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceTheArabidopsisCol-0 reference accession comprises independently maintained laboratory lineages that have accumulated substantial genetic, epigenetic, and transcriptional divergence since the 1950s. Some lineages are separated by more than ...",
+   "doi": "10.1073/pnas.2628017123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Cousin-marriage associations with intimate-partner violence are not generalizable and do not identify kin protection",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2633129123?af=R",
+   "date": "2026-12-04T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2633129123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
+   }
+  },
+  {
+   "title": "Reply to Sonmez: The original association is stable across weighting specifications, and heterogeneity is anticipated",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2635683123?af=R",
+   "date": "2026-12-04T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.",
+   "doi": "10.1073/pnas.2635683123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
    }
   },
   {
@@ -5681,7 +7383,7 @@
   {
    "title": "Chili : les athlètes français accusés d’avoir dégradé un site archéologique condamnés à une amende salée mais remis en liberté - Libération",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNV1VDU3NPWklrSHlibjBVT3ozODJ0ZDBobEV6UzhaM1lvSS1uSnh0TkdPMThMZjVlbVo0UC1RbEFyS0VoYUpsRGlJM0JDZTBBcklfRi1qZ21RWm90dkh1TlA2TlQ2ZWxUUmpKLTd4UlVyV25Cd0U3a08zYkRZR2phQW00TWM5bDd6NGs4V2F1Vm1YYURESENMdG15QUx1ZlQ2czg1SDJSZmQ4S2hidVRINWJMczR3UWhrSjZMWm9QX1BIcVVjZjFPUi1qelhpUkM0ZVZybUQxbnJTMXdHRW1MT1U5bnBpNnllWlBWZUVxTWZSbG1vXzExMDVIamtnX2RFSy12X1lZT2JJZw?oc=5",
-   "date": "2026-12-02T07:36:00+00:00",
+   "date": "2026-12-02T08:00:00+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Chili : les athlètes français accusés d’avoir dégradé un site archéologique condamnés à une amende salée mais remis en liberté &nbsp;&nbsp; Libération",
@@ -6408,6 +8110,25 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-12-09T19:02:03+00:00"
+   }
+  },
+  {
+   "title": "The unpoppable bubble: Suppressing drainage-induced rupture through vibration",
+   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2615690123?af=R",
+   "date": "2026-12-01T08:00:00+00:00",
+   "source": "PNAS",
+   "kind": "journal",
+   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceBubbles rupture within seconds because gravity drains liquid from their thin films. We show that vertical substrate vibration can effectively suppress this drainage, sustaining bare bubbles for at least 72 h. The mechanism is a vibration-...",
+   "doi": "10.1073/pnas.2615690123?af=R",
+   "first_seen": "2026-12-16T08:03:58+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T08:03:58+00:00"
    }
   },
   {
@@ -53083,17 +54804,6 @@
     "url": "",
     "checked_at": "2026-10-09T21:41:40+00:00"
    }
-  },
-  {
-   "title": "Disparition de Néandertal : la piste du déclin génétique mise à mal - Pour la Science",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGhPUlMtaV9vSnAxT2pHakhRSWh3UnFqYU41c3ZfRkJNVjNMdW9ra0otLUJwblE4X3BfTnBQVWRkN0owR0RwSXQ4Ulo5NlUwU0tWb0o1R3A3c3pwYTJXLVhIUUtGZEhLTThNdmtteE1sN3VEWDlnQ0JxQ21iZTVWX1NpQk45UlFidHJrbmFKMHFnQlpuWllnd3hXWnc2T1ZWXzdvclBueGhqTFFodEJmamozMFBPTW5xNXFfSzZGQko0azV4?oc=5",
-   "date": "2026-08-18T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Disparition de Néandertal : la piste du déclin génétique mise à mal &nbsp;&nbsp; Pour la Science",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
   }
  ]
 }
