@@ -1,12 +1,251 @@
 {
- "generated_at": "2026-12-16T08:03:58+00:00",
+ "generated_at": "2026-12-16T16:02:52+00:00",
  "counts": {
-  "total": 3994,
-  "journal": 1390,
-  "media": 2604,
-  "new_this_run": 127
+  "total": 4000,
+  "journal": 1387,
+  "media": 2613,
+  "new_this_run": 57
  },
  "items": [
+  {
+   "title": "How Ancient Civilizations Used Games and Competition",
+   "link": "https://popular-archaeology.com/article/how-ancient-civilizations-used-games-and-competition/",
+   "date": "2026-12-16T15:50:46+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "Explore how ancient civilizations used games, sports and competition for entertainment, education, religious ceremonies and social interaction.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Exposition Traces, archéologie 39-45, musée de la Libération de Paris - Arts in the City",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXJlaGU5bFdWNWhBamlFMzQ3aDZfRFE2YVo0NFBvTUJPTnI0NDZHbjJ4QWtQNWo0NWlHaU5ORXFlb3RrY281ME45aUx4cUpxd1l4Zk5fZ3NOeC0xZmgzaTlZTnZZU3ZWWEc3ZUl5dFNVd1BIdkZqMlU5eDZtUEhjS2EwelJHci1SNzZHUzdoVW1GRHBxZURwek5qNVJoSE5CUWhXYVV3U2twRVdNb3lKMmFiS1Z2SkU?oc=5",
+   "date": "2026-12-16T14:27:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Exposition Traces, archéologie 39-45, musée de la Libération de Paris &nbsp;&nbsp; Arts in the City",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Scans suggest Villa of Cicero walls at Pompeii still stand half a meter below the surface",
+   "link": "https://archaeologymag.com/2026/12/villa-of-cicero-at-pompeii-beneath-the-surface/",
+   "date": "2026-12-16T14:10:11+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "You might not think to pause while strolling around outside the ancient city of Pompeii. However, just half a meter beneath your feet lie many standing walls from a substantial Roman house. Work began on excavating this property, known as the Villa of Cicero, for Charles of Bourbon (ruler of Naples) in 1748. But soon [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Face aux mutations du secteur spatial, Sophie Adenot appelle l'Europe à prendre son envol",
+   "link": "https://www.sciencesetavenir.fr/espace/exploration/sophie-adenot-une-marche-historique-pour-l-europe-de-se-lancer-dans-le-vol-habite_196864?xtor=RSS-9",
+   "date": "2026-12-16T13:56:47+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Deux mois après son retour de mission à bord de l'ISS, l'astronaute française Sophie Adenot défend l'ambition d'une Europe autonome dans le vol habité. Elle revient sur les enjeux de cette nouvelle étape spatiale dans un entretien.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "AVC : un implant qui se faufile dans le cerveau pour traiter les anévrismes",
+   "link": "https://www.sciencesetavenir.fr/sante/avc-un-implant-qui-se-faufile-dans-le-cerveau-pour-traiter-les-anevrismes_196878?xtor=RSS-16",
+   "date": "2026-12-16T13:48:41+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Des neuroradiologues du CHU de Limoges ont mis au point un implant bioactif pour traiter les anévrismes et prévenir les AVC hémorragiques. Enveloppés de peptides, ces stents nouvelle génération aident l’artère à cicatriser. Explications avec le professeur Aymeric Rouchaud, neuroradiologue.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Le Népal confirme 4627 morts ou disparus dans la catastrophe d'août",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/nepal-la-crue-devastatrice-du-mois-d-aout-a-fait-plus-de-4600-morts-et-disparus_196877?xtor=RSS-15",
+   "date": "2026-12-16T13:27:37+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Quatre mois après la gigantesque crue provoquée par l'effondrement d'un glacier dans l'Himalaya, le Népal annonce un bilan de 4627 morts et disparus. Les analyses ADN se poursuivent pour identifier les victimes de l'une des pires catastrophes naturelles de l'histoire du pays.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "L'armée fait des robots et de l'IA une priorité",
+   "link": "https://www.sciencesetavenir.fr/high-tech/il-marche-sur-quatre-pattes-et-roule-le-robot-nouvelle-generation-developpe-en-haute-garonne_196869?xtor=RSS-12",
+   "date": "2026-12-16T13:05:11+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Navigation autonome, intelligence artificielle, pilotage de drones et robotique terrestre : à Auterive, en Haute-Garonne, la start-up Vigilant Solution développe des technologies destinées à repousser les limites des systèmes autonomes. Son expertise a été retenue par l’armée de terre pour participer au projet de première unité robotique de combat.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Signs of the times: a brief history of deafness",
+   "link": "https://www.historyextra.com/membership/signs-of-the-times-brief-history-deafness-podcast/",
+   "date": "2026-12-16T12:57:55+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Rosamund Oates explores the forgotten history of deafness in early modern England Deaf people in England have often been written out of history – or portrayed as excluded from society. But, according to historian Rosamund Oates, the evidence tells a different story. Speaking to Emily Briffett, she reveals how people who were deaf or hard of hearing in previous centuries were able to marry, worship, work, inherit money and take part in legal life.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archaeologists retrieve and preserve most complete Indigenous pottery vessel ever found in Turks and Caicos",
+   "link": "https://phys.org/news/2026-12-archaeologists-indigenous-pottery-vessel-turks.html",
+   "date": "2026-12-16T12:40:02+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "Several years ago, Mark Parrish, a former conch farmer turned ecotourism operator, was exploring a partially submerged cave in the Turks and Caicos in the Caribbean region. He and a friend, John Garvin, were swimming through sunken chambers in the cave, equipped with specialized underwater caving equipment, when they discovered a large clay bowl just below the waterline that had neatly split down the middle.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+   "date": "2026-12-16T12:38:32+00:00",
+   "source": "ScienceDaily — Archaeology",
+   "kind": "media",
+   "abstract": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Un détectoriste amateur a découvert un vase en bronze de 16,5 cm qui raconte la rencontre de deux peuples européens il y a 3 000 ans - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQeEg4SFREOGZSVERDaV9EbkJHVUlfQ0tWdE5BSm4waFgwVWdMUWRaYTVoVlE1dS15QUd1N1JfV2F6UWJrSkxMendQQy1ENVBveW01anpfVkNiSDE0OGRCdUU4V2pQZXBIRkI5VFltMHlxOWpLVUxRal8taW81VHFQWjhzM2lqNmZXM3hZSlVrcVdmbzVhNnRmbVZ2RFhBT2g4Tjk4NVhsMmM1SFpJZVZaWi1GYnRHZ3FPUk83SzRNdG9IVl8yakhLTnJkaU5XWm1PdG5iN1JDNFBvaVo0WWlPdDJhTW9mdW5od0VCZVFKNWNkb2pWb2FVbGowT0RHek1WSllpNVhOeW9sMTVNYnpKOHRZT2FvUEtMOVF5aDl3?oc=5",
+   "date": "2026-12-16T12:20:59+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Un détectoriste amateur a découvert un vase en bronze de 16,5 cm qui raconte la rencontre de deux peuples européens il y a 3 000 ans &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+   "date": "2026-12-16T12:15:43+00:00",
+   "source": "ScienceDaily — Archaeology",
+   "kind": "media",
+   "abstract": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Depuis 530 millions d'années, une créature creuse des hexagones au fond de l'Océan : les chercheurs tiennent enfin le suspect - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVGtFTktrdzBSWHBjbEFPN1BGSWtKNER5YlEzTlpIV1c3T0ZrZUNKbllIaVZGZm1XTzVyOElaVlBlYUpta1c3bThqRU1BOFg4WWhGcXp3cmVfZEVIb1VoUmJ6SVBEZzA1c3FQZUVlbU1ZQWFEZTZDV0NfdzhMMXhLMmtmZzhGRW9DUFpTZW12ejlzd0E4UG1jamJ0SEZGVDlEY213VDNMTVlFc2w2Y194N2dobWNsMC1ETGp1V1hkeXVIUVVyVjZhVU03NG9WOGJRSDI5dnctWlBMOGJlc054VUQ1cXlack13RTNRRlVWcHRfWXlLSm1fRDg3RmV2U2EwcXNPeDNlZ2l5QXFyNWRXUUtuNHJ2eDlwdHc?oc=5",
+   "date": "2026-12-16T12:00:34+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Depuis 530 millions d'années, une créature creuse des hexagones au fond de l'Océan : les chercheurs tiennent enfin le suspect &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Ancient Egyptian papyrus reveals a 2,200-year-old name correction hidden in its ink",
+   "link": "https://archaeologymag.com/2026/12/egyptian-papyrus-name-correction-hidden-in-ink/",
+   "date": "2026-12-16T11:56:47+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "More than 2,200 years ago, someone altered a lady’s name on a document. Two scientists in Hamburg have now traced that alteration by analyzing the materials in the ink. Olivier Bonnerot and Grzegorz Nehring analyzed a piece of papyrus (a paper-like material) from the Egyptian town of Philadelphia. On the reverse of this document is [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+   "date": "2026-12-16T11:41:05+00:00",
+   "source": "ScienceDaily — Archaeology",
+   "kind": "media",
+   "abstract": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Scandale Nvidia : la chute du géant des puces fait trembler Wall Street",
+   "link": "https://www.sciencesetavenir.fr/high-tech/intelligence-artificielle/scandale-nvidia-la-chute-du-geant-des-puces-fait-trembler-wall-street_196875?xtor=RSS-12",
+   "date": "2026-12-16T11:11:17+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Le titre Nvidia, l'un des plus scrutés à Wall Street, a dévissé de 50 % depuis son sommet de début octobre mais Donald Trump assure avoir cherché à éviter une crise financière en poussant pour un retour de Jensen Huang à la tête du groupe.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Les archéologues mettent en évidence les vestiges d'une agglomération antique sous une ville en Haute-Saône - Actu.fr",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSmlGQk9ZMldTcVNBaW1JWnNTR2F1dEJWbTgyTWZ5bkhZXzBPQjRaR3JNRTdvS0V3bl9laWU1YUxxVEt5Qml2aTE4T1g5THNzQWZsVE9NUUtoMW1MTHE2OFo4NU01MDRqdVZna0otaFVZVW1CU0NYQmV3T0w0UTFBbGxkTGRXMFZjYkY0MkxybjJzd1JTeXhVZlhlMGdBWV9oZlRiWGxKaVMyRV9QbG90dkZHcG5jZW5EbFJvRFNKc0xnNmNqOFZtaHg3X0ctZy1CdVZTUDR5aldDaGNLaFBzSkpBbUFDV1lINUVqOHRNTHNnUTR4blFPbUowdTVhdw?oc=5",
+   "date": "2026-12-16T10:56:01+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Les archéologues mettent en évidence les vestiges d'une agglomération antique sous une ville en Haute-Saône &nbsp;&nbsp; Actu.fr",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "Aux États-Unis, l’essor de l’IA provoque une ruée vers les centrales à gaz",
+   "link": "https://www.sciencesetavenir.fr/high-tech/intelligence-artificielle/aux-etats-unis-l-essor-de-l-ia-provoque-une-ruee-vers-les-centrales-a-gaz_196874?xtor=RSS-12",
+   "date": "2026-12-16T10:44:24+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Au moins 130 projets de centrales à gaz destinées à alimenter directement des centres de données sont recensés aux États-Unis. Bénéficiant d’un encadrement réglementaire moins strict, ces installations pourraient émettre jusqu’à 784 millions de tonnes de gaz à effet de serre par an, alerte une ONG environnementale.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "À 5 mètres de fond dans l'Adriatique, des plongeurs ont exhumé une chaussée préhistorique de 150 mètres qu'utilisaient les populations avant la montée des eaux - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQVTc5UW9KLUpfdC0zekxRbENsRlVVMDU0emFTbzVmbmkta29ya2JOcTktSjVaRDlIVzh6Vk80X0FjaU5XamNBU1J1Mi12VTVsbjF2a3pwOUFYWGJxNFVhOUNZNFNiU3otMmlNRE5pRGM5RE10VUd6WEoyaGhOdjRGR21nME5jVnI1c19VQW5tN001NHpVMHMwZFlPZG5HTlh6VXpWcGJzMkl6d3QxLVhqZVlWT05CUlVYcnRmY05PblhNdDJxTHhnYzBoVC1UeUk3cV96WWFaSTdiVy03SjQzNEotT2xKc2xEYUVFZkQ5NDN6VnRLY0l6bk5zeHpUcEp6QThNQmRSS0Y4bzVzc3hnbHZKMl9zZVRIVXowbGZUQnZFZzN1dGI5WlFFQjRSMFJ4U2tzYWhaOWZyS2NQZWJB?oc=5",
+   "date": "2026-12-16T09:00:43+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "À 5 mètres de fond dans l'Adriatique, des plongeurs ont exhumé une chaussée préhistorique de 150 mètres qu'utilisaient les populations avant la montée des eaux &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "L'humanité se constitue une réserve de microbes pour l'avenir",
+   "link": "https://www.sciencesetavenir.fr/sante/microbiota-vault-l-arche-de-noe-de-la-biodiversite-microscopique_196555?xtor=RSS-16",
+   "date": "2026-12-16T08:41:51+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Le Microbiota Vault tente de réunir la plus grande diversité de communautés microbiennes, humaines ou environnementales. Dans l’espoir, demain, de pouvoir réparer les écosystèmes ou soigner les personnes.",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": null
+  },
+  {
+   "title": "An Important Contribution to the Democratisation of Remote Sensing in Landscape Archaeology",
+   "link": "https://archaeo.peercommunityin.org/PCIArchaeology/articles/rec?id=593",
+   "date": "2026-12-16T07:59:48+00:00",
+   "source": "PCI Archaeology",
+   "kind": "journal",
+   "abstract": "Building a Low-cost UAV-based LiDAR Sensor for Landscape Archaeology Stephen K. Rector https://doi.org/10.5281/zenodo.13864592 Recommended by view The manuscript \"Building a Low-cost UAV-based LiDAR Sensor for Landscape Archaeology\" makes an important contribution to making high resolution LiDAR more accessible to archaeological community. LiDAR continues to transform our understanding of the spatial distribution of archaeological sites (Vinci et al. 2024), particularly in areas with thick vegetation cover such as Cambodia (Evans 2016). Unfortunately the high cost of data collection, particularly when using conventional platforms such as helicopters and aeroplanes, have hindered the widespread application of this method.&nbsp; This manuscript, originally presented at the Computer Applications in Archaeology conference in Auckland in 2024, attempts a solution to this issue by testing a drone based LiDAR platform based on the Open Mobile Mapping System ( OpenMMS v1.3). This was tested on the Roman archaeological site of Antiochia ad Cragum in south-central Türkiye. The results demonstrate that this system, while requiring some further development, has made a contribution to understan…",
+   "doi": "10.5281/zenodo.13864592",
+   "first_seen": "2026-12-16T16:02:52+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-16T16:02:52+00:00"
+   }
+  },
   {
    "title": "Daily Quiz: 16 December",
    "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
@@ -861,6 +1100,17 @@
    "abstract": "Chez les bonobos, les femelles sont les principales chasseuses. Une observation qui fait écho à une question complexe : les femmes préhistoriques chassaient-elles elles aussi ? Les découvertes archéologiques récentes invitent à revoir le modèle traditionnel de « l'homme chasseur ».",
    "doi": null,
    "first_seen": "2026-12-14T22:50:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie des Hauts-de-France #36 : Bouillancourt-en-Séry (Somme) : la redécouverte d'une forteresse médiévale - Ministère de la Culture",
+   "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPRHk4SS1uRkhWc3B2Y2VOU3pWQ1hGVF8xMXVTaHhhYl9Mb1ZJTnZDeDFmaGQ3ejdzWFN1dEJwT2djdExwUzBHblhYemRVZGtkdzNtZDNlZ2xxRWV0MXNabjRMTXMxY3lST2pldmZVSUJacGdFbWplaS1HQTItMzdWSmcxQUg3ZVE4WXFmaV9oQm9wbmVxVHJaYUNKQWxNNWFpY0UyV0RibnZhRlZjSlNIcUw1bi1pQlJYUkVQVzU5bHNNTnpfNkwyMV9haUQ3S3YwR3FTbF8tQi1zX0daV1dhRnhSSDVmN3NmeWZmY1dLQ3pwaWh4NmRKZ0JZZk05X2dpd2ZxN3oxTXRfOEVRX0NHZV8tQmo3RzAwOWtiYm13dVdncl9YbFJqWW9nNHpfNGlvY29PMlFKd2RMRGViYV8tZGFKeHJPZTZud3lRYU01WDdTNHhCOHpNOTFaSkM5NDR5UzNzVHBnX3pUWV9wYkVPbzhOYV9zOUVaakFpRDZuX1RwT2dycWcxX3Q5MVlCbDQxNWpoZmQtTFdhY2xRYlNsTzZZWXkwMnZNQnk3ZFJoSHpzVWJqMWc?oc=5",
+   "date": "2026-12-14T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie des Hauts-de-France #36 : Bouillancourt-en-Séry (Somme) : la redécouverte d'une forteresse médiévale &nbsp;&nbsp; Ministère de la Culture",
+   "doi": null,
+   "first_seen": "2026-12-16T16:02:52+00:00",
    "alt": null
   },
   {
@@ -54596,214 +54846,6 @@
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
-  },
-  {
-   "title": "Archaeologists discover mysterious 400-year-old Indigenous pot in Florida",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260820202902.htm",
-   "date": "2026-08-22T02:58:44+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "A tiny, fully intact Indigenous pot buried for roughly 400 years has left archaeologists wondering why such a usable object was deliberately abandoned. Found at a historic Potano-Timucua village in Florida, the mysterious vessel is helping reveal a complex world of Native traditions, Spanish influence, trade, and migration.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "How AI Is Changing Genealogy and Bringing Old Family Records to Life",
-   "link": "https://popular-archaeology.com/article/how-ai-is-changing-genealogy-and-bringing-old-family-records-to-life/",
-   "date": "2026-08-21T19:49:38+00:00",
-   "source": "Popular Archaeology",
-   "kind": "media",
-   "abstract": "For generations, researching family history has meant searching through dusty archives, reading handwritten documents, studying old photographs, and piecing together fragmented stories. Today, artificial intelligence is beginning to change that process. Modern AI genealogy tools, including platforms such as Vestigee, can help people explore family records, identify potential connections, restore historical photographs, and turn static ... Read more &#187;",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "When a Carpenter in California Found a Nugget of Gold, It Started a Rush Toward Nothing Less Than the Modern World",
-   "link": "https://www.smithsonianmag.com/history/when-carpenter-california-found-nugget-gold-started-rush-toward-nothing-less-modern-world-180989283/",
-   "date": "2026-08-21T11:00:00+00:00",
-   "source": "Smithsonian — History",
-   "kind": "media",
-   "abstract": "A new book by historian Nathaniel Philbrick makes the case that James Marshall’s 1848 discovery set in motion events from the Civil War to the rise of Silicon Valley",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "2,200-year-old Roman shipwreck reveals ancient waterproofing secrets",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260820202907.htm",
-   "date": "2026-08-21T09:28:51+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Scientists analyzing a 2,200-year-old Roman shipwreck found that its hull was coated with pine tar and, in one area, a mixture of tar and beeswax. Pollen trapped in those ancient coatings acted like a geographic fingerprint, revealing the landscapes surrounding the ship when repairs were made.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "L’archéologie bouleverse ce que l’on croyait savoir sur les femmes préhistoriques - magazine GEO",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR3JtS1FYNEMxVHdpWUR6VzRjOXFpX2pNWHlrVmdGZ3R1ZTd3dkxZSG1ucGJCd2I2RUlIRTV3eU1tcDA5aTlQbXBGa0k0cFdXY0lMc2hjVmVMZ0dsV0s4TUJoWTlmQTNpM0xOWWRPTFh5M25IT3dIclFwcmlfaTZ1aFZmcldDNXhMeGxnbUZBUHBHNms0dFozWTVuZU1OMTNJb25hYU1pRjJIb2xLaExwNXJXMWVHQ0J1TTFHeU9BeWR2aE1aQ21VZWhqenp6TVNBUVdReTNncUg?oc=5",
-   "date": "2026-08-21T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "L’archéologie bouleverse ce que l’on croyait savoir sur les femmes préhistoriques &nbsp;&nbsp; magazine GEO",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "“One-in-a-million” sea creature fossil preserves soft tissue for 450 million years",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260820002450.htm",
-   "date": "2026-08-21T01:12:03+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Scientists have identified exceptionally rare soft tissue preserved in a 450-million-year-old crinoid fossil, more than 200 million years older than the first dinosaurs. Its delicate tube feet offer a remarkable new window into how some of Earth’s earliest reef animals lived, fed, and evolved.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "When an American Airplane Crashed Into a School in 1944, an English Village Lost Almost All of Its Youngest Children. Why Has WWII's Worst Civilian Aviation Accident Been Forgotten?",
-   "link": "https://www.smithsonianmag.com/history/when-american-airplane-crashed-into-school-1944-english-village-lost-almost-all-of-its-youngest-children-why-has-wwii-worst-civilian-aviation-accident-been-forgotten-180989341/",
-   "date": "2026-08-20T11:45:00+00:00",
-   "source": "Smithsonian — History",
-   "kind": "media",
-   "abstract": "On August 23, 1944, a test flight over the village of Freckleton, located in northwest England, ended in disaster, claiming the lives of 61 people, including 38 students between the ages of 4 and 6",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Is Türkiye’s Megalithic Archaeological Site Göbeklitepe a Temple?",
-   "link": "https://popular-archaeology.com/article/is-turkiyes-megalithic-archaeological-site-gobeklitepe-a-temple/",
-   "date": "2026-08-19T14:00:42+00:00",
-   "source": "Popular Archaeology",
-   "kind": "media",
-   "abstract": "While shooting a documentary at Göbeklitepe, I encountered strikingly different historical interpretations of the site. An international group of New Age seekers seemed to be searching for extraterrestrial connections there, but when I pointed out that the enclosures had originally been roofed, they recast the T-shaped pillars as traces of humanity’s mystical past. Representatives of an NGO ... Read more &#187;",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "This 23-foot crocodylian may have ruled South America’s food chain",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260819041226.htm",
-   "date": "2026-08-19T09:55:34+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Miocene South America was packed with giant prey—and the predators hunting them were just as spectacular. Fossil bite marks suggest crocodylians, especially the enormous Purussaurus neivensis, were more important predators than mammals in this ancient tropical ecosystem. At around seven meters long, Purussaurus may even have helped control populations of giant herbivores.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "16 mummies and a dog reveal a hidden order inside an ancient Egyptian tomb",
-   "link": "https://www.sciencedaily.com/releases/2026/08/260819041218.htm",
-   "date": "2026-08-19T08:57:10+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "A tomb in Egypt’s Theban Necropolis reveals a surprisingly organized story of burial, reuse, and changing beliefs spanning hundreds of years. Researchers found 16 mummified people, the remains of at least four more, and a mummified dog, with burials ranging from wealthy individuals laid in coffins with amulets and imported goods to later bodies carefully stacked in increasingly crowded spaces.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "A new machine learning method to automatically classify stone wall masonry",
-   "link": "https://archaeo.peercommunityin.org/PCIArchaeology/articles/rec?id=675",
-   "date": "2026-08-19T08:17:15+00:00",
-   "source": "PCI Archaeology",
-   "kind": "journal",
-   "abstract": "Appearance Meets Geometry: Deep Learning for Semantic Segmentation in Archaeological Fortification Studies Nils Schnorr, Thomas Leimkühler https://doi.org/10.5281/zenodo.21507975 Recommended by view This paper was originally presented at the 2025 Computer Applications and Archaeology conference in Athens, Greece. Recent developments in artificial intelligence methods have led to new approaches and methodologies for digital heritage analysis (Grilli and Remondino, 2019). In construction archaeology, attention focuses on the geometry of the studied structure, its proportions, and the surface of each material. Using a photogrammetric dataset, Fontana and Seth (2023) explored automatic measurement of wall construction techniques using a statistical method. In this study (Schnorr and Leimkühler, 2025), the authors present an innovative approach that combines transformed input data with a deep learning model using a segmentation technique. First, two different images are implemented into the model: The \"appearance\" dataset based on an RGB image. The \"geometry\" dataset, based on a normalised local surface orientation image derived from wall-surface depth. These two images are implemented …",
-   "doi": "10.5281/zenodo.21507975",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "A new machine learning method to automatically classify stone wall masonry",
-   "link": "https://archaeo.peercommunityin.org/articles/rec?id=675",
-   "date": "2026-08-19T08:17:15+00:00",
-   "source": "PCI Archaeology",
-   "kind": "journal",
-   "abstract": "Appearance Meets Geometry: Deep Learning for Semantic Segmentation in Archaeological Fortification Studies Nils Schnorr, Thomas Leimkühler https://doi.org/10.5281/zenodo.21507975 Recommended by view This paper was originally presented at the 2025 Computer Applications and Archaeology conference in Athens, Greece. Recent developments in artificial intelligence methods have led to new approaches and methodologies for digital heritage analysis (Grilli and Remondino, 2019). In construction archaeology, attention focuses on the geometry of the studied structure, its proportions, and the surface of each material. Using a photogrammetric dataset, Fontana and Seth (2023) explored automatic measurement of wall construction techniques using a statistical method. In this study (Schnorr and Leimkühler, 2025), the authors present an innovative approach that combines transformed input data with a deep learning model using a segmentation technique. First, two different images are implemented into the model: The \"appearance\" dataset based on an RGB image. The \"geometry\" dataset, based on a normalised local surface orientation image derived from wall-surface depth. These two images are implemented …",
-   "doi": "10.5281/zenodo.21507975",
-   "first_seen": "2026-10-09T21:41:40+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-09T21:41:40+00:00"
-   }
-  },
-  {
-   "title": "Ancient Egyptian tomb shows how burial trends changed over hundreds of years",
-   "link": "https://popular-archaeology.com/article/ancient-egyptian-tomb-shows-how-burial-trends-changed-over-hundreds-of-years/",
-   "date": "2026-08-18T18:28:23+00:00",
-   "source": "Popular Archaeology",
-   "kind": "media",
-   "abstract": "Placement of mummies in a Theban tomb – from individual placement to stacking of bodies – shows how burial practices and their symbolic implications changed over time.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "How to Present Archaeological Research Findings",
-   "link": "https://popular-archaeology.com/article/how-to-present-archaeological-research-findings/",
-   "date": "2026-08-18T15:25:31+00:00",
-   "source": "Popular Archaeology",
-   "kind": "media",
-   "abstract": "Archaeology has an issue with tale telling. The fieldwork is extraordinary &#8211; seasons in tough conditions, artifacts emerging from layers of time, conclusions made from fragments &#8211; but something is lost when a researcher stands at a podium or opens a slide deck. What feels urgent in the field is flattened on television. Audiences, whether ... Read more &#187;",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Towards a standardised and intuitive representation of interpretative certainty in archaeological 3D reconstructions",
-   "link": "https://archaeo.peercommunityin.org/PCIArchaeology/articles/rec?id=699",
-   "date": "2026-08-18T09:57:36+00:00",
-   "source": "PCI Archaeology",
-   "kind": "journal",
-   "abstract": "Showing true colours with LOIS. Towards an intuitive and standardised Level Of Interpretation System for 3D-visualisations in Dutch archaeology Floris Jan Bruggink https://doi.org/10.5281/zenodo.17494079 Recommended by view The growing adoption of three-dimensional visualisation in archaeology and cultural heritage has been accompanied by an increasing awareness that digital reconstructions inevitably involve varying degrees of interpretation. While several certainty indices and international guidelines have been proposed to improve transparency, their adoption remains fragmented and there is still no widely accepted approach for documenting and communicating interpretative uncertainty in a consistent manner. As archaeological visualisations become increasingly photorealistic and accessible to both specialists and the wider public, the need for intuitive and transparent methods for communicating the evidential basis of reconstructed elements becomes increasingly important. I was particularly interested in this work by Bruggink (2026) because it addresses this methodological challenge from a practical perspective. Rather than proposing another isolated certainty index, the paper aim…",
-   "doi": "10.5281/zenodo.17494079",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "Towards a standardised and intuitive representation of interpretative certainty in archaeological 3D reconstructions",
-   "link": "https://archaeo.peercommunityin.org/articles/rec?id=699",
-   "date": "2026-08-18T09:57:36+00:00",
-   "source": "PCI Archaeology",
-   "kind": "journal",
-   "abstract": "Showing true colours with LOIS. Towards an intuitive and standardised Level Of Interpretation System for 3D-visualisations in Dutch archaeology Floris Jan Bruggink https://doi.org/10.5281/zenodo.17494079 Recommended by view The growing adoption of three-dimensional visualisation in archaeology and cultural heritage has been accompanied by an increasing awareness that digital reconstructions inevitably involve varying degrees of interpretation. While several certainty indices and international guidelines have been proposed to improve transparency, their adoption remains fragmented and there is still no widely accepted approach for documenting and communicating interpretative uncertainty in a consistent manner. As archaeological visualisations become increasingly photorealistic and accessible to both specialists and the wider public, the need for intuitive and transparent methods for communicating the evidential basis of reconstructed elements becomes increasingly important. I was particularly interested in this work by Bruggink (2026) because it addresses this methodological challenge from a practical perspective. Rather than proposing another isolated certainty index, the paper aim…",
-   "doi": "10.5281/zenodo.17494079",
-   "first_seen": "2026-10-09T21:41:40+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-09T21:41:40+00:00"
-   }
   }
  ]
 }
