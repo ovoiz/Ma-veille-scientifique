@@ -1,12 +1,23 @@
 {
- "generated_at": "2026-12-19T15:55:37+00:00",
+ "generated_at": "2026-12-19T20:16:19+00:00",
  "counts": {
   "total": 4000,
   "journal": 1372,
   "media": 2628,
-  "new_this_run": 52
+  "new_this_run": 44
  },
  "items": [
+  {
+   "title": "From Excavation to Exhibition: New Possibilities for Archaeological Storytelling",
+   "link": "https://popular-archaeology.com/article/from-excavation-to-exhibition-new-possibilities-for-archaeological-storytelling/",
+   "date": "2026-12-19T17:49:04+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "A fragment of pottery recovered during an excavation may contain evidence of trade, domestic activity or technological knowledge. Yet when placed inside a museum display case, it can be difficult for visitors to appreciate why such a modest object matters. The challenge of archaeological storytelling is to communicate the relationships that give discoveries their significance ... Read more &#187;",
+   "doi": null,
+   "first_seen": "2026-12-19T20:16:19+00:00",
+   "alt": null
+  },
   {
    "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
    "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
@@ -3289,6 +3300,17 @@
    }
   },
   {
+   "title": "Archéologie : en Roumanie, six couronnes dorées découvertes dans un monumental tombeau fermé depuis plus de 2000 ans - Connaissance des Arts",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPaFBIaUE2aTN5ampBRjEtR1FoZDdyZE14VWZjbzJyalBBaTZqMXY4cDlzVFRQTlY0M1ZxM1BDc0ZzMFFPWUxVNEg5eERodjkwZGdSODJ3NmY0a1F4Sk9lUmVuT0hncGlOdWtIdkVCZlBPUUVhbE13azAtbUpqWmxXa0VPQmhyOF81aE5Wc0p0djlZMWVoNzM3ME9fMnlNcWVTdFpxVGdyeHJfQTBSdVNXSHhVWUJoeS0ySHhUTnFEaEhCY0xwc2NYUVJRRHZSWHphRU5XMDVobU9HUDRpLXpRSWlHVUxGem9vcmNqTkM3OWxqR2lLWmVQS0Y4LWxBSEFXOTAzdi1IRUw5eDgxb1MyY1hsMk9YaVVSU2VkdQ?oc=5",
+   "date": "2026-12-11T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie : en Roumanie, six couronnes dorées découvertes dans un monumental tombeau fermé depuis plus de 2000 ans &nbsp;&nbsp; Connaissance des Arts",
+   "doi": null,
+   "first_seen": "2026-12-11T08:32:03+00:00",
+   "alt": null
+  },
+  {
    "title": "Décès lors d'un appel au Samu : les femmes \"davantage confrontées à une minimisation de leurs symptômes\"",
    "link": "https://www.sciencesetavenir.fr/sante/deces-lors-d-un-appel-au-samu-les-femmes-davantage-confrontees-a-une-psychologisation-de-leurs-symptomes_196810?xtor=RSS-16",
    "date": "2026-12-11T07:34:27+00:00",
@@ -3306,17 +3328,6 @@
    "source": "Sciences et Avenir — Archéo & paléo",
    "kind": "media",
    "abstract": "À la recherche d’un cadeau de Noël qui sorte de l’ordinaire ? Sciences et Avenir a sélectionné 11 livres pour éveiller la curiosité et nourrir la passion de la découverte.&nbsp;",
-   "doi": null,
-   "first_seen": "2026-12-11T08:32:03+00:00",
-   "alt": null
-  },
-  {
-   "title": "Archéologie : en Roumanie, six couronnes dorées découvertes dans un monumental tombeau fermé depuis plus de 2000 ans - Connaissance des Arts",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPaFBIaUE2aTN5ampBRjEtR1FoZDdyZE14VWZjbzJyalBBaTZqMXY4cDlzVFRQTlY0M1ZxM1BDc0ZzMFFPWUxVNEg5eERodjkwZGdSODJ3NmY0a1F4Sk9lUmVuT0hncGlOdWtIdkVCZlBPUUVhbE13azAtbUpqWmxXa0VPQmhyOF81aE5Wc0p0djlZMWVoNzM3ME9fMnlNcWVTdFpxVGdyeHJfQTBSdVNXSHhVWUJoeS0ySHhUTnFEaEhCY0xwc2NYUVJRRHZSWHphRU5XMDVobU9HUDRpLXpRSWlHVUxGem9vcmNqTkM3OWxqR2lLWmVQS0Y4LWxBSEFXOTAzdi1IRUw5eDgxb1MyY1hsMk9YaVVSU2VkdQ?oc=5",
-   "date": "2026-12-11T06:00:13+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Archéologie : en Roumanie, six couronnes dorées découvertes dans un monumental tombeau fermé depuis plus de 2000 ans &nbsp;&nbsp; Connaissance des Arts",
    "doi": null,
    "first_seen": "2026-12-11T08:32:03+00:00",
    "alt": null
@@ -54768,17 +54779,6 @@
    "source": "Phys.org — Archéologie & fossiles",
    "kind": "media",
    "abstract": "One of Dublin's \"lost\" medieval castles has been found hiding in plain sight inside University College Dublin's Roebuck Castle. New research reveals that substantial remains of the Norman castle of Roebuck, an important fortress on one of the approach roads into the medieval city of Dublin, are preserved within the modern-day building.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "How 30,000 archaeological treasures were saved from imminent destruction during Syria's civil war",
-   "link": "https://phys.org/news/2026-09-archaeological-treasures-imminent-destruction-syria.html",
-   "date": "2026-09-18T14:40:04+00:00",
-   "source": "Phys.org — Archéologie & fossiles",
-   "kind": "media",
-   "abstract": "A new study sheds light on how Syrian archaeologists risked their lives to rescue approximately 30,000 priceless artifacts from the Deir ez-Zor Museum during the summers of 2014 and 2015 as the city faced the imminent threat of capture by the Islamic State of Iraq and Syria (ISIS), also known as Daesh.",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
