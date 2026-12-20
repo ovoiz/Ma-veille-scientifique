@@ -1,12 +1,133 @@
 {
- "generated_at": "2026-12-20T10:53:59+00:00",
+ "generated_at": "2026-12-20T16:11:11+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1372,
-  "media": 2628,
-  "new_this_run": 50
+  "journal": 1369,
+  "media": 2631,
+  "new_this_run": 54
  },
  "items": [
+  {
+   "title": "Technology and climate impacted population density in contact-era New Guinea",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002827?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Jacob Freeman, Paul Roscoe",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archaeological starch recovery and preservation: A systematic assessment of extraction procedures",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002864?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): G. Sorrentino, C. Cagnato, L. Falchi, A. Bonetto, E. Zendri, L. Longo, A. Marcomini, E. Badetti",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "Simulating late Muisca settlement patterns and early colonial political geographies in the Altiplano Cundiboyacense (Colombia)",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002803?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Eduardo Herrera Malatesta, Andrew Bevan, Pedro M. Argüello García, Aranka Kriekaart, Alexander Geurds",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "Multi-analytical characterization of the lacquer layer on the Qin Terracotta Warriors: In-situ carbonated calcite within an organic composite of raw lacquer and drying-oil additive",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002906?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Dong Wang, Xiaoxi Li, Desheng Lan, Xinyi Wei, Ping Zhou, Siying Zhu",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "Seals and seal hunting in the Southeastern Baltic during the Late Neolithic and Bronze Age: A multi-method study of Phocidae remains from Poland and Estonia",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002657?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Nina Kowalik, Lembi Lõugas, Sylwia Pospuła, Joanna Religa-Sobczyk, Natalia Sawka-Gądek, Chris Mark, Chizu Kato, Olgierd Felczak, Danuta Król, Piotr Wojtal",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "En 2015, un agriculteur du Michigan a découvert un mammouth dans son champ de soja : il avait pris un os pour un poteau - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZWo4Z1Vha1V3ejduOHVFMXpURDVPaVQ1V3pPYURNdy1JSjlNdkFDWFloZjNUSE9QWE1qZDZsVzNFWF91SkZsMlJyTzFvcktkX0RFa0lfaTlRYURmdU9DSjBsWDJmMVRCcVVHMTc4SmZOMnpkeFpobmZ2VlB1OFMzV3MyTHdULXhLeGZQN09KZGpfYi05XzVsR2VGVElwQ1Uxb3oxZkdSQVB3dDNTdXgxMHl5ajdGQkRMQnprSnlINmNCRmp0ZjdiY2tJbmpsdTBfM0NRVk9QajVjMFNEenJmODdjMHNhNExFOXd4SjlSTFR5ZjJ3NE02NDhzRVFaUQ?oc=5",
+   "date": "2026-12-20T16:01:12+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 2015, un agriculteur du Michigan a découvert un mammouth dans son champ de soja : il avait pris un os pour un poteau &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "L’intelligence artificielle, une fausse bonne élève dans les salles de classe ?",
+   "link": "https://www.sciencesetavenir.fr/high-tech/intelligence-artificielle/a-l-ecole-l-intelligence-artificielle-peut-elle-apprendre-a-penser-ou-penser-a-la-place-des-eleves_196527?xtor=RSS-12",
+   "date": "2026-12-20T13:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "L’IA favorise-t-elle les apprentissages ou incite-t-elle les élèves à la fainéantise ? Les sciences cognitives réfléchissent à ce que les enseignants peuvent faire de cet outil.",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "Pointed shoes weren’t the whole story behind bunions in the old Netherlands",
+   "link": "https://archaeologymag.com/2026/12/pointed-shoes-werent-the-whole-story-behind-bunions/",
+   "date": "2026-12-20T12:50:07+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "For centuries people have suffered with bunions, and narrow pointed footwear is commonly blamed. However, a new analysis of 100 skeletons has revealed that footwear was not always to blame. Scientists analyzed big-toe bones from two burial sites and discovered that footwear accounted for just part of the story. First metatarsal (big toe) bones were [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "Découverte d’un nouveau puits funéraire renfermant des objets archéologiques et du mobilier funéraire à Saqqara - Ahraminfo",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSkd1WlFZZ0MyS2Z1djhmcFpRMi1fOG1sSDBJaWJicGM5R185SklPU3FUa3p5c2N6cUFNX2E2SVROTGlMdXhOM09yYVE3SlJKYUJOYmRJSFR3NVhVMVEyenBRQW0xNXdiRlUtOHBCR0JCV0c5QXdmdjN1ejA5VnI2RDJHUktkVkM3UGUweTRrOEdMTy0xbTh0OTdJZmtQSmVNN0VWdkRjY09UTmlXS2VhMHREMjhiLUtkZDhJeF82cVV2X0lybEstU256OWN0eUVKNE9EZV93eXhETzE0Rm85WWJ0LVZxdw?oc=5",
+   "date": "2026-12-20T11:58:51+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Découverte d’un nouveau puits funéraire renfermant des objets archéologiques et du mobilier funéraire à Saqqara &nbsp;&nbsp; Ahraminfo",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "En 2015, un chercheur achète de l’ambre vendu pour fabriquer un bijou : il contient une queue de dinosaure de 99 millions d’années - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPQUF1Y0NMck9Ec3hDOVBRR205bmZGVUxFaFdBU2pzSklCNzRBQXpyQXVUcF9aUEJWdGNFMnlFYjNHSm4wWHFTdElhdjBjR1JFU2pFM1gzX19ROHhzRHhVa0tCdml1ZnFYb2ZheXVUa185bWFUOTFlNktKQlJBUUlKOV9zWkNTbG9TQTBvSGMyMXlTM2NxQ3pCeUxRU2Mxd19aTFpuTkMxcS1WdjdpRXlhWVdyUFBHZFVlaVdaMDBlSzVXU1NYMWRUYXJYX21oYWJVVnJnVFh6blRjSnRYRU1SRXNrTV9PeVJySUxzSmVfX0NMeDZjZURkMEFtVFdnWjZMR1Utam44ZGJ1cHhWSXZjaEVEUHlaUQ?oc=5",
+   "date": "2026-12-20T11:20:13+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 2015, un chercheur achète de l’ambre vendu pour fabriquer un bijou : il contient une queue de dinosaure de 99 millions d’années &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
+  {
+   "title": "Où est passé le tombeau d'Alexandre le Grand? La découverte de fondations monumentales relancent des pistes - Le Progrès",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSS1ROWlvV21qS0oxVGg2Z1hXbUs3UEcwS2FzRzQ0blc4TXdoNk5RWGhrTnJKd2JZRDFlZ1h1ajV5VU8wemgyZEM1SENfMWlLZ0F5dTdCWERUektKc19zUkF3dXpkSWhqWTBvcUU5dWpucm9JQ2F1ejNiQXJPdG5NclJLcmNRYmh5NDVBNElIQVFWWXZJQ21SWWpGMkVmaWRmT1RoTzYxUTB1REp6dURqWkF6V3U4LXl6T3dCMm5faVY5TzAxYTIxS2V6T010QWNmcjdMUl92NnZoeG9VeGp0V3hVdVk?oc=5",
+   "date": "2026-12-20T11:17:08+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Où est passé le tombeau d'Alexandre le Grand? La découverte de fondations monumentales relancent des pistes &nbsp;&nbsp; Le Progrès",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
+   "alt": null
+  },
   {
    "title": "Gaza | L’archéologie en temps de guerre - La Presse",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY3dpMkNhMXdickNBQTNPdjhtT0dIVlRBRVNHLTJIdjEwNk4xY3dTcVk1THdiLVFvc1FYcW9renpmTF9fbFI3TEZCYVFlbUE4NzVqU2pJbUhLT0VRSy0zLWtLMnJsaEpILUFsY3FIa29JX3dGN1Z1LXE1cE9HVzZtSl9mMllkbDRkS2tZUTZ4UERxV0RDTlo1MFRfVEU?oc=5",
@@ -200,6 +321,17 @@
    "abstract": "A 33-meter-long stone wall stands on a hillside in northern Peru, near where people lived between 4,200 and 3,500 years ago. Scientists think people built this wall to help hold back debris flows during periods of heavy rain. A group led by Miluska Rosas of the Pontifical Catholic University of Peru used computer modeling to [&#8230;]",
    "doi": null,
    "first_seen": "2026-12-19T15:55:37+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie du judaïsme : à la recherche des traces matérielles - Site officiel de la ville de Bordeaux",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWXI4WjQyVzVUdmxObDhsRDhaTUZZYkZ0alM0VThoTkNhY0NTZm1wNTRXQWpUZU5FX2M5MXNFWjlmeHhYbVdwbGhMb05RY2J5MXNMaGNrNlFMeV9RekhzWjVWVE0tUUFQWnY3djFnZXlvY2NHOE5LRTNSOTYtYmdvMXVOUUxmc0tPVGR4TkNVRXh1ZmotSko4?oc=5",
+   "date": "2026-12-19T13:30:35+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie du judaïsme : à la recherche des traces matérielles &nbsp;&nbsp; Site officiel de la ville de Bordeaux",
+   "doi": null,
+   "first_seen": "2026-12-20T16:11:11+00:00",
    "alt": null
   },
   {
@@ -54586,202 +54718,6 @@
     "url": "",
     "checked_at": "2026-10-07T21:59:23+00:00"
    }
-  },
-  {
-   "title": "Compound drought–heat wave hazards are concentrated in US regions with multiple social vulnerabilities and agricultural dependence",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2607273123?af=R",
-   "date": "2026-09-21T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceCompound drought and heat wave (CDHW) events intensify risks to health, agriculture, energy systems, and local economies, often producing more severe impacts than isolated extremes. Their growing relevance was evident during the 2023 southern ...",
-   "doi": "10.1073/pnas.2607273123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Cassiterite U–Pb geochronology: A framework for tin provenance in the Bronze Age world",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2625071123?af=R",
-   "date": "2026-09-21T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceTin was as strategic to Bronze Age societies as crude oil is today—rare, geologically concentrated, and essential for industrial-scale bronze production. For China’s Shang dynasty, the world’s most prolific Bronze Age metal producer, ...",
-   "doi": "10.1073/pnas.2625071123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "14e édition des Rencontres d’Archéologie de la Narbonnaise - Le Grand Narbonne",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcTRNTkp5NHdzTXc3dlFOZ0VPYTdwajlkWXhhM3ZHaE1Na280ZlhoUGVxZTdyUUhidmJaOFpDNWFoVlhRMVdZamdYSXF4UXdTWlJRbFRHSTNwQnhLQm5uMENfZW50NTlHdU5MdmE4d1dpclpBNHJkMlEwLXBSckxXcTRUcHBsWEdOYWRBZmZJalRBY0l6OEdjOXZONHhmUy1Edl96NnVtQk5WWnhK?oc=5",
-   "date": "2026-09-21T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "14e édition des Rencontres d’Archéologie de la Narbonnaise &nbsp;&nbsp; Le Grand Narbonne",
-   "doi": null,
-   "first_seen": "2026-10-11T11:26:51+00:00",
-   "alt": null
-  },
-  {
-   "title": "Embryo screening and the new reproductive divide",
-   "link": "https://www.nature.com/articles/s41562-026-02561-x",
-   "date": "2026-09-21T00:00:00+00:00",
-   "source": "Nature Human Behaviour",
-   "kind": "journal",
-   "abstract": "Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02561-x Embryo screening and the new reproductive divide Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02561-x Embryo screening and the new reproductive divide",
-   "doi": "10.1038/s41562-026-02561-x",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "What chimpanzees at war have taught me about being human",
-   "link": "https://www.nature.com/articles/s41562-026-02601-6",
-   "date": "2026-09-21T00:00:00+00:00",
-   "source": "Nature Human Behaviour",
-   "kind": "journal",
-   "abstract": "Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02601-6 Seeing a deadly ‘civil war’ unfold among chimpanzees has been a painful experience for John Mitani. His decades of watching wild great apes now evoke his family’s experience with xenophobia. But to him, the war highlights what makes humans unique: not our conflicts, but our unparalleled capacity for tolerance and cooperation. Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02601-6 Seeing a deadly ‘civil war’ unfold among chimpanzees has been a painful experience for John Mitani. His decades of watching wild great apes now evoke his family’s experience with xenophobia. But to him, the war highlights what makes humans unique: not our conflicts, but our unparalleled capacity for tolerance and cooperation.",
-   "doi": "10.1038/s41562-026-02601-6",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "The case for gender quotas",
-   "link": "https://www.nature.com/articles/s41562-026-02521-5",
-   "date": "2026-09-21T00:00:00+00:00",
-   "source": "Nature Human Behaviour",
-   "kind": "journal",
-   "abstract": "Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02521-5 The case for gender quotas Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02521-5 The case for gender quotas",
-   "doi": "10.1038/s41562-026-02521-5",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "Meritocracy and inequality acceptance",
-   "link": "https://www.nature.com/articles/s41562-026-02567-5",
-   "date": "2026-09-21T00:00:00+00:00",
-   "source": "Nature Human Behaviour",
-   "kind": "journal",
-   "abstract": "Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02567-5 The idea of meritocracy — that income differences should reflect performance rather than luck or inherited privilege — can be used to justify inequality. Yet people who consider meritocracy to be fair may disagree about redistribution. Understanding these disagreements can help to reduce polarization. Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02567-5 The idea of meritocracy — that income differences should reflect performance rather than luck or inherited privilege — can be used to justify inequality. Yet people who consider meritocracy to be fair may disagree about redistribution. Understanding these disagreements can help to reduce polarization.",
-   "doi": "10.1038/s41562-026-02567-5",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "There is no clear target for replication rates",
-   "link": "https://www.nature.com/articles/s41562-026-02602-5",
-   "date": "2026-09-21T00:00:00+00:00",
-   "source": "Nature Human Behaviour",
-   "kind": "journal",
-   "abstract": "Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02602-5 Is a 50% replication rate too high, too low or just right? We need a target replication rate to answer this question. Here, I evaluate two potential target rates, the ‘optimal’ replication rate and the ‘expected’ replication rate, and I call for an educational intervention to better appreciate their limitations. Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02602-5 Is a 50% replication rate too high, too low or just right? We need a target replication rate to answer this question. Here, I evaluate two potential target rates, the ‘optimal’ replication rate and the ‘expected’ replication rate, and I call for an educational intervention to better appreciate their limitations.",
-   "doi": "10.1038/s41562-026-02602-5",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "How AI companions could deepen social inequality",
-   "link": "https://www.nature.com/articles/s41562-026-02538-w",
-   "date": "2026-09-21T00:00:00+00:00",
-   "source": "Nature Human Behaviour",
-   "kind": "journal",
-   "abstract": "Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02538-w Artificial intelligence (AI) companions promise connection at low cost, but their effects are not evenly distributed. When user vulnerabilities, platform control loopholes, and governance gaps coincide, these systems risk deepening inequalities by exposing vulnerable users to more risks. Nature Human Behaviour, Published online: 21 September 2026; doi:10.1038/s41562-026-02538-w Artificial intelligence (AI) companions promise connection at low cost, but their effects are not evenly distributed. When user vulnerabilities, platform control loopholes, and governance gaps coincide, these systems risk deepening inequalities by exposing vulnerable users to more risks.",
-   "doi": "10.1038/s41562-026-02538-w",
-   "first_seen": "2026-09-30T16:50:26+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-30T16:50:26+00:00"
-   }
-  },
-  {
-   "title": "'Rusty treasure' find revealed as Europe's largest assemblage of prehistoric iron bars",
-   "link": "https://phys.org/news/2026-09-rusty-treasure-revealed-europe-largest.html",
-   "date": "2026-09-20T23:00:02+00:00",
-   "source": "Phys.org — Archéologie & fossiles",
-   "kind": "media",
-   "abstract": "Analysis of a \"rusty treasure\" excavated during industrial gravel extraction at Deinham, Austria, reveals it is the largest mass find of prehistoric iron bars in Europe, pointing to iron production and trade during the Iron Age on an unprecedented scale.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Archaeologists Decode Rules of an Ancient Roman Board Game",
-   "link": "https://www.nytimes.com/2026/09/20/science/ancient-roman-board-game-archaeology.html",
-   "date": "2026-09-20T19:37:16+00:00",
-   "source": "New York Times — Archaeology",
-   "kind": "media",
-   "abstract": "They scanned the pattern of microscopic imperfections on an ancient limestone slab, and used A.I. to figure out how a game might have been played.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "The story of Little Italy's Feast of San Gennaro is the story of how Italian immigrants became American",
-   "link": "https://phys.org/news/2026-09-story-italy-feast-san-gennaro.html",
-   "date": "2026-09-20T16:00:01+00:00",
-   "source": "Phys.org — Archéologie & fossiles",
-   "kind": "media",
-   "abstract": "For two weeks in September, everyone wants to be Italian—at least judging by the crowds at the annual Feast of San Gennaro in New York City's Little Italy.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
   }
  ]
 }
