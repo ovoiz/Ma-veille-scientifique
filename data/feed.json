@@ -1,12 +1,144 @@
 {
- "generated_at": "2026-12-22T12:46:09+00:00",
+ "generated_at": "2026-12-22T17:58:59+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1334,
-  "media": 2666,
-  "new_this_run": 49
+  "journal": 1319,
+  "media": 2681,
+  "new_this_run": 47
  },
  "items": [
+  {
+   "title": "Micromammals from an early phase of Member 2, Sterkfontein Caves: Revealing the Pliocene environmental context of <em>Australopithecus</em> in South Africa",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0047248426001247?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Human Evolution",
+   "kind": "journal",
+   "abstract": "Publication date: January 2027 Source: Journal of Human Evolution, Volume 222 Author(s): Pierre Linchamps, Sara E. Rhodes, Nompumelelo Maringa, Dominic Stratford",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "Heyrieux. Après-midi archéologie et cinéma avec le Club recherche et communication (CRC) - Le Dauphiné Libéré",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSXFxSnRtRHluaUZoNXhyd1MweFZmZnN1VjhNXzhBaVNwZTdTVzJPbHN6NmplVjdyNWFWUm5ER0JDMFJPRkNUOTIyX0VWemZZLUpJbnVuNW9RSU12M3UybjdXc2c4SktSRHNmb3ROQ051WkV4d095NXdUcGpZMUlJdW10RjBocDRxT2xwZ1RfN0l5OFo5b2hSbTZrNTl2UEJOQnJ1X0NlX29IZG9PR2g2ZXBGYURIMF9tRHA0SWdRdTdIZFBfdUN1bTd3?oc=5",
+   "date": "2026-12-22T17:06:57+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Heyrieux. Après-midi archéologie et cinéma avec le Club recherche et communication (CRC) &nbsp;&nbsp; Le Dauphiné Libéré",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "L’intelligence artificielle s’expose au Bourget",
+   "link": "https://www.sciencesetavenir.fr/decouvrir/expositions/l-intelligence-artificielle-s-expose-au-bourget_197075?xtor=RSS-27",
+   "date": "2026-12-22T16:55:30+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "L'exposition \"Cap sur l’IA\" est présentée au musée de l’Air et de l’Espace, au Bourget. Elle est visible jusqu’au 27 juin 2027.",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "300,000-year-old DNA reveals evolutionary history of the aurochs, two species of deer and the straight-tusked elephant",
+   "link": "https://popular-archaeology.com/article/300000-year-old-dna-reveals-evolutionary-history-of-the-aurochs-two-species-of-deer-and-the-straight-tusked-elephant/",
+   "date": "2026-12-22T16:51:44+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "University of Tübingen and Senckenberg Centre for Human Evolution and Palaeoenvironment researchers analyze genetic material from the site of Schöningen [a site where evidence of archaic humans was discovered] in Lower Saxony.",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "From Herculaneum Scrolls to LiDAR Surveys: How Machine Learning Is Advancing Archaeology",
+   "link": "https://popular-archaeology.com/article/from-herculaneum-scrolls-to-lidar-surveys-how-machine-learning-is-advancing-archaeology/",
+   "date": "2026-12-22T16:21:40+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "For most archaeological projects, the right dedicated server for machine learning is the one whose GPU memory can hold your largest scan or image tile. Everything else in the box exists to keep that card busy. That short answer hides a lot. A team sorting pottery photos from one season needs something very different from ... Read more &#187;",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "Spain’s cave “Prince” died centuries before his belt was made",
+   "link": "https://archaeologymag.com/2026/12/spains-cave-prince-died-before-his-belt-was-made/",
+   "date": "2026-12-22T16:06:04+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "For many years, it was thought that a young man wandered into a cave in northern Spain, became disoriented and died in the dark. Beside his body was a bronze brooch, and a good-quality belt lay nearby, which helped earn him the title “Prince.” However, a recent analysis has revealed that the man and these [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "Le mystère de la pyramide du pharaon Sahourê est enfin résolu",
+   "link": "https://www.sciencesetavenir.fr/archeo-paleo/la-chambre-funeraire-du-pharaon-sahoure-a-enfin-ete-retrouvee_197060?xtor=RSS-4",
+   "date": "2026-12-22T15:52:32+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "La pyramide du pharaon Sahourê, deuxième roi de la Ve&nbsp;dynastie, est explorée depuis 2019 pour retrouver la chambre funéraire et la momie royale.",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "Pourquoi certains sites archéologiques sont-ils volontairement réenterrés après les fouilles ? - Futura, le média qui explore le monde",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWk9DXzMtWVdwRWR5YlJnWl90M3FsRnUxbkd5SDIyWk1PRFJ1YTBoT25MY0s5cjl4VTZxQ2o5NHVKempndktoa2JlRk10WnZwZ2s2Uno4QUo3RUVCbHZrdjVwYVp1NmVTMzR1cW12YnJ2QWQtRktSOHJIUE0wRXJpSWo0RjMxek5neUh2QlZtNDl1TEJVZTdJczdqdUo4QlhiRmpCam1HMFppeVduS0VrMUNDY2ktSDBsd2xGTWVNM3d5bzBUU0R3ZjhEakVxNnBPRkkzSG9OZE4taUJRdVdRMDJyNFJTVm8?oc=5",
+   "date": "2026-12-22T15:30:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Pourquoi certains sites archéologiques sont-ils volontairement réenterrés après les fouilles ? &nbsp;&nbsp; Futura, le média qui explore le monde",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "Égypte : une découverte archéologique \"exceptionnelle\" liée à la famille de Ramsès II - France 24",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbTBFc0xjOTFZYVoxaDVfNTNFbEVYdUlsQWRxbU1HdVBPTUdzdDVQNXNUZjhUQlNhM0IyVEduVllfbnVqTjlRZml3VFkzLTdOemgwVUFVaG96RGd1NENfRmFVaktwdjFaREZUVWpJenUtSVVIdnNmZS04SFJkVUE3enU5cmtTdFdpTjk3ckdMR3I4WWhFWkxYbURuQ0d6bXdVU09HaWxxMnN5UnhYX1dYSU5VQTNNYjhUOFlVT2lSazNhbElTWUR5MWt3bnhacWduVEVSdGFlN0oxYjgwM1pHS1V1TGIxMUVpZDdWU0hnakY?oc=5",
+   "date": "2026-12-22T15:20:18+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Égypte : une découverte archéologique \"exceptionnelle\" liée à la famille de Ramsès II &nbsp;&nbsp; France 24",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "Carte du ciel de janvier 2027 : les Quadrantides, rendez-vous à l'aube",
+   "link": "https://www.sciencesetavenir.fr/decouvrir/agenda/carte-du-ciel-de-janvier-2027-les-quadrantides-rendez-vous-a-l-aube_197073?xtor=RSS-27",
+   "date": "2026-12-22T14:37:43+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Pour observer les spectacles astronomiques que nous réserve le mois de janvier 2027, munissez-vous de notre carte du ciel.",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "En 1886, un marin a jeté une bouteille à la mer pour étudier les courants : une promeneuse a retrouvé son message près de 132 ans plus tard - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUmxURGpHOUJkajBLdV9RMloxVXFqQVU0Nk9VMFVYZG4wblczX3pNR2d6aUNPczdOamN6a25qMFpKdy1kcUdpQTJmdDFxanVMMU5jeGpaaDVvaUJvY1drbHpxZXdZWWNpRUJCOW50UE9hLW9FOE5qQVNkb24tVTR3Q0pib3FNYUZqNWRiWXRsbC1YZDIwdGFzVDg1R1Qtb0hCVlgzMzg4SGNqMmw1bTZqc0NnaXFkRDFrNEd1YzFZMHlvN1B1bldLV3dCMnNONnpuZVhxMjIwMEdwSTJrRzdjajdKSHVXMFpkZGxIbFlUQk10QVpManNzcXBWdmlLY1VvS0JDUEYwSlJTUk5SSFdZaU5mOEg4QzFSeWx0eA?oc=5",
+   "date": "2026-12-22T14:00:08+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En 1886, un marin a jeté une bouteille à la mer pour étudier les courants : une promeneuse a retrouvé son message près de 132 ans plus tard &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "Égypte, Grèce : deux découvertes archéologiques majeures - L'Echo touristique",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmZwRmotVTc1TFlRZHRoREg3aDd0ZXhyQmpCOFJrYVFYaUFnc1JkSm5uQmdMU1d2ajcxRlBDZFdGVlA4YUlKZ09uZjdkVlBQLXZuRzhLVzl0N2lmZEIzejJyMnhfQXItWDdya28xWEw3QWFCa3VRMWVJckN5VmxvazZDLXVsUlJHV05ZS21zVmhDQ3M2VXNiY2IxVHFEd3FK?oc=5",
+   "date": "2026-12-22T12:45:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Égypte, Grèce : deux découvertes archéologiques majeures &nbsp;&nbsp; L'Echo touristique",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
   {
    "title": "The citrus fruit that survived 750 years: Researchers uncover rare medieval find",
    "link": "https://phys.org/news/2026-12-citrus-fruit-survived-years-uncover.html",
@@ -74,6 +206,17 @@
    "alt": null
   },
   {
+   "title": "The 26 Coolest Scientific Achievements of 2026",
+   "link": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
+   "date": "2026-12-22T10:01:10+00:00",
+   "source": "New York Times — Archaeology",
+   "kind": "media",
+   "abstract": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
    "title": "Protoxyde d’azote : comment le gaz hilarant est devenu un casse-tête pour les communes",
    "link": "https://www.sciencesetavenir.fr/sante/protoxyde-d-azote-les-communes-en-premiere-ligne-face-a-un-fleau-qui-les-depasse_197062?xtor=RSS-16",
    "date": "2026-12-22T09:54:14+00:00",
@@ -104,6 +247,17 @@
    "abstract": "Égypte : une découverte archéologique \"exceptionnelle\" liée à la famille de Ramsès II &nbsp;&nbsp; France 24",
    "doi": null,
    "first_seen": "2026-12-22T12:46:09+00:00",
+   "alt": null
+  },
+  {
+   "title": "WW2 timeline: 20 important dates and milestones you need to know",
+   "link": "https://www.historyextra.com/period/second-world-war/timeline-important-dates-ww2-exact/",
+   "date": "2026-12-22T09:00:00+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "The Second World War started on 1 September 1939 with Hitler's invasion of Poland and ended with the Japanese surrender on 2 September 1945. In this timeline from the HistoryExtra archive, Professor Jeremy Black and the late Terry Charman trace the chronology of a conflict that engulfed the world The Second World War was a conflict of unprecedented scale and destruction. Though kindled by unresolved political grievances, geopolitical tensions and the Great Depression, it found an explosive spark in the fascist ideology of a single dictator: Adolf Hitler. The war involved nearly every part of the world between 1939 and 1945, engulfing in particular continental Europe, much of north Africa and swathes of Asia. Terrible military losses, which quickly climbed into the millions, were accompanied by the concentration camps of the Holocaust, massacres of civilians and devastating bombing raids. All of this culminated at the war’s end with the first and, so far, only use of a devastating superweapon: the atomic bomb. From the first days to the last, here are 20 crucial moments in the timeline of the Second World War. Clash near the Marco Polo Bridge, close to Beijing, 7 July 1937 The full-…",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
    "alt": null
   },
   {
@@ -280,6 +434,17 @@
    "alt": null
   },
   {
+   "title": "En Egypte, découverte « exceptionnelle » d’une tombe liée à la famille de Ramsès II - Le Monde.fr",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS2pZeUVaUU5KUTZjQW9peDA4WXBNUkd2SUtNNUlVcDdCUWRNeDc4eWR5aHhlSTc5c1lHdVh1SE5vbHN4RDdqV0tZMG1qRkNyT2xyN2M3aGo3ajllNHZPU0dvVVNYeW1vNDJBalFLaHVvMUZRczV2OWQxUGFZd09FZzZpYXRWaEQ4NFN2X285cnh5aHA4Vm9CQ0s4LWlGdURoTktHd3pFNkd5ZEFmMGdOT2NzOFVqOEswdW5OaXRjUHdPRGZtXzVpWkV5ZTdZQ0hyUnpidFVYaVh6N3p6NWRKNExNcUc?oc=5",
+   "date": "2026-12-21T17:56:08+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "En Egypte, découverte « exceptionnelle » d’une tombe liée à la famille de Ramsès II &nbsp;&nbsp; Le Monde.fr",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
    "title": "STORM 58, la première exoplanète aux trois lunes ?",
    "link": "https://www.sciencesetavenir.fr/espace/voie-lactee/storm-58-premiere-exoplanete-contenant-potentiellement-trois-lunes_196730?xtor=RSS-9",
    "date": "2026-12-21T16:44:04+00:00",
@@ -354,6 +519,17 @@
    "abstract": "The Peñas Altas Battery in Cuba had a long history as a coastal fortification, a military enclosure and a torture and detention center before it was demolished and replaced by an apartment building. Despite this long and varied history, the last thing archaeologists expected to discover was the remains of a lion—the first ever found at an archaeological site in the country.",
    "doi": null,
    "first_seen": "2026-12-21T20:16:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "Pomy : un site néolithique majeur de 6'000 ans découvert - rts.ch",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWmd2bXhPZDB5TFpERHNPT29TVDZIUWVaMmtjZHJjWW0wV2I1U1g2eW84UGxHNzh0UjJjUGtabW1HMTBfNnBNeVpjeEUwcUIxaUZ2NjlwTTd6eVZkWVFrbW81bmF4V0NrS2ItLUEyWHNBanJQVlFCRFBXZENDcml2X0FScC1UODFfOTN2VXZkYzdvczdZTzN4TkZtM0tMRW5MVGpZSWVCZ3Q5YXFPTjdENVdWTXV0T2JYQnc?oc=5",
+   "date": "2026-12-21T14:56:32+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Pomy : un site néolithique majeur de 6'000 ans découvert &nbsp;&nbsp; rts.ch",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
    "alt": null
   },
   {
@@ -54084,310 +54260,6 @@
    "kind": "journal",
    "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceA surface tension gradient across a liquid interface usually drives flow from regions of lower to higher surface tension—a phenomenon known as Marangoni flow. Here, we report a counterintuitive override of this behavior: under laser heating, ...",
    "doi": "10.1073/pnas.2625770123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Substitutions affecting the HA–NA–receptor balance preceded the emergence of the pandemic 2009 H1N1 virus",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2609870123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceInfluenza A pandemics greatly affect the human population every few decades when a novel animal virus breaches the species barrier. The H1N1 pandemic of 2009 (H1N1pdm09) is the first pandemic in the genomics era, which allows us to identify ...",
-   "doi": "10.1073/pnas.2609870123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "A push–pull gut–brain signal regulates flexible learning in Caenorhabditis elegans",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2604270123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceAnimals must adapt their learning to changing environmental threats, yet the mechanisms linking internal states to learning flexibility remain unclear. Using C. elegans, this study identifies a “push–pull” gut–brain signaling mechanism that ...",
-   "doi": "10.1073/pnas.2604270123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Co-option of a tendon-associated osteogenic program drives the evolutionary plasticity of intermuscular bones in teleosts",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2533268123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceTeleost fishes represent the most species-rich vertebrate lineage, but the mechanisms underlying their remarkable diversification remain largely unresolved. We identify intermuscular bones (IBs)—skeletal elements unique to teleosts—as a ...",
-   "doi": "10.1073/pnas.2533268123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Neonatal enteric infection disrupts the microbiota–gut–brain axis through pattern recognition receptors and altered neuroimmune signaling",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2606222123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceEarly-life enteric infections are a major health concern that have the potential to impact gut, immune, and brain development. Here we show that such infections reprogram innate immune signaling through pattern recognition receptors on ...",
-   "doi": "10.1073/pnas.2606222123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Splicing suppression alters the STING transcription start site to attenuate antiviral innate immunity",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2613025123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceThe cGAS-STING (Stimulator of interferon genes) pathway is a central antiviral mechanism in vertebrates, but its importance in invertebrates remains uncertain due to a lack of evidence for viral evasion. Our study shows that an insect picorna-...",
-   "doi": "10.1073/pnas.2613025123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Adaptability of the GroEL/GroES chaperonin to proteostatic challenge revealed by directed evolution",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2608599123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceEssential networks of molecular chaperones maintain cellular protein homeostasis by acting at nearly every step in the biogenesis of proteins. In bacteria, the chaperones Trigger Factor (TF), DnaK/DnaJ (Hsp70 system), and GroEL/GroES (...",
-   "doi": "10.1073/pnas.2608599123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Microbubble emission boiling reinterpreted: Condensation-driven oscillations enable heat transfer beyond the critical heat flux",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2612649123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceBoiling crisis, the catastrophic transition from efficient boiling to an insulating vapor film, is traditionally considered the ultimate thermal limit for boiling heat transfer. Since the 1980s, microbubble emission boiling has been ...",
-   "doi": "10.1073/pnas.2612649123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "PRMT1-mediated methylation controls OFIP ubiquitination and centrosome duplication to maintain epidermal homeostasis",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2532363123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceEpidermal homeostasis is crucial for skin barrier function and requires the faithful execution of basal keratinocyte division. Centrosome numerosity is fundamental for cell division fidelity and tissue renewal, yet the mechanisms governing ...",
-   "doi": "10.1073/pnas.2532363123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Cdk1 heterozygosity triggers premeiotic endoreplication and unreduced sperm formation via the Cdk2/Ccne1–Fzr1a pathway in loach, a teleost",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2613873123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificancePremeiotic endoreplication widely occurs in vertebrates and drives polyploid formation, yet the underlying molecular pathways remain poorly defined. We uncover the complete Cdk1–Cdk2/Ccne1–Fzr1a cascade governing unreduced gamete production ...",
-   "doi": "10.1073/pnas.2613873123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Functional divergence of plant expansins as revealed by genetic complementation of root-hair tip growth in Arabidopsis thaliana",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623483123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificancePlant cells can enlarge &gt;100-fold during growth, a process controlled by proteins called expansins. Plants have many expansin proteins that are difficult to study in isolation and whose specific activities and properties have remained elusive. ...",
-   "doi": "10.1073/pnas.2623483123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "AICO: Feature significance tests for supervised learning",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2530045123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceMachine-learning models now inform scientific discovery, industrial decision-making, and public policy, yet their inner workings often remain opaque. Understanding which features drive a model’s predictions is essential for transparency and ...",
-   "doi": "10.1073/pnas.2530045123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Voltage-sensor conformational microenvironments encode isoform-selective ion channel activation",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2616367123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceDeveloping drugs that selectively target closely related ion channel isoforms remains a major challenge because these proteins often share highly conserved drug-binding sites. Here, we show that selective activation of Kv7 potassium channel ...",
-   "doi": "10.1073/pnas.2616367123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Sliding-before-breaking governs deformation in chitinous extracellular matrices reinforced by strong, fatigue-resistant chitin",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2613826123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceA central question in materials science is whether permanent deformation under repeated or intense loading requires breaking the polymer backbone. Many biological materials can undergo permanent shape change while maintaining long-term ...",
-   "doi": "10.1073/pnas.2613826123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Liquid-state orientational precursors bias crystal polymorph nucleation",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2601278123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceUpon nucleation, supercooled liquids often form crystal nuclei that differ from the thermodynamically most stable crystal structure, presenting a long-standing puzzle in crystallization theory. Our results show that this behavior is rooted in ...",
-   "doi": "10.1073/pnas.2601278123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Network topology creates independent control of multiple checkpoints in the cell cycle system",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2537815123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceCells possess various biological functions, which are appropriately regulated in response to external signals and environment. Functions arise from dynamics of a single system composed of interconnected chemical reactions. Intuitively, ...",
-   "doi": "10.1073/pnas.2537815123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Ultrafast venous and sagittal sinus constrictions in the brain driven by abdominal pressure",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2604172123?af=R",
-   "date": "2026-09-23T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026. SignificanceWe identified a peripheral mechanism regulating cerebral blood flow: ultrafast constriction of bridging veins and the superior sagittal sinus driven by abdominal muscle activity. These constrictions, triggered during behavioral transitions and ...",
-   "doi": "10.1073/pnas.2604172123?af=R",
    "first_seen": "2026-10-02T16:40:07+00:00",
    "alt": {
     "score": 0,
