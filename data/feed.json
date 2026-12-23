@@ -1,12 +1,177 @@
 {
- "generated_at": "2026-12-23T12:24:34+00:00",
+ "generated_at": "2026-12-23T17:55:25+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1381,
-  "media": 2619,
-  "new_this_run": 47
+  "journal": 1383,
+  "media": 2617,
+  "new_this_run": 50
  },
  "items": [
+  {
+   "title": "New insights into the materials and decoration techniques of King Tutankhamun's chariot A3 (Carter 121): A non-invasive and multi-methodological approach",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002876?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Ahmed Abdrabou, Safa Abdelkader Mohamed Hamed",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "Finding landscapes of animal production in Late Neolithic Britain",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002888?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Ralph Fyfe, Francis Rowney, Richard Madgwick",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+   "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+   "date": "2026-12-23T17:28:35+00:00",
+   "source": "New York Times — Archaeology",
+   "kind": "media",
+   "abstract": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+   "doi": null,
+   "first_seen": "2026-12-19T10:50:10+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie : de nouveaux vestiges d’un important amphithéâtre antique et 4 sépultures du Moyen Âge découverts à Limoges - www.historia.fr",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSzBiMnNBb21QNVZ4VnRnMFlYX3lHRHJzWXEzbEdFRnZ1YkplU2FseHBaT25GcjNBT0JMMnlILVBUX01uRVdhRFBQQ0xkVG5oZ3IxNVlBT003ajRBSzhNVW13dzQ4RFFMVTVvNko2eVF4bURoeEM1ZVZJRVhWTl9XTjg5S2ZMZHhLZ2NhS3N4MlgxSy1zancxMk1YY3NxY1AyY1BhOFJQcmE5TUdUMHJna0c4UzN0bDdraldTb1FOd1gtSVpRMXZWVWZudmI5cFRsTERSTUtYbTBWbWdlQnRHWDZfb2xfMDJxWVRUVGpPbTQwVFpaZE5JNDN4cFBTbFhaeTlLdlgyb3dKZw?oc=5",
+   "date": "2026-12-23T17:01:42+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie : de nouveaux vestiges d’un important amphithéâtre antique et 4 sépultures du Moyen Âge découverts à Limoges &nbsp;&nbsp; www.historia.fr",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "Ancient Moche pottery shows ritual figure shifting from male warrior to female priestess",
+   "link": "https://phys.org/news/2026-12-ancient-moche-pottery-ritual-figure.html",
+   "date": "2026-12-23T17:00:01+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "Over 1,000 years ago, the ancient Moche of Peru painted an elaborate burial ceremony on pottery vessels. One of the figures, the Kneeler, was long thought to be exclusively male; a new study now finds that the figure transforms over time from a male warrior into a female priestess.",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "EDITO. \"Santé des femmes\", à découvrir dans Sciences et Avenir",
+   "link": "https://www.sciencesetavenir.fr/decouvrir/agenda/edito-sante-des-femmes-a-decouvrir-dans-le-numero-228-des-dossiers-de-sciences-et-avenir_197111?xtor=RSS-27",
+   "date": "2026-12-23T16:17:01+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Voici l'éditorial du rédacteur en chef du Mathieu Nowak, extrait des dossiers de Sciences et Avenir n°228. Le magazine est disponible dans tous les points de vente habituels.",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "Here’s why we eat turkey at Christmas (and here’s what we ate before that)",
+   "link": "https://www.historyextra.com/membership/heres-why-we-eat-turkey-at-christmas-and-heres-what-we-ate-before-that/",
+   "date": "2026-12-23T15:30:35+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Kavita Puri on celebrating the cultural roots of our favourite cuisines My family will be tucking into turkey this Christmas, like many homes around Britain. Yet its widespread popularity here as the choice for Christmas lunch is surprisingly recent. Turkeys originally came from North America, where they were domesticated by Indigenous peoples thousands of years ago. They were brought to Europe by the Spanish in the 16th century. In Britain, goose and beef had been common choices in households, though wealthier families often enjoyed peacock, swan, boar’s head or venison. By the 17th and 18th centuries, turkey started to become more fashionable, though for well-to-do families, as it was expensive. Read more | The First World War’s Christmas truce is a heartwarming story – but it never happened The Victorian era played a significant part in establishing turkey as a Christmas tradition. As turkey became more widely available, so it increasingly appeared on the Christmas table. Charles Dickens also helped establish the idea of a traditional festive feast through his novel A Christmas Carol . Towards the end of the novel, Ebenezer Scrooge wakes up on Christmas morning and, after his vi…",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "The 26 Coolest Scientific Achievements of 2026",
+   "link": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
+   "date": "2026-12-23T15:01:55+00:00",
+   "source": "New York Times — Archaeology",
+   "kind": "media",
+   "abstract": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
+   "doi": null,
+   "first_seen": "2026-12-22T17:58:59+00:00",
+   "alt": null
+  },
+  {
+   "title": "Ces seiches possèdent un organe à produire des neurones",
+   "link": "https://www.sciencesetavenir.fr/animaux/animaux-marins/decouverte-la-sepiole-colibri-produit-ses-neurones-en-dehors-du-cerveau_197105?xtor=RSS-26",
+   "date": "2026-12-23T14:44:58+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Chez la sépiole colibri, les neurones sont produits à l’extérieur du cerveau, dans un organe dédié, avant d’être acheminés vers les aires cérébrales. Ce fonctionnement, bien différent de celui des vertébrés, permet le développement extraordinairement rapide du cerveau des céphalopodes.&nbsp;",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "2,000-year-old Iberian writing on bone found in Toulouse is a first for France",
+   "link": "https://archaeologymag.com/2026/12/2000-year-old-iberian-writing-on-bone-in-toulouse/",
+   "date": "2026-12-23T14:07:19+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "A five-inch-long sheep bone has provided fresh information linking ancient Toulouse with northeastern Spain. More than 2,000 years ago, a series of Iberian characters were carved onto one side of the bone, probably relating to its owner. At 5bis Chemin des Côtes de Pech David, a team led by Nora Hounieu discovered a pre-Roman craft [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "Bruges: Anatomy of a Cultural Legacy",
+   "link": "https://popular-archaeology.com/article/bruges-anatomy-of-a-cultural-legacy/",
+   "date": "2026-12-23T14:06:34+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "An exploration of the cultural inheritance of a medieval European city, the material history of its masterpieces, and the people entrusted with their future.",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
+   "link": "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
+   "date": "2026-12-23T13:30:00+00:00",
+   "source": "Smithsonian — History",
+   "kind": "media",
+   "abstract": "From Greek mythology to real-life werewolf trials, stories about the legendary creature are rife with violence, madness and fascination",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "2,700-year-old bakery in Armenia? Ovens reveal how an Urartian city cooked",
+   "link": "https://archaeologymag.com/2026/12/2700-year-old-bakery-ovens-urartian-city-armenia/",
+   "date": "2026-12-23T13:11:43+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Three clay ovens in one room are giving archaeologists in Armenia a close look at how an ancient city fed its people. About 2,700 years ago, cooks there baked bread and made grain dishes in amounts far beyond the needs of a single home. The find comes from Argishtikhinili, a city on Davti Blur hill [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie : les fouilles du palais de Westminster révèlent 6 000 ans d'Histoire - National Geographic",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkdxNDVadTFMbG14SGx3VmVqT01STmNDRG9GTlM5ZmJUdm5PZHR2Z1M3LTdRZzFqTjBHVE1VazRFM2lvbGNPV1pBaVFybDNWNy1iU3Y2c2RHNGpScXVSZjU5empfaWFfWTdIdWlXRDZOMi1PWmN0cXRlTk5HcU5sVUY1REV2clpLYzlyM1QtaUFIcXdwbXdKZV9SNGNoZ0tIMW1jS3RNZGdscFlaMGFhUl8wLUxqd1VZN3FtVzVQemRIZ0pLVUE?oc=5",
+   "date": "2026-12-23T13:07:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie : les fouilles du palais de Westminster révèlent 6 000 ans d'Histoire &nbsp;&nbsp; National Geographic",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
+  {
+   "title": "What Happened After George Washington Led His Men Across the Delaware River on Christmas Night in 1776?",
+   "link": "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974/",
+   "date": "2026-12-23T12:45:00+00:00",
+   "source": "Smithsonian — History",
+   "kind": "media",
+   "abstract": "Emanuel Letze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
+  },
   {
    "title": "Identification of male sex characteristics in the European Upper Paleolithic",
    "link": "https://www.sciencedirect.com/science/article/pii/S0278416526000966?dgcid=rss_sd_all",
@@ -32,7 +197,7 @@
   {
    "title": "Carthage : des archéologues tunisiens formés aux techniques de l’archéologie préventive - La Presse de Tunisie",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUdQd3oyaV9KYTdtODFEMjl3VTNhdWl4Qkd0dXBmVGFMT01IQ1NRMjNWd19tamdJaE1qNUxIc3FpTlFib2VlVVNnXzVvd2s3TE1wZ3RhS3FiODdrUzBMcFZsUGVIRE12WGRRektEbGxNQ3ZwcnpKbDd5cEd1bUx3emNGNkluZXVoa19tREZkcWVWZWZHVDl6aUExeDZvNXpzTHM1R2ZtMnFmQzhCTTlzdEhhdzh4M2xWYUJYNQ?oc=5",
-   "date": "2026-12-23T11:06:12+00:00",
+   "date": "2026-12-23T11:06:41+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Carthage : des archéologues tunisiens formés aux techniques de l’archéologie préventive &nbsp;&nbsp; La Presse de Tunisie",
@@ -146,17 +311,6 @@
     "url": "",
     "checked_at": "2026-12-23T12:24:34+00:00"
    }
-  },
-  {
-   "title": "The 26 Coolest Scientific Achievements of 2026",
-   "link": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-   "date": "2026-12-22T20:09:39+00:00",
-   "source": "New York Times — Archaeology",
-   "kind": "media",
-   "abstract": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
-   "doi": null,
-   "first_seen": "2026-12-22T17:58:59+00:00",
-   "alt": null
   },
   {
    "title": "How Stone Age hunters in Spain changed the way they caught prey as the sea rose",
@@ -1320,17 +1474,6 @@
    "abstract": "A fragment of pottery recovered during an excavation may contain evidence of trade, domestic activity or technological knowledge. Yet when placed inside a museum display case, it can be difficult for visitors to appreciate why such a modest object matters. The challenge of archaeological storytelling is to communicate the relationships that give discoveries their significance ... Read more &#187;",
    "doi": null,
    "first_seen": "2026-12-19T20:16:19+00:00",
-   "alt": null
-  },
-  {
-   "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-   "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-   "date": "2026-12-19T15:37:06+00:00",
-   "source": "New York Times — Archaeology",
-   "kind": "media",
-   "abstract": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
-   "doi": null,
-   "first_seen": "2026-12-19T10:50:10+00:00",
    "alt": null
   },
   {
@@ -6795,6 +6938,17 @@
     "url": "",
     "checked_at": "2026-12-16T08:03:58+00:00"
    }
+  },
+  {
+   "title": "CHRONOS-3D-Pompéi - Corpus d’histoire de l’archéologie et restitution, par les outils numériques ouverts, spatio-temporelle | Institut Brestois des Sciences de l'Homme et de la Société - Université de Bretagne Occidentale (UBO)",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaGVRVHRZNFk2OUFRN2diYVM2SzN2ODNoOHYxUW13Ykl6WHgtLVRpazVZQXNQNDJwTFVTQzhIQXUtR0k4c1hkdmJaWE9FOFpHN3pLSWc3MlNSX19TZjgzLU9uRWQxX3BLdW1jX1h5QVdqNTJMaG04MEdncV8xa2pSQl9OeGtPR1JpNVhjOThmbzNXNThLX0lPc0ZUeFkxQ1RQQlRvR015SU9yc3ZSU3M5dU0za1VWbDBxRmdvRVZQQ0ZodFdDZzVjYnJoVQ?oc=5",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "CHRONOS-3D-Pompéi - Corpus d’histoire de l’archéologie et restitution, par les outils numériques ouverts, spatio-temporelle | Institut Brestois des Sciences de l'Homme et de la Société &nbsp;&nbsp; Université de Bretagne Occidentale (UBO)",
+   "doi": null,
+   "first_seen": "2026-12-23T17:55:25+00:00",
+   "alt": null
   },
   {
    "title": "À 2 600 m d'altitude dans les Alpes suisses, des archéologues déterrent un collier de bronze laissé là il y a 4 000 ans et qui raconte les voyages de l'époque - Science et vie",
@@ -54609,160 +54763,6 @@
    "source": "BBC HistoryExtra",
    "kind": "media",
    "abstract": "The Spanish word bicoca is supposed to have originated with which event in Italy in 1522? View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "These medieval graves looked like family burials. DNA told a different story",
-   "link": "https://www.sciencedaily.com/releases/2026/09/260925005444.htm",
-   "date": "2026-09-27T02:49:07+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Ancient DNA shows that adults and children buried together in medieval Sweden were often not members of the same immediate family, suggesting that burial choices reflected more than biological kinship. The research also revealed early gender-based burial customs and uncovered the remarkable story of a young woman who may have completed a pilgrimage across Europe.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Saint-Paul-Trois-Châteaux. Visite gratuite du musée d’archéologie tricastine - Le Dauphiné Libéré",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHc0Nm5JY3BMZ0dsRUZOTFBCZjhyZkVuYnM3MG5GU09Pd2txRTBKVFQ5LWdxZ3RnSFhRSjdUZXpIVGJEN1dqVEFxaThLU1gwWmlXVm9Mby1PdzF6aEJFOVl3bVZfZkM1V1p0aFRHb1NVMUN1NzRIUS1zamprWGxiNzVRem1DZEdZemp1US1pQ2NNSDNpZm85Mk1qWXlvSDgyd1dtMlZB?oc=5",
-   "date": "2026-09-26T18:02:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Saint-Paul-Trois-Châteaux. Visite gratuite du musée d’archéologie tricastine &nbsp;&nbsp; Le Dauphiné Libéré",
-   "doi": null,
-   "first_seen": "2026-09-30T11:12:22+00:00",
-   "alt": null
-  },
-  {
-   "title": "Scientists burned their own scrolls to unlock a 2,000-year-old mystery",
-   "link": "https://www.sciencedaily.com/releases/2026/09/260925005414.htm",
-   "date": "2026-09-26T14:04:56+00:00",
-   "source": "ScienceDaily — Archaeology",
-   "kind": "media",
-   "abstract": "Scientists discovered that tiny amounts of lead in ancient ink can make writing inside burned papyrus scrolls stand out dramatically in X-ray scans. The technique could help unlock lost Greek and Roman texts preserved by the eruption of Mount Vesuvius nearly 2,000 years ago.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Lead isotopes trace Malawi's mysterious copper ingot hoard to Congo's Kipushi mine",
-   "link": "https://phys.org/news/2026-09-isotopes-malawi-mysterious-copper-ingot.html",
-   "date": "2026-09-26T13:40:02+00:00",
-   "source": "Phys.org — Archéologie & fossiles",
-   "kind": "media",
-   "abstract": "In 1967, a Malawian farmer stumbled upon a hidden hoard of eight copper ingots buried beneath a tree. Now, more than half a century later, scientists have traced the metal to its source: a copper mine nearly 800 km (500 miles) away.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "La Sibérie dégage de plus en plus de méthane",
-   "link": "https://www.sciencesetavenir.fr/nature-environnement/la-siberie-degage-de-plus-en-plus-de-methane_194953?xtor=RSS-15",
-   "date": "2026-09-26T12:00:00+00:00",
-   "source": "Sciences et Avenir — Archéo & paléo",
-   "kind": "media",
-   "abstract": "Le réchauffement climatique stimule les émissions de ce puissant gaz à effet de serre par la fonte précoce du pergélisol.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Vin sans alcool : le défi de garder le goût",
-   "link": "https://www.sciencesetavenir.fr/fondamental/sans-ethanol-mais-avec-du-gout-le-pari-du-vin-sans-alcool_195000?xtor=RSS-10",
-   "date": "2026-09-26T08:00:00+00:00",
-   "source": "Sciences et Avenir — Archéo & paléo",
-   "kind": "media",
-   "abstract": "Le vin sans alcool séduit de plus en plus de consommateurs. Mais retirer l’éthanol sans perdre ce qui fait le goût du vin relève du casse-tête : l’alcool participe à sa texture, à son équilibre et à l’expression de ses arômes. Œnologues et producteurs multiplient les techniques pour compenser son absence, avec des résultats encore très variables.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Ce que les archéologues viennent de découvrir pourrait changer notre regard sur certains récits de la Bible - Futura, le média qui explore le monde",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSjJ1a1IwS0cxN3g4WXMtby13eWhydF9ZVUJKUWxXa0c0R3pqaXo2S2k5V2tOLU16b2p0WGFmNHpwVUZhT18tSm9rNjM2WDhxS0hEakdwX2otYTl6TkhkdHl0Q0RwT2JzYjB5WERyaHM0VVRwVEtQRHZ2cHY3dEJ0Vm9vYWo4RGFYT0oyMGk0UWVjSHVrZEVIZ2hyeWJVcnE3aUpBcXBRdkFMLU1JZ3dSNk0ySjhLbjhlTGxIODZBdDFYanB0VDE3NVZQMW50UEhKLWw0bWxKVlZKbklhdFl4bk53MlFPOUx4QVJfdjgwQ2U1YnlqM3c?oc=5",
-   "date": "2026-09-26T08:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Ce que les archéologues viennent de découvrir pourrait changer notre regard sur certains récits de la Bible &nbsp;&nbsp; Futura, le média qui explore le monde",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Joy Division, archéologie d’un mythe - Libération",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmI4cGhybXlWc3VPLWdpM0dyVWhMbE5tMUItMS1sbF9IQ2xaM0FRMzJ4UG5YcjB1OVBuOXJoWmlxaXd6MEFtT0t6OHBiRlRLckY2bW1XbV9jMkczTFBSYVFuVzczeE5YZW5PVnFNX0lITXdrMTRCRFRudG51MFlEZEhpX0Uxd291Ym56b0szakxxLUkwS2QzODJFS1ExM1FKMmx2MTkxUWNxMURWUHpQOXpyYw?oc=5",
-   "date": "2026-09-26T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Joy Division, archéologie d’un mythe &nbsp;&nbsp; Libération",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Archéologie : 3 mystérieux squelettes et de nombreux vestiges médiévaux découverts près de Narbonne, dans l’Aude - historia.fr",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMVF6aGdrX0FXZjdHQUY1LUZwVHlfNWNCcnllc0VxWFdOekFydmtxNFBFWmRVeVA4S2ZjSkZVU0dCcm5oMDZyVVVKRFhwTl82enRDUVlNZ0VMM1JOTHVtbFN5Tno4bzVyTG5wTktCaVgzY3RxbnBVRjJGV3kyWTJaejh4RWlWa25CVVl2SnhqWldIemZzZThOMm5zQVpjM3ZSS2FacTdjbEM1SkFoV3lQbzdqc1p0dkJwZTZFZE1SaE5XM0Fuc0dGQ3pDcElOZV9UWEk4YWN1STJ4NlBtRUNQc01FcUZ2QzdSaGJaazFMVFBMdjBL?oc=5",
-   "date": "2026-09-26T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Archéologie : 3 mystérieux squelettes et de nombreux vestiges médiévaux découverts près de Narbonne, dans l’Aude &nbsp;&nbsp; historia.fr",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Archéologie : Diane Dusseaux pose son regard sur le musée Henri Prades - En Commun",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdXdKZS05MnhXbWpXb05KSHdDQkVMbTBKbkh0Ul9vT05jRGtLcXI4VkdueTcxVDY1enE1UmdaTlYxcVZrS1hLRHV6eDhodW9FYlN1c0E0OWZlai1aelMwbjhjWm1XYkhYcU82MWZzc0l3RGg4WTBacnB4MjExOWszOUJEakppUEhtWFhKM2lJaVlucEV2Y0ptQ3E5T3VzTjFMdzJhQ2o4M1BsWXRaejZSV3AtYWNMcTczbjR0NA?oc=5",
-   "date": "2026-09-26T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Archéologie : Diane Dusseaux pose son regard sur le musée Henri Prades &nbsp;&nbsp; En Commun",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Daily quiz: 25 September",
-   "link": "https://www.historyextra.com/membership/daily-quiz-25-september/",
-   "date": "2026-09-26T06:00:19+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Who was the last custodian of Mary, Queen of Scots? View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Isotopes Flag Just 17 of 199 as Migrants in Bronze Age Greece",
-   "link": "https://www.anthropology.net/p/isotopes-flag-just-17-of-199-as-migrants",
-   "date": "2026-09-25T18:00:36+00:00",
-   "source": "Anthropology.net",
-   "kind": "media",
-   "abstract": "Strontium isotope analysis of six Greek sites puts migrants at 5 to 10 percent across the Bronze Age, with young adults the likeliest newcomers. On the summit of Mount Kynortion, above the slope near Epidavros where a sanctuary of Apollo Maleatas would stand more than a thousand years later, three people were laid in pits on their sides, knees drawn up, under slabs of coarse limestone. Radiocarbon puts all three graves in the 19th century BCE, in the Middle Bronze Age. Ancient DNA marks two of them as first-degree relatives, probably father and daughter, and her tooth enamel carries a strontium signature foreign to the mountain while his matches the ground around it. The researchers have taken samples from skeletons found at various archaeological sites in Greece. The photograph shows them in the Malcolm H. Wiener Laboratory for Archaeological Science, American School of Classical Studies at Athens, in Greece. Credit: University of Gothenburg The assumption most readers bring to Bronze Age Greece is that an age of palaces, of exchange networks reaching across the Aegean and beyond, of newcomers carrying steppe-related ancestry into the region from around 2200 BCE, must also have be…",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Pyramid-Shaped Tomb Unearthed in Egypt’s Dakhleh Oasis",
-   "link": "https://archaeology.org/news/2026/09/25/pyramid-shaped-tomb-unearthed-in-egypts-dakhleh-oasis/",
-   "date": "2026-09-25T18:00:00+00:00",
-   "source": "Archaeology Magazine",
-   "kind": "media",
-   "abstract": "CAIRO, EGYPT—Ahram Online reports that a pyramid-shaped tomb dated to the late third or early [&#8230;] The post Pyramid-Shaped Tomb Unearthed in Egypt’s Dakhleh Oasis appeared first on Archaeology Magazine . CAIRO, EGYPT— Ahram Online reports that a pyramid-shaped tomb dated to the late third or early fourth century A.D. has been unearthed at the site of Bir Al-Shaghala in the Dakhleh Oasis by archaeologists from Egypt’s Supreme Council of Antiquities. Bir Al-Shaghala was part of the necropolis of Mothis, the oasis' capital during the Ptolemaic and Roman periods. Underneath the pyramid superstructure, the researchers uncovered a mudbrick hall with a vaulted ceiling. Two mudbrick burial chambers were set to the right of the hall. The staircase and the sandstone entrance to the tomb were built in the Egyptian style, with hieroglyphic inscriptions of funerary spells and protections. A cornice decorated with a winged sun disk and two cobras, and a funerary scene from the Egyptian Books of the Netherworld on the lintel, also reflect Egyptian style. A sandstone offering table, a sandstone purification basin, pottery, and a bronze coin bearing an image of the emperor Constantine were als…",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Best Archaeological Sites in Japan",
-   "link": "https://popular-archaeology.com/article/best-archaeological-sites-in-japan/",
-   "date": "2026-09-25T17:44:02+00:00",
-   "source": "Popular Archaeology",
-   "kind": "media",
-   "abstract": "Japan’s archaeological landscape stretches across thousands of years, from Paleolithic ground surfaces and pottery-making Jomon communities to Yayoi fortified settlements, Kofun-period tomb landscapes, and early state capitals. For a trip, the best approach is simple: focus on sites where you can actually read the evidence on the ground, then use museums and interpretation centers to ... Read more &#187;",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
