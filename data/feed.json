@@ -1,12 +1,152 @@
 {
- "generated_at": "2026-12-22T21:58:52+00:00",
+ "generated_at": "2026-12-23T12:24:34+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1379,
-  "media": 2621,
-  "new_this_run": 122
+  "journal": 1381,
+  "media": 2619,
+  "new_this_run": 47
  },
  "items": [
+  {
+   "title": "Identification of male sex characteristics in the European Upper Paleolithic",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0278416526000966?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Anthropological Archaeology",
+   "kind": "journal",
+   "abstract": "Publication date: March 2027 Source: Journal of Anthropological Archaeology, Volume 85 Author(s): Marieluise Hahn, Sibylle Wolf, Harald Floss",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "8 ans avant le Coca-Cola, le Père Noël posait déjà en costume rouge : c'était à côté d'une bouteille de whisky en pleine Prohibition - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOQlNKZUdoVVBZLUowbHVMTDV0bGE3ZC11VTVOYVZ4TjNoUlFoLVlWbzZUU0xPTFNNdmlUOGIwT24yUFJrY3J6VldpLS1BX1VnOFVRUmRzQXh0WlRDZjFvMU5lTVVzdXhaaG1EeDc0SlIzUEtlY2Z3dHVjMUlSbVlFbS1wUGRRRXpveDNBSy05VlB1Uko3ejNiMjVlR3N4akMwa1I4Zzloa2NoQ2hrYTRyeDNzMWtKb3kwQXd6NFFkTWtJMDZ5Q2JhTGRTTElrVGRpeTRFQjdUVDN2OVhMNnE1WDZDNjRKVUNReklrUUZYNUZ2VnRMY3pOVDNYYXdqYzIydVZQSnIta2xzcno3SGhTYzhzY2liLW02MWtKa0ZDZFJjWGRKa2dtbg?oc=5",
+   "date": "2026-12-23T11:20:47+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "8 ans avant le Coca-Cola, le Père Noël posait déjà en costume rouge : c'était à côté d'une bouteille de whisky en pleine Prohibition &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "Carthage : des archéologues tunisiens formés aux techniques de l’archéologie préventive - La Presse de Tunisie",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUdQd3oyaV9KYTdtODFEMjl3VTNhdWl4Qkd0dXBmVGFMT01IQ1NRMjNWd19tamdJaE1qNUxIc3FpTlFib2VlVVNnXzVvd2s3TE1wZ3RhS3FiODdrUzBMcFZsUGVIRE12WGRRektEbGxNQ3ZwcnpKbDd5cEd1bUx3emNGNkluZXVoa19tREZkcWVWZWZHVDl6aUExeDZvNXpzTHM1R2ZtMnFmQzhCTTlzdEhhdzh4M2xWYUJYNQ?oc=5",
+   "date": "2026-12-23T11:06:12+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Carthage : des archéologues tunisiens formés aux techniques de l’archéologie préventive &nbsp;&nbsp; La Presse de Tunisie",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "Au fond d’une coupe romaine, des chercheurs ont identifié du bleu égyptien, le plus ancien pigment synthétique connu - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZlN0RHhqbjhJLUVjQjlFaDQwazNKcGRjajVXaXUtOXZhZUFPTDBKZnp0NzlRMHFsTl9ySWlPc09WMFdhbXZYc1N1RHM5eVFmWUNMSERnLWIwUVAyM3RRc2Izb0VqSUFFRGhaYXJ6V3ZlQy1NVU1NOEdfZDloeUlJRlM3UjlYNWZTeHl1Nllmb0I5SWcxRGxPRS1hcEt0MFdGWVVPcHhXd213eGtjamI3am9td1paOXRHMmxxSzRiWVJILU9UNU1iM2pkWUc2ZmhqaGFxYWVFbjNWeTZaelQ1eWNwTkVWb1RZWlpyWFQzNVhCQ09PTDc3aHJ1RUVXZUpYY3NsaEdn?oc=5",
+   "date": "2026-12-23T10:30:39+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Au fond d’une coupe romaine, des chercheurs ont identifié du bleu égyptien, le plus ancien pigment synthétique connu &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "Certains aliments ultratransformés accélèrent le vieillissement",
+   "link": "https://www.sciencesetavenir.fr/sante/certains-aliments-ultratransformes-accelerent-le-vieillissement_197053?xtor=RSS-16",
+   "date": "2026-12-23T10:02:48+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Différents types d’aliments ultratransformés sont associés à une accélération du vieillissement biologique et à un risque accru de mortalité.&nbsp;",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "D’où viennent les langues germaniques et celtiques ? L’ADN ancien livre des indices - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM05WQjJ2bGNHTEdESnNEMFN6RGFkVWpMbF90QlgydkphOGtiZEhGWVhLTHlzZXdpUWc4VFdhSlhuaEpBN2xDSFh2U1g4d3d6S0NjQ3hzUW1UOEdpdW1LMVRFMzhOOGd6Rkg3UEktWG92MU9CVW9kRHdyRnE3dFBPNEljckR3ZkQxTFZ6M0Utb3dKcUlZT3NjaXVYbTJtRW9Fc21ZVWNsbjhOWTh0WGRkUHdRSjhaRUhabkltUldySG5mRW5mYmZ0Z3o3anhwYVc1LWpFTnlVbGM?oc=5",
+   "date": "2026-12-23T10:00:28+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "D’où viennent les langues germaniques et celtiques ? L’ADN ancien livre des indices &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "Christmas dinner with Henry VIII",
+   "link": "https://www.historyextra.com/membership/christmas-dinner-with-henry-viii/",
+   "date": "2026-12-23T08:36:08+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Eleanor Barnett reveals which festive foods would have been on the Tudor banqueting table – from pickled pig's feet to a gilded boar's head Fancy sitting down for Christmas dinner with Henry VIII? In this episode, Eleanor Barnett reveals what the king and his court ate during the festive season, and whether any Tudor Christmas traditions survive today. From mince pies to pickled pigs' feet, Eleanor gives Charlotte Vosper a rundown of all the delicious – and dubious – foods that graced Henry's dining table.",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "History puzzles advent calendar: 23 December",
+   "link": "https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-23-december/",
+   "date": "2026-12-23T08:16:03+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "It's day 23 of our advent calendar of history puzzles… View Riddle on the source website",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "Des cages aux sanctuaires : le changement de regard sur l'animal s'accélère",
+   "link": "https://www.sciencesetavenir.fr/animaux/animaux-les-cages-reculent-les-sanctuaires-avancent_196571?xtor=RSS-26",
+   "date": "2026-12-23T08:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Les sanctuaires terrestres et marins placent le bien-être animal au cœur de leur mission. Partout dans le monde, ils se multiplient pour offrir une nouvelle vie, loin de l’exploitation, aux animaux issus des cirques, des zoos et des delphinariums.",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 23 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-23T07:00:15+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Étang de Berre : quand une condamnation européenne ouvre la voie à la renaissance écologique",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/la-petite-motte-dans-la-prairie-sous-marine_196573?xtor=RSS-15",
+   "date": "2026-12-23T07:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "L’arrivée d’une centrale hydroélectrique a profondément chamboulé l’équilibre de l’étang de Berre. Mais la nature reprend peu à peu ses droits ! Grâce à un vaste programme de restauration, les herbiers repoussent et, avec eux, toute une biodiversité fait son grand retour.",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "Clarify the limits of your research",
+   "link": "https://www.nature.com/articles/s41562-026-02653-8",
+   "date": "2026-12-23T00:00:00+00:00",
+   "source": "Nature Human Behaviour",
+   "kind": "journal",
+   "abstract": "Nature Human Behaviour, Published online: 23 December 2026; doi:10.1038/s41562-026-02653-8 Clarify the limits of your research Nature Human Behaviour, Published online: 23 December 2026; doi:10.1038/s41562-026-02653-8 Clarify the limits of your research",
+   "doi": "10.1038/s41562-026-02653-8",
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-23T12:24:34+00:00"
+   }
+  },
   {
    "title": "The 26 Coolest Scientific Achievements of 2026",
    "link": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
@@ -137,6 +277,17 @@
    "alt": null
   },
   {
+   "title": "Cluny. Le musée d'Art et d'Archéologie et l'abbaye gratuits le 1er dimanche du mois - larenaissancehebdo.fr",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaDUzU21qc1hsWlQ4Q29sMXg5Mnd6V3NhcXg5Rk9GVmJ2aC1FOFJ3RHkxN21wUUZMSThRZ0pST2t0OV9xVi1HY0YtYVNsSDNTVVpLWTVHZHpyRkVwTTRlVmVyV01VRnBGMnVhX0U3UkpENWp0OHQ3dzdlMW9MUnloS0NzWENlX19HbEVLYmJNNkd5NXZkT3hPN0pPNXpyc2dHRWxuaVdMRGlidVVENE9UT3F0dklnLWZwb2N4RFlERlFCOGJrckdkeFBEb0U?oc=5",
+   "date": "2026-12-22T16:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Cluny. Le musée d'Art et d'Archéologie et l'abbaye gratuits le 1er dimanche du mois &nbsp;&nbsp; larenaissancehebdo.fr",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
    "title": "Le mystère de la pyramide du pharaon Sahourê est enfin résolu",
    "link": "https://www.sciencesetavenir.fr/archeo-paleo/la-chambre-funeraire-du-pharaon-sahoure-a-enfin-ete-retrouvee_197060?xtor=RSS-4",
    "date": "2026-12-22T15:52:32+00:00",
@@ -244,6 +395,17 @@
    "abstract": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era. Uncovered at Mieza near modern-day Naousa, the 150 sq metre floor is made of thousands of tiny natural pebbles and once adorned a fourth century BC banquet hall where Aristotle and the Macedonian elite dined with Alexander. Continue reading...",
    "doi": null,
    "first_seen": "2026-12-22T12:46:09+00:00",
+   "alt": null
+  },
+  {
+   "title": "Ce que l'on sait sur la découverte historique de la tombe liée à Ramsès II, découverte ce lundi - Actu.fr",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONUhkblR3ZkF2ZEhPVW80M2ZRclA1OG1tMUwtMjlWQjVaRFRnV1o2T05aQjRmaTNQU0xtZ0J1N3VzdXZjcEF2eEtLeE1pbnFQb1cxRmdHT05UdE42aDc5MmowV0FBdWhpbVk2WURGV052OHVFb0s4MFdEbWh1Ukt0TTJHVERPanZKOVQ0bHFRcnlweFNxNWZObVNJVHdDZ2ZVV1hEbng1NFZGV1lQTURDdTliMzFOQVZ1M0dlZ2gtY0ZvTlk2aUg0WWxpbHBSYTNKREJVZjBPUXcyM2RpUURUMDFmTXEtMjNfSEFMcA?oc=5",
+   "date": "2026-12-22T10:42:02+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Ce que l'on sait sur la découverte historique de la tombe liée à Ramsès II, découverte ce lundi &nbsp;&nbsp; Actu.fr",
+   "doi": null,
+   "first_seen": "2026-12-23T12:24:34+00:00",
    "alt": null
   },
   {
@@ -374,17 +536,6 @@
     "url": "",
     "checked_at": "2026-12-22T21:58:52+00:00"
    }
-  },
-  {
-   "title": "Daily Quiz: 22 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-22T07:00:15+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
   },
   {
    "title": "AVC chez les jeunes : une tendance qui inquiète les chercheurs",
@@ -930,6 +1081,17 @@
    }
   },
   {
+   "title": "Huez. Une exposition en famille au Musée d’histoire et d’archéologie - Le Dauphiné Libéré",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWRqN2FobjRGcDVISWpsZHVsNVRwMXVOc05od2ZIV0hmeWhqQWhEbVFpS0JZUm5uVmVzNHBvMEpSa3lqTVdvZmxIY3RvajJCQ2hxTlVIRHNVZmJ1M01LZ20tSUdaaFNtcWtoSHhiSFY1RW9jMEM2Q25IYmN1Wk5LUDJGM3F4c1lJZExoVktQWmFTdDdzNXM0RnFJSWp0UW05US03YnBzZnYxcXgtQXJnWkZ4aHJOWkE?oc=5",
+   "date": "2026-12-20T23:48:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Huez. Une exposition en famille au Musée d’histoire et d’archéologie &nbsp;&nbsp; Le Dauphiné Libéré",
+   "doi": null,
+   "first_seen": "2026-12-20T20:34:44+00:00",
+   "alt": null
+  },
+  {
    "title": "En 2019, des chercheurs analysent un « chewing-gum » vieux de 5 700 ans : ils reconstituent le génome de la femme qui l’a mâché - Science et vie",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU3JneUxWZTBxd0FjLWJleEk2c0pwczVnNmFQV3VMT3dWSUhEa0hyc05QYjJkOFFqb2Q4MExUU0FwV2NrT2w1cmxtSklLLVU0Q1lBSllQTDV3eDJjS19tV0V4YzZhUmpqZXkzSUM3Q2lLNlJZNjVrYk4xUzREM1J0bkVpSDRSdzZiUUZVVHl3bVdweWFLeWIxOXY1ckNXYUFuY2dYUGdTX3lneGtOTG5VUXA0TXBoZjljMVlNVHFpUjZyNmdKTk13ZkpLTlJjLW02Z3UtVzhvU1pnSkNjRTdEX0xpcU9MQi1SY2R6TFk2clVWcm1FekZodFJUWE1GeHZRTXpRaGRVLUNvSGRSMHc?oc=5",
    "date": "2026-12-20T18:00:10+00:00",
@@ -958,17 +1120,6 @@
    "source": "BBC HistoryExtra",
    "kind": "media",
    "abstract": "Apparently, society has been just one new dance, book, garment or cup of coffee away from collapse for centuries, as Hilary Mitchell reports No matter how far back in time you go one common factor seems to unite each generation – the conviction that some newfangled idea, concept or invention will lead to the corruption of the nation’s young people, the upending of tradition, the reversal of gender roles, widespread chaos and, if left unchecked, the downfall of society as a whole. From penny dreadfuls to the printing press, Hilary Mitchell explores some of the most hysterical examples of historical moral panics. 1. The Waltz If you go to the historic Blackpool Tower Ballroom at any time of day, you’re likely to see a significant number of very respectable-looking people spinning gracefully around the dancefloor in each other’s arms. It couldn’t look much less licentious to modern eyes. But when the waltz first appeared on British shores at the end of the 18th century, it was condemned in the press, including by The Times , as an “indecent foreign dance”. The author would, no doubt, have been sent into paroxysms by a seductive tango. Other reports also expressed alarm at the dance’s …",
-   "doi": null,
-   "first_seen": "2026-12-20T20:34:44+00:00",
-   "alt": null
-  },
-  {
-   "title": "Huez. Une exposition en famille au Musée d’histoire et d’archéologie - Le Dauphiné Libéré",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWRqN2FobjRGcDVISWpsZHVsNVRwMXVOc05od2ZIV0hmeWhqQWhEbVFpS0JZUm5uVmVzNHBvMEpSa3lqTVdvZmxIY3RvajJCQ2hxTlVIRHNVZmJ1M01LZ20tSUdaaFNtcWtoSHhiSFY1RW9jMEM2Q25IYmN1Wk5LUDJGM3F4c1lJZExoVktQWmFTdDdzNXM0RnFJSWp0UW05US03YnBzZnYxcXgtQXJnWkZ4aHJOWkE?oc=5",
-   "date": "2026-12-20T17:14:37+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Huez. Une exposition en famille au Musée d’histoire et d’archéologie &nbsp;&nbsp; Le Dauphiné Libéré",
    "doi": null,
    "first_seen": "2026-12-20T20:34:44+00:00",
    "alt": null
@@ -54612,157 +54763,6 @@
    "source": "Popular Archaeology",
    "kind": "media",
    "abstract": "Japan’s archaeological landscape stretches across thousands of years, from Paleolithic ground surfaces and pottery-making Jomon communities to Yayoi fortified settlements, Kofun-period tomb landscapes, and early state capitals. For a trip, the best approach is simple: focus on sites where you can actually read the evidence on the ground, then use museums and interpretation centers to ... Read more &#187;",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Artifacts in Etruscan Tomb Reflect Mediterranean Trade",
-   "link": "https://archaeology.org/news/2026/09/25/artifacts-in-etruscan-tomb-reflect-mediterranean-trade/",
-   "date": "2026-09-25T17:30:00+00:00",
-   "source": "Archaeology Magazine",
-   "kind": "media",
-   "abstract": "ROME, ITALY—According to the Greek Reporter, an international team of researchers has uncovered a tomb [&#8230;] The post Artifacts in Etruscan Tomb Reflect Mediterranean Trade appeared first on Archaeology Magazine . Etruscan tomb near Vulci, Italy ROME, ITALY—According to the Greek Reporter , an international team of researchers has uncovered a tomb dating to the late seventh century B.C. in a necropolis near the site of the Etruscan city of Vulci. The tomb had three rooms made of large blocks of volcanic stone, but repeated looting in the twentieth century caused the roof and walls to collapse. The resulting layers of rubble protected the remaining artifacts. Archaeologists from Sapienza University, the French School at Rome, and the British Museum recovered local pottery as well as ceramics imported from Athens and Corinth, ceremonial dining vessels, weapons, chariot fittings, a bronze tripod, a lamp made of gypsum alabaster, carved bone and ivory, jewelry, and women’s footwear from the tomb. The researchers suggest that the lamp may have been imported from Naucratis, Egypt, or the Greek island of Rhodes. To read about the early Etruscan practice of interring ashes of the decea…",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "PORTRAIT. \"A 14 ans, il nous a tout appris\" : les garagistes audois Roger et Robert Arcizet se rappellent ces belles années dans l'atelier de leur papa Émilien, maniant les soupapes et le chalumeau - ladepeche.fr",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQU3MtN3RyQ0RkdGlOUE1hQmVuYXJNV1RFM3I0eWxBb2d0cWxQTVRXMXI4U2huOWgxSkhIRTVGZ1J0aVcxOFhGeUFGQmFLa1gtN1ZxSDBEMmkzeVRpdDFxVlcxQU1zdVJ3c3ZHRHoyM0xMbW5XS2hGcFhidWJXc19la1NLNkhxQlZVdlZ3TzN4T3RvQmRIYi1kaW9RcWpUM19IZnJMOGdYRlVVTG8yZVoxcGVSaEFpdHNDdXA5bk5MZ0ktckFsb09YTnlEb096VGxodDJUanVVdFZ5bVBqSGc4LW9RY3MtU3VhQVA0UXV3RVBCUDZDQUpYc3lKNlRfdDV4WGJnSV9sUUxRVWlXLXYxX3dxT3dpUkFXaWtJcnZn?oc=5",
-   "date": "2026-09-25T17:28:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "PORTRAIT. \"A 14 ans, il nous a tout appris\" : les garagistes audois Roger et Robert Arcizet se rappellent ces belles années dans l'atelier de leur papa Émilien, maniant les soupapes et le chalumeau &nbsp;&nbsp; ladepeche.fr",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "They Kept Outsiders Away for 500 Years. Their World Is About to Change.",
-   "link": "https://www.nytimes.com/2026/09/23/magazine/darien-gap-road-panama-colombia.html",
-   "date": "2026-09-25T17:27:18+00:00",
-   "source": "New York Times — Archaeology",
-   "kind": "media",
-   "abstract": "My father dedicated his life to studying the Guna people of Panama, and they may soon allow unprecedented development through their land. I went on a trek through the jungle to find out why.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Intact Burials Excavated at Göbekli Tepe",
-   "link": "https://archaeology.org/news/2026/09/25/intact-burials-excavated-at-gobekli-tepe/",
-   "date": "2026-09-25T17:00:00+00:00",
-   "source": "Archaeology Magazine",
-   "kind": "media",
-   "abstract": "ISTANBUL, TURKEY—Researchers led by Julia Gresky of the German Archaeological Institute have discovered intact burials [&#8230;] The post Intact Burials Excavated at Göbekli Tepe appeared first on Archaeology Magazine . Single burial, G&ouml;bekli Tepe, Turkey ISTANBUL, TURKEY—Researchers led by Julia Gresky of the German Archaeological Institute have discovered intact burials at Göbekli Tepe, according to an IFL Science report. Located in southeastern Turkey, the monumental structures and pillars were built by hunter-gatherers in several stages between 9600 and 8200 B.C. During previous excavations of certain buildings at the site, archaeologists have uncovered fragments of human bones mixed in with debris. A kidney-shaped pit was found to contain the remains of a woman, a young man, and an adolescent girl. The remains of a young woman were found in a flexed position in a single burial. These graves have been dated to between about 8700 and 8000 B.C. The researchers now think that the bone fragments found in buildings may have been placed there during ritual activity. It is also possible that erosion and landslides carried the bones into the site from burials that had been placed …",
-   "doi": "10.1371/journal.pone.0358979",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "Méréville. Mercredis du savoir : l’archéologie minière des Vosges - L'Est Républicain",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUhUREpGYlpIVnRJcjJ4U3FHMW9hdWlyamlUSDdyWFFLaTdTejJnMlo3YzVueEg1R1FyTlR5aS1UNmNxb0N1bHpGbm42TE9lZGFRb2ZWYzJxZ2phd0tCQTZjVU9MclVJZ0JTYi04ei1xUEYwN1hjY1R1T2pBZm5weDhJamdGX3JoOGpIOTNkUlBYMGhkSnhXQ0tET1BKLVlmRmxQYjNZOXhjNjhEMFE?oc=5",
-   "date": "2026-09-25T16:21:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Méréville. Mercredis du savoir : l’archéologie minière des Vosges &nbsp;&nbsp; L'Est Républicain",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "The Uprising: The real medieval revolt that inspired Andrew Garfield's new film",
-   "link": "https://phys.org/news/2026-09-uprising-real-medieval-revolt-andrew.html",
-   "date": "2026-09-25T16:00:25+00:00",
-   "source": "Phys.org — Archéologie & fossiles",
-   "kind": "media",
-   "abstract": "The Uprising, a medieval drama directed by Paul Greengrass and starring Andrew Garfield, is set to hit theaters this fall. The film draws its inspiration from the Peasants' Revolt of 1381 in England.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Sécheresse : la Garonne en \"crise\" en amont de Toulouse, niveau d'alerte inédit",
-   "link": "https://www.sciencesetavenir.fr/nature-environnement/secheresse-la-garonne-en-crise-en-amont-de-toulouse-niveau-d-alerte-inedit_195079?xtor=RSS-15",
-   "date": "2026-09-25T15:21:41+00:00",
-   "source": "Sciences et Avenir — Archéo & paléo",
-   "kind": "media",
-   "abstract": "La Garonne est en situation de \"crise\" entre les Pyrénées et Toulouse du fait de la sécheresse prolongée qui contraint à un niveau jamais connu de restrictions d'usage de l'eau dans la zone, a annoncé vendredi la préfecture de Haute-Garonne.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Two ancient burial sites may explain mystery of Göbeklitepe's scattered human bones",
-   "link": "https://phys.org/news/2026-09-ancient-burial-sites-mystery-gbeklitepe.html",
-   "date": "2026-09-25T15:20:01+00:00",
-   "source": "Phys.org — Archéologie & fossiles",
-   "kind": "media",
-   "abstract": "Since 1995, archaeologists have excavated hundreds of human bones from Göbeklitepe, an archaeological site in southeastern Türkiye. The ancient remains are around 10,000 years old and date to a time when humans were beginning to settle into permanent farming communities.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Is Sense and Sensibility a true reflection of life in Georgian Britain? The real history behind the new adaptation of Jane Austen’s novel",
-   "link": "https://www.historyextra.com/period/georgian/sense-and-sensibility-real-history-new-adaptation-jane-austen/",
-   "date": "2026-09-25T15:00:10+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "A dying Henry Dashwood is clear about his wishes. His son and heir, John, should provide for his stepmother and his three half-sisters, Elinor, Marianne and Margaret. But John’s wife, Fanny, sees things differently, which leaves the quartet facing life in greatly reduced circumstances… Published in October 1811 in an edition that credited the text only to “A Lady”, Jane Austen first began working on Sense and Sensibility at the end of the 18th century. The first draft was written in epistolary form, a style popularised by Samuel Richardson (1689–1761), a novelist she admired. The revised approach likely gave Austen more flexibility in exploring the world of the Dashwoods, and their struggles to adjust to a life where they are often reliant on the kindness and assistance of family and friends. The new version is directed by Georgia Oakley. It’s her second feature after her acclaimed Blue Jean (2022), which was set in 1988 and focused on the effects of Section 28 legislation on a lesbian teacher. Sense and Sensibility stars Daisy Edgar-Jones ( Normal People , Twisters ) as Elinor and Esmé Creed-Miles ( Hanna , The Chronology of Water ) as Marianne, two young women with contrasting at…",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Le financement de l'IA fait peser des risques systémiques sur l'économie américaine",
-   "link": "https://www.sciencesetavenir.fr/high-tech/intelligence-artificielle/le-financement-de-l-ia-ferait-peser-des-risques-systemiques-sur-l-economie-americaine_195076?xtor=RSS-12",
-   "date": "2026-09-25T14:54:04+00:00",
-   "source": "Sciences et Avenir — Archéo & paléo",
-   "kind": "media",
-   "abstract": "Le développement de l’intelligence artificielle devrait, à terme, mobiliser une part plus importante de la production américaine que ne l'avait fait le déploiement du réseau électrique, des chemins de fer, des autoroutes inter-États ou encore d’internet, avec une structure financière de plus en ​plus complexe présentant des risques potentiellement systémiques.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "The Soviet spy who couldn't love",
-   "link": "https://www.historyextra.com/membership/the-soviet-spy-who-couldnt-love/",
-   "date": "2026-09-25T14:36:53+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Ben Macintyre introduces an extraordinary agent with a sexual secret – a secret that changed the course of Iranian history and may, just may, have averted nuclear war In 1981, a Soviet spy walked into MI6 HQ in Tehran and offered to defect to Britain – if, in return, Britain could help him improve his performance in bed. In this episode, Ben Macintyre introduces Spencer Mizen to an extraordinary agent with a sexual secret – a secret that changed the course of Iranian history and may, just may, have averted nuclear war.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Denisova chassait les grands mammifères de la steppe",
-   "link": "https://www.sciencesetavenir.fr/archeo-paleo/la-grotte-de-bianfu-un-nouveau-foyer-denisovien-dans-le-sud-de-la-chine_195077?xtor=RSS-4",
-   "date": "2026-09-25T13:31:58+00:00",
-   "source": "Sciences et Avenir — Archéo & paléo",
-   "kind": "media",
-   "abstract": "La grotte de Bianfu apporte une mine d’informations sur l’espèce Denisova, dont on sait à présent qu’elle était capable de fabriquer des outils rudimentaires, dans le but de parer au plus important&nbsp;: manger.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Ancient virus hunters: How we discovered sheeppox DNA hidden in medieval gospels",
-   "link": "https://phys.org/news/2026-09-ancient-virus-hunters-sheeppox-dna.html",
-   "date": "2026-09-25T13:00:01+00:00",
-   "source": "Phys.org — Archéologie & fossiles",
-   "kind": "media",
-   "abstract": "Humans and domesticated animals have lived together for millennia, and this relationship has shaped their destinies in countless ways. Animals offered people food, companionship, traction (pulling plows), clothing and transportation.",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
