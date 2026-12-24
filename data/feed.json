@@ -1,12 +1,89 @@
 {
- "generated_at": "2026-12-24T12:33:54+00:00",
+ "generated_at": "2026-12-24T17:47:23+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1379,
-  "media": 2621,
-  "new_this_run": 48
+  "journal": 1371,
+  "media": 2629,
+  "new_this_run": 65
  },
  "items": [
+  {
+   "title": "Un déménagement temporaire des collections du musée d’art et d’archéologie de Laon se prépare - L'Union",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZFlfQmx4d0MzalVIbG9nS0l3MXdsb1BtYXk3WjN2ZFg0OThfTHV2MU81Vmd2cFZ6S1hEQVpwX2ljUHNJajVTby14TVpycHQ3MDZxSkJsdzNLTGcxckFXbzJQT1BNX1pVaXRsd1YtU20tM2p1RVFUaVBDanA2b3l6M2dGS0t4WWhzS241R1FNTW1Va2Z6eXFBYUYzTkl0NzVEeXNYMC1LeXpaTmRlMjV2ajJLMW5UUW50ZWlEOUQ5Uk9GZVB1TjltTVJ3?oc=5",
+   "date": "2026-12-24T17:12:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Un déménagement temporaire des collections du musée d’art et d’archéologie de Laon se prépare &nbsp;&nbsp; L'Union",
+   "doi": null,
+   "first_seen": "2026-12-24T17:47:23+00:00",
+   "alt": null
+  },
+  {
+   "title": "Un gène qui veille au grain… de riz",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/riz-la-piste-genetique-pour-contrer-les-effets-de-la-chaleur_196572?xtor=RSS-15",
+   "date": "2026-12-24T17:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Les rizières perdent en rendement et en qualité avec les canicules qui se multiplient. Un gène favorisant leur thermotolérance a été identifié et même transféré dans de nouvelles lignées. Une découverte intéressante puisque la céréale nourrit plus de la moitié de la population mondiale.",
+   "doi": null,
+   "first_seen": "2026-12-24T17:47:23+00:00",
+   "alt": null
+  },
+  {
+   "title": "Coffins of Pharaoh Ramses II’s son and wife found in Saqqara, Egypt",
+   "link": "https://archaeologymag.com/2026/12/coffins-of-ramses-ii-son-and-wife-in-saqqara/",
+   "date": "2026-12-24T16:21:33+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "A group of Egyptian archaeologists has discovered three coffins associated with one of Egypt’s royal families. Two of these coffins were inscribed with the name of Prince Khaemwaset, son of King Ramses II, and the third belonged to his mother, Queen Isetnofret I. The coffins were found in a burial chamber within an 11-meter-deep shaft. [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-24T17:47:23+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie : à Pompéi, les toilettes révèlent des secrets vieux de 2 000 ans - National Geographic",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMHk5ckxCY1AyajNIUGZNOW9GWjZVVndqTmt1Y1FBbmg1ekxjZTZyMFNxMWVlby1HWlhPSElvTHFCMXFwUEw3QkFoamZEZ2NGTk5YM0VNVnYtLU1ORVEza2JNVjd4MTNLTVNoS0xvRy1KY3lFWTBuSWRYSnRvWDRRR254b1BLM25Gd2NpNV96d3ZwMUY3TUx2cjZ2Q01HLU5STHRCaGZ5bEdENjAzV2R4eWZNWVJkMDFBM1hFcmJ6QVpvaG9uZXh2cFN0ZkFxWDJPV1FHTmtoYjVzZzFT?oc=5",
+   "date": "2026-12-24T15:11:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie : à Pompéi, les toilettes révèlent des secrets vieux de 2 000 ans &nbsp;&nbsp; National Geographic",
+   "doi": null,
+   "first_seen": "2026-12-24T17:47:23+00:00",
+   "alt": null
+  },
+  {
+   "title": "Au Pakistan, l'urbanisation galopante menace les nids de tortues marines",
+   "link": "https://www.sciencesetavenir.fr/animaux/au-pakistan-l-urbanisation-galopante-menace-les-nids-de-tortues-marines_197090?xtor=RSS-26",
+   "date": "2026-12-24T15:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Urbanisation galopante, chiens errants et réchauffement climatique menacent les sites de ponte des tortues marines sur le littoral pakistanais. Depuis 1979, un programme de conservation a permis de relâcher quelque 800.000 bébés tortues dans la mer d’Arabie.",
+   "doi": null,
+   "first_seen": "2026-12-24T17:47:23+00:00",
+   "alt": null
+  },
+  {
+   "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
+   "link": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
+   "date": "2026-12-24T14:00:03+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "Thousands of years ago, Babylonian astronomers carefully recorded what they saw in the night sky. They tracked the relative positions of the moon, planets and stars, noting them alongside observations of the weather, commodity prices, river levels and other major events.",
+   "doi": null,
+   "first_seen": "2026-12-24T17:47:23+00:00",
+   "alt": null
+  },
+  {
+   "title": "Connaissons‑nous vraiment l’histoire de Noël ? - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWkyZWNIYnZCRlFtYnh6Tm5kWldfTFYxVTZvV0NiaDNtNHkxVFpHT3dBRzNQWHhpa2xaUkM4Qk56ZEtaVFlJTFd0clM1TkpESVR4OVNZTlNuWGg0WXpBV3o1dHBGSVl2S011QUJWMk9xU3lKbGlVVWhiSVpUX0pZWW43b3RLc0I1X3RUQldnU3Z1NlhyRXVfazRSTThNdnBTSk5ueFo5bm9UdGtWcWZQTXktUTVYUy1x?oc=5",
+   "date": "2026-12-24T13:00:22+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Connaissons‑nous vraiment l’histoire de Noël ? &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-24T17:47:23+00:00",
+   "alt": null
+  },
   {
    "title": "Absent father or dad of the year? The complicated truth about William Shakespeare's family life",
    "link": "https://www.historyextra.com/period/tudor/william-shakespeare-father/",
@@ -71,6 +148,17 @@
    "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Pendant 45 ans, un couple new-yorkais a utilisé une mosaïque comme table basse : elle provenait d’un navire de l’empereur Caligula - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcWg4STZJaTA1NnNkY29qUC1oeDBSTHVBMDYzeFF5SFkxSkk5bzVDOWRINWhUVTA0cHlra0pEbi00c3BVZllMUnRXd0VENDVfU1l4Y0lJUkZfb3Jjd1dqeTc4TFlNbTI2emVEMmtmeDV2ZThjQ0dQdWJSdW00bTc3VEhLMEtNYVY3STV0SGJEaVJ2WHIteGxkNmpXdkZwOUFueVZDYWlMVEFBdU5yUGNNcjdqRUFUNjlVVElkdEc0T3lpbElmRUI2NXU3RjlmYVRTOFFZbHFOZWNKRzhESmhKTkJnNXBBelZ2LWZNd1NjLXg2amYxaklPd3ZzYU9ybEJxVGQtZi1IMjFHYlZ4eTZwUmRBU3c?oc=5",
+   "date": "2026-12-24T06:00:22+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Pendant 45 ans, un couple new-yorkais a utilisé une mosaïque comme table basse : elle provenait d’un navire de l’empereur Caligula &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-24T17:47:23+00:00",
    "alt": null
   },
   {
@@ -54564,158 +54652,6 @@
    "kind": "journal",
    "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceTaken together, these data converge on a model in which Bcl-2-associated athanogene 3 (BAG3) acts as a central regulator of astrocytic adaptation to neurodegenerative stressors such as Aβ. The integration of induced pluripotent stem cell-based ...",
    "doi": "10.1073/pnas.2528514123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Nuclear cGAS inhibits stimulation-induced inflammatory gene transcription via HDAC1",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2601665123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceInnate immune responses must be sufficiently robust to control infection while remaining tightly constrained to avoid tissue damage. How immune cells maintain this balance at the transcriptional level remains incompletely understood. Cyclic ...",
-   "doi": "10.1073/pnas.2601665123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Mantis: A foundation model for mechanistic disease forecasting",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2602542123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceReliable infectious disease forecasts are crucial for decision-making but models often struggle when data is scarce, such as during new outbreaks. This paper presents Mantis, an AI model trained on synthetic data generated by epidemiological ...",
-   "doi": "10.1073/pnas.2602542123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Uneven attention to climate tipping points",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2618666123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. Climate tipping points have moved from theoretical concern to a practical challenge for climate-risk assessment and governance. Yet whether scientific attention is aligned with risk-relevant characteristics of climate tipping elements (CTEs) has not been ...",
-   "doi": "10.1073/pnas.2618666123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Twist in the fibril: Structure guides inhibition of TGFBIp amyloid formation",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2630040123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026.",
-   "doi": "10.1073/pnas.2630040123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "The other immune landscape of SARS-CoV-2 evolution",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2629158123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026.",
-   "doi": "10.1073/pnas.2629158123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "A 40-y-old model of muscle metabolism, finally open to scrutiny",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2630482123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026.",
-   "doi": "10.1073/pnas.2630482123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Unexplained rapid bill-size changes in an urban bird during the COVID-19 anthropause",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2621014123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026.",
-   "doi": "10.1073/pnas.2621014123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Potential vascular confound in GPR84-PET imaging following systemic LPS administration",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2619004123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026.",
-   "doi": "10.1073/pnas.2619004123?af=R",
    "first_seen": "2026-10-07T21:59:23+00:00",
    "alt": {
     "score": 0,
