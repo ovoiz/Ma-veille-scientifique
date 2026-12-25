@@ -1,12 +1,78 @@
 {
- "generated_at": "2026-12-25T12:19:56+00:00",
+ "generated_at": "2026-12-25T17:48:41+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1360,
-  "media": 2640,
-  "new_this_run": 45
+  "journal": 1356,
+  "media": 2644,
+  "new_this_run": 42
  },
  "items": [
+  {
+   "title": "Wind, orientation, and design in early iron age Greek architecture: A fluid-dynamics approach",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002797?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Alessandro Pierattini, Dimitrios Konstantinos Fytanidis, Gianluca Blois, Mitsugu Hasegawa",
+   "doi": null,
+   "first_seen": "2026-12-25T17:48:41+00:00",
+   "alt": null
+  },
+  {
+   "title": "Tip-to-base conduit widening: A wood-anatomical approach to reconstructing the original position of archaeological fuelwood within trees",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002852?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Archaeological Science",
+   "kind": "journal",
+   "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Timur Karimov, Vlad Brumfeld, Xiao-Meng Sui, Eugenia Mintz, Lior Regev, Akbar Akhmedov, Muhtor Nasirov, Nodirjon Bobokandov, Jamoliddin Bobokalonzonda, Mariyo Boboev, Valentina Caracuta, Elisabetta Boaretto",
+   "doi": null,
+   "first_seen": "2026-12-25T17:48:41+00:00",
+   "alt": null
+  },
+  {
+   "title": "6,000-year-old Neolithic village in Switzerland uncovered on dry land",
+   "link": "https://archaeologymag.com/2026/12/6000-year-old-neolithic-village-in-switzerland/",
+   "date": "2026-12-25T16:14:19+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Before new developments are built at Pomy, archaeologists have uncovered a much older community. People inhabited this village over 6,000 years ago – during the Neolithic (New Stone Age). Unusually, it was built on dry land in a region known for its ancient ‘lakeside’ settlements. Since June 2026, teams have been investigating around 18,000 m2 [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-25T17:48:41+00:00",
+   "alt": null
+  },
+  {
+   "title": "Which historical figure would you invite to Christmas? We asked 8 historians",
+   "link": "https://www.historyextra.com/membership/which-historical-figure-would-you-invite-to-christmas-we-asked-8-historians/",
+   "date": "2026-12-25T15:30:46+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Our historians, broadcasters and authors choose the characters from the past with whom they’d most like to share their festive feast Eartha Kitt A star and a scrapper who was never afraid to speak her mind Gorgeous, adventurous and fully in command of her persona, Eartha Kitt would make a fabulous guest. Who could resist the voice behind the kittenish Christmas song Santa Baby – the actress Orson Welles once called “the most exciting woman in the world”? Conversation could range widely. Kitt played Helen of Troy in Welles’s 1950 adaptation of Doctor Faustus , long before anyone clutched a pearl over Christopher Nolan’s casting of another black Helen, Lupita Nyong’o, in his film adaptation of The Odyssey . Kitt founded and joined organisations supporting child wellbeing and international peace. She also embraced civil rights even as she wrangled with questions of her own kinship and multiracial identity. And there’s no doubt that she would speak her mind. At a 1968 White House luncheon, Kitt angered Lyndon Johnson and stalled her career when she critiqued American foreign policy. Of course youth were rebelling when they anticipated being “snatched off from their mothers to be shot i…",
+   "doi": null,
+   "first_seen": "2026-12-25T17:48:41+00:00",
+   "alt": null
+  },
+  {
+   "title": "750-year-old Persian lime found in Judean Desert cave reveals medieval trade links",
+   "link": "https://archaeologymag.com/2026/12/750-year-old-lime-found-in-judean-desert-cave/",
+   "date": "2026-12-25T14:17:01+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "A small fruit discovered in a cave in Israel’s Judean Desert has been recognized as a lime and is the sole example of its type yet found. Remarkably, 11 segments and two seeds have survived for around 750 years. The fruit was uncovered in 1953 by a team led by archaeologist Yohanan Aharoni in a [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-25T17:48:41+00:00",
+   "alt": null
+  },
+  {
+   "title": "Le cerveau s’éteint-il lorsqu’on ne pense à rien ?",
+   "link": "https://www.sciencesetavenir.fr/fondamental/le-cerveau-s-eteint-il-lorsqu-on-ne-pense-a-rien_197108?xtor=RSS-10",
+   "date": "2026-12-25T13:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "L’analyse de l’activité cérébrale montre que différents profils peuvent conduire à une même impression de vide mental.",
+   "doi": null,
+   "first_seen": "2026-12-25T17:48:41+00:00",
+   "alt": null
+  },
   {
    "title": "En Serbie, des archéologues ont retrouvé dix pièces dans une tombe médiévale : huit étaient fausses - Science et vie",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZkZEZGJqODBtUHhiMF9XME5ub3ZhVlRPblFZQjhuNTdLanBRN2N5VnRGN2ZmaGtpdUhTZ3RJbW1FMVVidENqTGVQaTFha3I0MU1NQkJvZlpQQlA1QnFoYnN1VmNOZWFOQ3dzbUhnMDVEQlVKbXdxR2xzNUlJdENkYklKSjB6M0VVclQ5NDZQTVBQREV6RGZ4bnVyVnFzMFpKSXg0X1EtaGtYaXJNbDZ6cmJzSjZ1QTVKajZyYi13UklTT0xkaW8yeFRodzhLNGprenBDbVZzdG1aampxZ01wWF9kbmp5dnp2V2RnTFZBMA?oc=5",
@@ -483,7 +549,7 @@
   {
    "title": "The 26 Coolest Scientific Achievements of 2026",
    "link": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-   "date": "2026-12-23T15:01:55+00:00",
+   "date": "2026-12-23T15:01:56+00:00",
    "source": "New York Times — Archaeology",
    "kind": "media",
    "abstract": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
@@ -51350,17 +51416,6 @@
    }
   },
   {
-   "title": "Cycle de conférences des amis du Musée d’Archéologie nationale - Hominides",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHU2WUkxNThrcXBDdXpDUDdZOEJ0a2JrX1NNckZUZG13VGJiNTdiUkZqTzY0MVdJOUpBem5qNEdocy15dzgzUm1iS1lFMFEtdllUS3JTNHRXd2dTa0lMUzN0VDdLTlNrLXhSZENXckRESW9iNkJ1djR6ME5FN1dBSWo4SWdHbEV4amJoZ2h6QTFrS0lrQTV6ZkhGY0t2bXJF?oc=5",
-   "date": "2026-10-02T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Cycle de conférences des amis du Musée d’Archéologie nationale &nbsp;&nbsp; Hominides",
-   "doi": null,
-   "first_seen": "2026-10-01T17:24:00+00:00",
-   "alt": null
-  },
-  {
    "title": "Deep learning of fossil pollen morphology reveals 25,000 y of ecological change in eastern African grasslands",
    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2607372123?af=R",
    "date": "2026-10-02T07:00:00+00:00",
@@ -51632,6 +51687,17 @@
    "abstract": "Dans la Chine ancienne, qui volait un bœuf, perdait son nez. Une femme ayant vécu au Moyen Âge dans le Henan pourrait bien avoir été victime de ce châtiment corporel invalidant et infamant.",
    "doi": null,
    "first_seen": "2026-10-01T11:39:37+00:00",
+   "alt": null
+  },
+  {
+   "title": "Cycle de conférences des amis du Musée d’Archéologie nationale - Hominides",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHU2WUkxNThrcXBDdXpDUDdZOEJ0a2JrX1NNckZUZG13VGJiNTdiUkZqTzY0MVdJOUpBem5qNEdocy15dzgzUm1iS1lFMFEtdllUS3JTNHRXd2dTa0lMUzN0VDdLTlNrLXhSZENXckRESW9iNkJ1djR6ME5FN1dBSWo4SWdHbEV4amJoZ2h6QTFrS0lrQTV6ZkhGY0t2bXJF?oc=5",
+   "date": "2026-10-01T07:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Cycle de conférences des amis du Musée d’Archéologie nationale &nbsp;&nbsp; Hominides",
+   "doi": null,
+   "first_seen": "2026-10-01T17:24:00+00:00",
    "alt": null
   },
   {
@@ -54450,120 +54516,6 @@
    "kind": "journal",
    "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceMany scientific and engineering fields, including optimization, machine learning, and quantum computing, use semidefinite programming (SDP) to tackle complex problems. Unfortunately, as these problems grow, they rapidly exceed the capabilities ...",
    "doi": "10.1073/pnas.2516128123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Projected effects of removing school-entry vaccination requirements on measles transmission in Florida",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2610455123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceFlorida’s proposal to remove school vaccine mandates arrives at a moment when measles vaccination coverage in the state has fallen below the level needed to prevent sustained outbreaks. Using a mathematical model, we show that repealing the ...",
-   "doi": "10.1073/pnas.2610455123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Climate-amplified wildland–urban interface disasters create persistent internal metal mixtures associated with pulmonary impairment",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2613208123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceWildland–urban interface (WUI) disasters create a different exposure problem than wildfires dominated primarily by biomass burning. These disasters also burn built infrastructure and mobilize legacy contaminants, generating exposure profiles ...",
-   "doi": "10.1073/pnas.2613208123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "A role for heavy chain-modification in protecting hyaluronan from free radical fragmentation during inflammation",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2611716123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceThe glycosaminoglycan hyaluronan (HA) is a major component of the extracellular matrix with roles ranging from tissue structure maintenance to cell signaling. In inflammatory conditions, HA is frequently found to be decorated with so-called ...",
-   "doi": "10.1073/pnas.2611716123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Three decades of urban densification reduced winter direct sunlight access across China’s old urban cores",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2624733123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceUrban densification supports compact and sustainable growth, but its hidden sunlight-access consequences in existing neighborhoods remain poorly understood. This study provides a comparable cross-city assessment of densification-driven winter ...",
-   "doi": "10.1073/pnas.2624733123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Cnidarian mechanosensory cells as ancestors of vertebrate hair cells: Molecular targeting of an ancient mechanotransduction complex",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2607106123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceTransmembrane channel-like (TMC) proteins are a family of ion channels and scramblases that serve as sensors for mechanical forces in vertebrate hair cells. They play a key role as mechanosensors in hearing and balance, with TMC1 and TMC2 ...",
-   "doi": "10.1073/pnas.2607106123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Longitudinal adaptations in neural and behavioral systems following hearing restoration using cochlear implants",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2613077123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceSuccessful cochlear implant (CI) use requires more than hearing sounds; it also requires learning to follow speech in busy everyday settings. However, much of what we know about brain adaptation after implantation comes from studies using ...",
-   "doi": "10.1073/pnas.2613077123?af=R",
    "first_seen": "2026-10-07T21:59:23+00:00",
    "alt": {
     "score": 0,
