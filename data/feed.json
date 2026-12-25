@@ -1,12 +1,34 @@
 {
- "generated_at": "2026-12-25T17:48:41+00:00",
+ "generated_at": "2026-12-25T21:57:12+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1356,
-  "media": 2644,
-  "new_this_run": 42
+  "journal": 1354,
+  "media": 2646,
+  "new_this_run": 40
  },
  "items": [
+  {
+   "title": "Patrimoine culturel : l’Agence nationale d’archéologie voit le jour - El Moudjahid",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUzVmUzRqRDJscFpkMmUwQnA2elM1VmdMX2x6aW8yNjBGS1dFZFdUZUJMUHNYZFRIWEJDY19qdVRnMm5JbXRDM3MyNWNjZTduSkNTUURyRktKLURGSjRIc05GSm9FSkRka1UzeVNsaWZMaERyMFV4VXRRMF85WHVFdk8wZlhxcjdyWEdNcHdVRldtbDViZndCWjAybUNKS2JEekQyYkt5Q2EydVBCSkgyLU1Cdkltd21RZm53?oc=5",
+   "date": "2026-12-25T20:16:55+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Patrimoine culturel : l’Agence nationale d’archéologie voit le jour &nbsp;&nbsp; El Moudjahid",
+   "doi": null,
+   "first_seen": "2026-12-25T21:57:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Un visiteur a signalé une pierre étrange dans un parc de l'Utah : c'était une pointe de l'âge glaciaire vieille d'environ 13 000 ans - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNU3hGMkViM0x3UGRKMnA0OEZWazZhZ3BkRDdlXzREcTFhNlNCeHpub1Vha2p5MFVlc2RkeTRUOEhNTzVWZzQ5RTEtaUVmTVVjR05IcGtkbmJyU2g0aW5GUVpMbzlSVzcweWQtT2RVamoyQ1ktTWZ4M1JiN0lfT0FYbFlMZ2JfbFE5dFFvaVAzTENxRmZOUTdIQTdfbDZnZkxQdEhvWnFGQ0Q0Y2NKaWw4LXphc2xYaGFSUmlndy1XZnJVMV9MU2VETm05ZHcxbUlaZVYwX2h2eVpJUjcyWGdDNWRnZTR2cEtwV1N5Vnh5T3g2WnQyNnVvQVpGUTVWRUVXMXUwVVRhdnFtTnkyVzNDNGdkalJzVzQ?oc=5",
+   "date": "2026-12-25T18:00:26+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Un visiteur a signalé une pierre étrange dans un parc de l'Utah : c'était une pointe de l'âge glaciaire vieille d'environ 13 000 ans &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-25T21:57:12+00:00",
+   "alt": null
+  },
   {
    "title": "Wind, orientation, and design in early iron age Greek architecture: A fluid-dynamics approach",
    "link": "https://www.sciencedirect.com/science/article/pii/S0305440326002797?dgcid=rss_sd_all",
@@ -665,6 +687,17 @@
    "abstract": "Carthage : des archéologues tunisiens formés aux techniques de l’archéologie préventive &nbsp;&nbsp; La Presse de Tunisie",
    "doi": null,
    "first_seen": "2026-12-23T12:24:34+00:00",
+   "alt": null
+  },
+  {
+   "title": "Les trésors de deux sites archéologiques chinois exceptionnels de l'âge du Bronze dévoilés au musée Guimet - historia.fr",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTE9wR3VENE03SzFwWUxWQksybXJZdmlaSi02c0x2b0dXSzB4RzBLUlpQSkM0QlhJVVBmOU5McGxaanRnTkJlUUF5RGhCRlQ4czF4eVJDU24zSEtUZklZNkd6cUlEM3AyNXlMbE55UXZBd0xOcWdNd00xUUNvX3FleG85Z01GVU5wMlRwSVNWZlREc0RFaWR4OEFtMzBvbXJHTVh6V0dMMEhhaE9SNV9xdjBISWFnbjl6N2c2T2JJY3VuTnVOZWRBVFZGRGp2NlNsUTRPajVEYWJSZHdqR2lUdzY2Wnh3VXNXWUotM3l3VEVoVHFsSUpqR2F6M05IaFh5Y1ZwWlpzQmRVbXc?oc=5",
+   "date": "2026-12-23T10:49:56+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Les trésors de deux sites archéologiques chinois exceptionnels de l'âge du Bronze dévoilés au musée Guimet &nbsp;&nbsp; historia.fr",
+   "doi": null,
+   "first_seen": "2026-12-25T21:57:12+00:00",
    "alt": null
   },
   {
@@ -54477,55 +54510,6 @@
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
-  },
-  {
-   "title": "Quand l’archéologie raconte l'histoire méconnue des Landes de Gascogne - Ministère de la Culture",
-   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPR01IUlctLUc5QjR4XzdlRUFtTVJYLTBCUGlRVlR5dkpBM3BlRWVvSl9hdHhEeG5ZeHFHQVl2UFVXWWlEZlRUclcyYU1SUWpaZ2ZyWUE1WFZLYlkyY1gyYVlDUFluSHlwY09TZTEwUndrbk5MYjgwbHB0VmpRclY3NmlwVHZNbWxzUHpyZFNyZmRCakw5SzBsTmstYWFlMlJpMXc3RjNlV09TWmtncm9IaUhpeWg5eUgzMTltd3BRS1hlNkdJUGp4Umk5bWpfeUtkWE9QT1IwSkVUOXNzTFJQa0d5eGF6cHVQZGFFUjdhbXlkT0RxVVhsNzNQUWQ5MFZieVBLRzVRX1VsZ1ZsVkthdHFLODJkZHRCQzFWaUU4cUdMSmpHVkFBLUFPLU1xbEc0ZVNYRFpPQVc2cUp1MnYyZUlrSmpVTHBjemtoaGNFQQ?oc=5",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Quand l’archéologie raconte l'histoire méconnue des Landes de Gascogne &nbsp;&nbsp; Ministère de la Culture",
-   "doi": null,
-   "first_seen": "2026-09-30T16:50:26+00:00",
-   "alt": null
-  },
-  {
-   "title": "MicroRNA-driven regulation of immunosuppressive microenvironment in hepatocellular carcinoma",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2618249123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceProgression from viral hepatitis/cirrhosis to hepatocellular carcinoma (HCC) is accompanied by major changes in the tumor microenvironment. Hepatitis B- and C-positive associated liver disease demonstrated abundant cytotoxic T cells ...",
-   "doi": "10.1073/pnas.2618249123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Large-scale semidefinite programming with graphics processing units",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2516128123?af=R",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceMany scientific and engineering fields, including optimization, machine learning, and quantum computing, use semidefinite programming (SDP) to tackle complex problems. Unfortunately, as these problems grow, they rapidly exceed the capabilities ...",
-   "doi": "10.1073/pnas.2516128123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
   }
  ]
 }
