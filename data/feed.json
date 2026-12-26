@@ -1,12 +1,45 @@
 {
- "generated_at": "2026-12-25T21:57:12+00:00",
+ "generated_at": "2026-12-26T11:44:58+00:00",
  "counts": {
   "total": 4000,
   "journal": 1354,
   "media": 2646,
-  "new_this_run": 40
+  "new_this_run": 32
  },
  "items": [
+  {
+   "title": "1,500-year-old stone tombs found beneath volcanic pumice in Japan",
+   "link": "https://archaeologymag.com/2026/12/stone-tombs-beneath-volcanic-pumice-in-japan/",
+   "date": "2026-12-26T11:05:54+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "About 1,500 years ago, Mount Haruna erupted and covered a cemetery in the modern-day city of Shibukawa, in Gunma Prefecture. Four square stone tombs have since been discovered beneath this pumice fall, with both pottery and human remains. Excavations at Utsuno-Arise in the Kamishiroi region revealed the tombs. The Gunma Archaeological Research Foundation started investigating [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-26T11:44:58+00:00",
+   "alt": null
+  },
+  {
+   "title": "À partir de combien d’habitants les ressources de la Terre deviennent-elles insuffisantes ?",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/a-partir-de-combien-d-habitants-les-ressources-de-la-terre-deviennent-elles-insuffisantes_196303?xtor=RSS-15",
+   "date": "2026-12-26T09:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Combien d’humains la Terre peut-elle accueillir durablement ? La réponse dépend autant des ressources disponibles que de nos modes de consommation.",
+   "doi": null,
+   "first_seen": "2026-12-26T11:44:58+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 26 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-26T07:00:12+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
   {
    "title": "Patrimoine culturel : l’Agence nationale d’archéologie voit le jour - El Moudjahid",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUzVmUzRqRDJscFpkMmUwQnA2elM1VmdMX2x6aW8yNjBGS1dFZFdUZUJMUHNYZFRIWEJDY19qdVRnMm5JbXRDM3MyNWNjZTduSkNTUURyRktKLURGSjRIc05GSm9FSkRka1UzeVNsaWZMaERyMFV4VXRRMF85WHVFdk8wZlhxcjdyWEdNcHdVRldtbDViZndCWjAybUNKS2JEekQyYkt5Q2EydVBCSkgyLU1Cdkltd21RZm53?oc=5",
@@ -170,17 +203,6 @@
    "abstract": "",
    "doi": null,
    "first_seen": "2026-10-02T11:09:24+00:00",
-   "alt": null
-  },
-  {
-   "title": "Daily Quiz: 25 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-25T07:00:12+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   },
   {
@@ -54485,28 +54507,6 @@
    "source": "Sciences et Avenir — Archéo & paléo",
    "kind": "media",
    "abstract": "Journée de manifestation le 26 septembre. 260 mobilisations ont été répertoriées partout sur le territoire pour demander des mesures d'urgence pour le climat après des records de chaleur et les incendies de ces derniers mois.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Exposition « Aux racines de la forêt : archéologie des Landes de Gascogne » au Domaine de Certes et Graveyron - Les services de l'État en Gironde",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWNaZ2o0b3RrOW5fSFM1UXcxUUlublkwQlczTEt0M1A3TFBrNEplRnR4T0RSbEtGQjRoODY5SG5CRDItZHhJcWF4R2N1V0pELWVlZE0tbU00enNRbWhrSkNFdkt4aTBwWTRkajFXQWYyTVk4TG5yejNPUEl0bTlyQlMwTlg3Ukk1R25STzhwWXZfUUF3TlBTdTNtUVNlOGtRbUtucncyUnhvT0lN?oc=5",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Exposition « Aux racines de la forêt : archéologie des Landes de Gascogne » au Domaine de Certes et Graveyron &nbsp;&nbsp; Les services de l'État en Gironde",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Sélestat. Archéologie Alsace : 20 ans de fouilles au chevet de l’histoire - DNA.fr",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeUY2ZXFoX1ZqczF4anBQczRHMUdlZkJKdFJ5SElIQU1uNklRZFpmblRuS2hjOGhKaE9tLXRfQ3pEeU9RSGhMb1NHVGQ1VEc2UG92enVfUlFYallXSkliWmFNYkJ4OV9Pems5dlBNc2d6eFpjS3V1eEdUWGVkWmZYZ01jVlQxT2xSWWFYaDNNTURVUld6aWl1ek9BZnUzblBGbGxkTVdVU0xHZW8?oc=5",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Sélestat. Archéologie Alsace : 20 ans de fouilles au chevet de l’histoire &nbsp;&nbsp; DNA.fr",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
