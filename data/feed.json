@@ -1,12 +1,155 @@
 {
- "generated_at": "2026-12-26T20:54:55+00:00",
+ "generated_at": "2026-12-27T11:52:17+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1354,
-  "media": 2646,
-  "new_this_run": 45
+  "journal": 1353,
+  "media": 2647,
+  "new_this_run": 53
  },
  "items": [
+  {
+   "title": "Rome : alors qu'ils exploraient clandestinement le sous-sol de leur école, des lycéens découvrent une villa vieille de 1800 ans - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbHc0WlE0TkVSYkw4N1BsMkVnWUNiRjhkZGFBTjlBb3kwUUhwUDBaUmxDdXVYTW1MLXZGYkRSVnRZNldsYzRtVFlFRkZpYTJCaGFyMGMyOTJMUGNyQXd2NmZHekRjUXFCa2pXaG9HY21QOGRsaFl4TjBGVnVaUkI4dlVaOHRLZWxNaXk0XzBGYWxJbi1Qb0cxWkdEOVVhVDlUa1MxbEJGeVNTNTVzcXFnbm9iTk82ZjRlUTE2SVpETGJ5QjQxU2NRWUx4ZklKNHVlTXVfeEw5QzVpeF9kWlVfTTFNd0VkQTFjUkFSY2xGMVNUNWhqVjJ0dHEyLXBPaHlMaUlKZzNvSWlRQkE?oc=5",
+   "date": "2026-12-27T11:40:08+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Rome : alors qu'ils exploraient clandestinement le sous-sol de leur école, des lycéens découvrent une villa vieille de 1800 ans &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "“You can't ignore the codpiece“: how did Tudor fashion become so shocking?",
+   "link": "https://www.historyextra.com/period/tudor/tudor-nobles-fashion/",
+   "date": "2026-12-27T11:26:03+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "While some of their fashion ideas may seem strange to us today, the Tudors had a keen sense of style. And for those at the top of society, that meant projecting power and wealth Look at the most famous pictures of the Tudor monarchs and it’s often not the rulers’ faces that draw your attention, but what they’re wearing. In portraits of Henry VIII , you can’t help but notice his impossibly wide shoulders, bejewelled tunics and fur-lined jackets. He was fond of a protruding codpiece too. As for his daughter, Elizabeth I , she is always pictured with huge ruffs, lavish strings of pearls and dresses made from reams of satiny, embroidered fabrics. Read more | Tudor fashion trends “The Tudors knew a thing or two about looking good. They introduced some quite unusual fashion trends,” says historian and broadcaster Tracy Borman. The Tudor monarchs set the trends that would spread down the ranks of the nobility – but only the nobility, thanks to what was known as sumptuary law, which set strict rules for what different classes of people in England were allowed to wear so that someone’s status could be immediately recognised from their clothing. Speaking on the HistoryExtra podcast, Borman b…",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Archéologie | Une année riche en trouvailles - La Presse",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEw3VGtYeTB3ekpkZzhqak5xRmQ1RWt3cVNLVGkzaGxLeVczX2d5ZGllUDZhQXJURi1tUXRGZDF6M0FzSjQ2QTU0WGNCMk5zVFFPenlGUlNMTGhDUjQxLUhPb1NQYlprblljeXIwWjFfOFlPeHliWmctOXhWdFpya0pNUmZ4VEJTTUI1cEhEQ3BFMHdCOTNIcE9TOVQ4cVBMQmlV?oc=5",
+   "date": "2026-12-27T10:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Archéologie | Une année riche en trouvailles &nbsp;&nbsp; La Presse",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Bunker Archéologie : la réédition de l'œuvre de Paul Virilio - Presse Agence",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSzZVOExULUlFLTRHMm9iNmxMRnJCTTFWNERGdjZ0eTM3dUhYaC15ZmhtTHViblp4bmlQOGFvQzNxdHFGN0ZYLTFaNUlKTU1oZEltM2oycXA5ZzBlUVNtTDB0a0JxNldEcFp0amxMenpvYTJxaXhCQjAxNkxISW1wX05BY3VWYjY4YUJhWkh3SWczQWdERm03dEN0UU9SRjBOZUJiQnE1dFo?oc=5",
+   "date": "2026-12-27T10:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Bunker Archéologie : la réédition de l'œuvre de Paul Virilio &nbsp;&nbsp; Presse Agence",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Sommeil : quand l'IA cherche à déceler les signes annonciateurs de maladies",
+   "link": "https://www.sciencesetavenir.fr/sante/quand-les-ia-lisent-l-avenir-dans-notre-sommeil_196958?xtor=RSS-16",
+   "date": "2026-12-27T09:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Plusieurs équipes à travers le monde développent des intelligences artificielles capables d’analyser notre sommeil et d’en tirer des prédictions sur notre santé : espérance de vie, risques cardiovasculaires ou survenue d’un cancer.",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Ancient house likely tied to early church, Old Kingdom kiln and royal inscriptions found in Dendera, Egypt",
+   "link": "https://archaeologymag.com/2026/12/house-in-dendera-early-christian-life-egypt/",
+   "date": "2026-12-27T08:58:03+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Archaeologists have discovered further sections of a house at Dendera, in the Qena Governorate. They believe that this house was likely associated with both the church and service facilities of the ancient bishopric, a district headed by a bishop. Dendera (formerly Tentyris) was a bishop’s seat from the fourth century CE. The remains of a [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Les archéologues se trompaient depuis 200 ans : la chambre funéraire d'un pharaon vieille de 4 500 ans a enfin été découverte dans une pyramide égyptienne - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOLVlLYXBPQkllUzZwamdGbkRLUFl1OXZmNmFTTnBXTFNpcXJzZkFpRndVV1hhNWZlRFEySzE1V0l5YWJ3NVRZaVEwVmNLU2RpY0xPSUJfaEdhUnNGQlpCNUF2RndyVVVURHRFODc1eFZoemlUYzF0NFQxZnBqR0pLV1ZMZ0hNQnhWRlNleUtncVV1ajI2X3libGJwRHY5Sl9fdVpuOUNXM3lETTI5ZERvRERWeUYtR3VoMTBuZWVIdWJFblRza3hyYk8zVkNSUUJ2d3Ytei1ZVkVvYjNPMTJtOVU1QWlPTElYSng3cTR1ZXdWNy1ZeWt4Si1KSDFKMmZPSkM0Q0lSZFQzSlo1ZDFBdk5ZOW9PeFJ6NFlGQU1XWTFocXJMUGNKN0JjWkFYcHZZUUtUVEFCMzk?oc=5",
+   "date": "2026-12-27T08:00:22+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Les archéologues se trompaient depuis 200 ans : la chambre funéraire d'un pharaon vieille de 4 500 ans a enfin été découverte dans une pyramide égyptienne &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 27 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-27T07:00:14+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "LIVRE. Nos mairies, ces trésors de patrimoine qui racontent notre histoire - ladepeche.fr",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmI2ak44ekxncG1QWDd0Z1hxODl6S0FkRE9aVkFFbTJTTGJUQ2RpMXNuOTFYWlJUVDNzYk0wdVE4REp4elZSa0N3cnZHajM0azF4NjB6ZE1wZmZkSGZDRS1mMlVJaHFCdWxUazVOcEJSMUZIRmxJYlhDdnluS2xKakwtNUdJV1ZXQ1RPcDlrdTh3bnkzWEpzSjRMR05YcU9ObERlZUs0bFRfbW5CT1dNbEFnRUNMWkx3Nl94VWh3?oc=5",
+   "date": "2026-12-27T05:31:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "LIVRE. Nos mairies, ces trésors de patrimoine qui racontent notre histoire &nbsp;&nbsp; ladepeche.fr",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Marthe Establié, cantatrice originaire de Decazeville, a sillonné dans les pas de la célèbre Emma Calvé ; deux passionnés d'histoire locale souhaitent en connaître davantage. - ladepeche.fr",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQnFWa0NOaDNhVF9SdVByMmpMcldjcFgwZW9PWk9tWWJ6TUl3WTlLdUNCbDFyMnZydWEzTGtoNTBRSVpaS21vN1V2LXBfWnllc2RxNnM2UXpUa0pidktxeDlJV1FWLWNsb01oTlVzY3I1d3RrR2d2V0p6c0hQdXVGQlliTnhucm5zazRqX3VpVVZSQ0k3R2JqYi1wbV9iNFJFZzFkajdyRDlsU2pJQjNEQU5Jbzd6ckhSbl91UE1KblFPdjFCQUJOQnloemhyUEFRWVN5S1pVTnFjbHZ0S3hQTDNMU0VMOXFMZWNlWGNkc3lsMGc1dUxUX3drenl3RER1aVZybkpaRHE4T3h1MVlkcFZhcEVid29SR25TSHowbDVnbTA?oc=5",
+   "date": "2026-12-27T05:31:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Marthe Establié, cantatrice originaire de Decazeville, a sillonné dans les pas de la célèbre Emma Calvé ; deux passionnés d'histoire locale souhaitent en connaître davantage. &nbsp;&nbsp; ladepeche.fr",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Mis dans le dernier canot de sauvetage et dernier survivant français du Titanic - ladepeche.fr",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUkM0dEo5NHhCTEJuUzIzaWs1eDhrLWpCMVBNRDBFMWV6Q3Baa0hrN2hHSnp1TTFxdEdodldiZkFwYzBlS2Z3RU1TYTJzTUZEWm9YT0k5QzNrSEthMGU2ajl4U2FnRTZDaFkxRVVCZlpOSjU3d2FucVQyX2kwY1IzalUyOVc1VVFkbm94NjJHZVJidjllVnNvbTRkU0wxWU9UdUhOLURNVjZrRVRMcnp2SFoyd21RbjF0amZPR2FETjdWYUxFd0Jn?oc=5",
+   "date": "2026-12-27T04:10:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Mis dans le dernier canot de sauvetage et dernier survivant français du Titanic &nbsp;&nbsp; ladepeche.fr",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Dans le rétro : quand Noël réchauffait les cœurs des soldats - ladepeche.fr",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1lUMUk5LTRacGJfYkRkTHJRaDFEVTFhaVdVUkU4UEVfbHZOWDBfQlhXRTNHdWtYdzFpVHBzVEUxMC1QYWZ4MU4xb2Y4RGVpY0FVdnlhcFFtSzUyOVFSOExydENpcWppQVVjbG5sQ1NpZ3pETi16Y0NMbmE1XzFhQkxWeUlqMWFEbG90cy0tNUlyaVlpVi1lSEl2cktPVjg3dUxGbTFOUlVBVHBq?oc=5",
+   "date": "2026-12-27T04:10:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Dans le rétro : quand Noël réchauffait les cœurs des soldats &nbsp;&nbsp; ladepeche.fr",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "Bronze Age carvings from giant tombs: what were their makers trying to say?",
+   "link": "https://archaeologymag.com/2026/12/bronze-age-carvings-from-giant-tombs-georgia/",
+   "date": "2026-12-26T22:03:49+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "People carved a variety of images, including deer with antlers and small houses with peaked tops, and put some of these stone carvings into large burial mounds. Levan Losaberidze has analyzed such carvings and published his findings in the 2025 edition of Adoranten. A group of kurgans (burial mounds) exists at a location called Zurtaketi, [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
   {
    "title": "Des archéologues ont découvert deux salles pleines de poteries vieilles de 5 000 ans qui nous révèleraient l'existence d’une distribution organisée des vivres chez les Sumériens - Science et vie",
    "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQZmdkUTM5andRWURUbWtnc2lqbzRnMDhydDBjTmlCdXhVS0s1RmNnLWpieGNFUkR3UjlDUURkN25IY2lXMXR6WXQ4bzNXZUV6UEFpWHBHNDE1V3cyLWYwM2licGJUNEFNNnp2dHNuTFRyNGtZdnpHaTVfU0xvcTlDVXBqekx2R3A2S1Rfc1VFNDZ5WFRYMHVLYnNKM2xocHBpbFRrSnhPS0Uyc3gxTGhfNTk4bm5QRko1VEs0RWppS2JibnU1dnNVUWdPaERWT2E2Y0ptbTNBeXNMRjZjNTY2NXFoWWg5UDQzMEZjVThmcFB5bFJiUnBqVHp5NFA2UzB2eFprQWdROWJ6Q2JnSDlzanpkTVBBV1RqRmNXcXVuNGEzMDFnS2I0Vlphdkg0Mkhkd0JEZnltdmdBajNIOGZKZXdveDR1Y294NXk3VHRGYk16dUFiZjhjdQ?oc=5",
@@ -129,17 +272,6 @@
    "alt": null
   },
   {
-   "title": "Daily Quiz: 26 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-26T07:00:12+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
    "title": "Archéologie : à Saqqarah, au fond d'un puits de 11 mètres, une chambre scellée depuis plus de 3 000 ans livre des sarcophages au nom du « prince archéologue » - Connaissance des Arts",
    "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVEgyTWp0LWlsMFVYOFVoZXVrOF9WZXR2OEN6UW91U2xYMng3T1hrTGdBZjRKeWtNMDhUR3V1TGR6allQRjdlaDE2RUJfSmgtcUdXeDFxQnFXRXUyZEpRV2U4ZHdoYW05cDFVclN4bGtCSnhSVkltS3d1TVdUMGc2MFhUS3RSaTJMODRnaTdaOGhTSHhlWWI4cjl6VHJuRXVnR0RUdGJFaDBCZnVXVmlFTEVVcVdfOU5FQzhRamgyXy1KcVMwRHFxczdVTlRtNXZVMGVKX25aSkNaR3BZX0FTS1lZUE5VUUxGYVl6VmhTWTNkOTk1VEh0bXFaM3N1bHRPZDlqaFlEcm5oTUdIZEpKalJzMlZvOXVlemhKNEtIQ2VxeHB2M2w1ZXF5eTM3OVhnTFd2S1pYSEEzUk10Tm56UFZUeUhUQWNMSWRKZQ?oc=5",
    "date": "2026-12-26T06:00:46+00:00",
@@ -214,6 +346,17 @@
    "abstract": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Timur Karimov, Vlad Brumfeld, Xiao-Meng Sui, Eugenia Mintz, Lior Regev, Akbar Akhmedov, Muhtor Nasirov, Nodirjon Bobokandov, Jamoliddin Bobokalonzonda, Mariyo Boboev, Valentina Caracuta, Elisabetta Boaretto",
    "doi": null,
    "first_seen": "2026-12-25T17:48:41+00:00",
+   "alt": null
+  },
+  {
+   "title": "Pas-de-Calais : sur le chantier d'un cours d'eau artificiel, ils découvrent 800 vestiges qui nous racontent la vie rurale menée il y a 2500 ans - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQUGlDVmVySHNPMW9meHFHRFJBR2h6VHlseXh1Y21BQ1hvNC16ZXBReFhscDVUZ3AtTXQ0SXYtN2VuM2RMcERla0pzZ3A2REZoT0c1bld3SE93LU45SDBpb09oQmZmb184N2JHZ2Zqd3hvR2VaMUw2Z1dzNFVJY01PVkhVM0RncnRGZV8zRDVtSW9HTkhkNVpkWW1hMVpnYm1ydUxpZkhGQi0yRUdxS2hpQVlCT1hsWUJHTDFONUJOTnk2bzhDd2tWOWZHOEZ2RmF0dHhDdzA0dTFabFJYd241Wnk5Z2Y1RDVXZW9zMWt6bnpMYlNTUUtGTU5ZN2lTbTZjcG1hWnd6N1p6RXZrdDVvc2QzQXNJVW05SEpXYmJLblFfc3dyUmFB?oc=5",
+   "date": "2026-12-25T17:00:59+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Pas-de-Calais : sur le chantier d'un cours d'eau artificiel, ils découvrent 800 vestiges qui nous racontent la vie rurale menée il y a 2500 ans &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
    "alt": null
   },
   {
@@ -478,6 +621,17 @@
    "abstract": "The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.",
    "doi": null,
    "first_seen": "2026-12-24T12:33:54+00:00",
+   "alt": null
+  },
+  {
+   "title": "Cycle de conférences des amis du Musée d’Archéologie nationale - Hominides",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHU2WUkxNThrcXBDdXpDUDdZOEJ0a2JrX1NNckZUZG13VGJiNTdiUkZqTzY0MVdJOUpBem5qNEdocy15dzgzUm1iS1lFMFEtdllUS3JTNHRXd2dTa0lMUzN0VDdLTlNrLXhSZENXckRESW9iNkJ1djR6ME5FN1dBSWo4SWdHbEV4amJoZ2h6QTFrS0lrQTV6ZkhGY0t2bXJF?oc=5",
+   "date": "2026-12-24T09:55:10+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Cycle de conférences des amis du Musée d’Archéologie nationale &nbsp;&nbsp; Hominides",
+   "doi": null,
+   "first_seen": "2026-10-01T17:24:00+00:00",
    "alt": null
   },
   {
@@ -1275,6 +1429,17 @@
    "abstract": "Égypte : une découverte archéologique \"exceptionnelle\" liée à la famille de Ramsès II &nbsp;&nbsp; France 24",
    "doi": null,
    "first_seen": "2026-12-22T12:46:09+00:00",
+   "alt": null
+  },
+  {
+   "title": "Châlons: une exposition où le musée lui-même fait de la magie - L'Hebdo du Vendredi",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVDRNNVpYVjRrOC1TOWFpUm9kbmhZamt2dTNvTnVTN3NjQ28yYnpOc0k1dDhFNVVUbkM5TUxSSVdobHcwdVN1ME9sbl9BZ3hhOGp2OFBXOGEtUTd4bDJTYXdhdzIxV0NQeGp5ZTN2SzNsLTZUTzJFdUYwNGh6YjQ1Y2FJSmR6ZmxjNl9aeEYyQnQ3dXFuZE0wV2xSek9sVXlvYlNfR2ttV2h0V1AwUGJQSzRTUXcwanBvQkxVeF95ZVU?oc=5",
+   "date": "2026-12-22T09:30:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Châlons: une exposition où le musée lui-même fait de la magie &nbsp;&nbsp; L'Hebdo du Vendredi",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
    "alt": null
   },
   {
@@ -7284,17 +7449,6 @@
    "alt": null
   },
   {
-   "title": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes - INHA - Institut national d'histoire de l'art",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUNINGd2WTQxLW5CQWllZlkxRTJwVVBGWlZLcWJYcFNPc0RrdmdPRV9HVUVZRUlrMkN2Qml1bVdlUURueEJzc2g4aUh0Zk54ZkZaeVY3MHhLN3VpdU5OcWtJMlpwdmlfVGwzUUtBT2JTQXRPTGlHRjhQdThuRUJpRFNGS01oQUxPWWxpU1FDVTA1THNxWFNFT3FjYU5zdkppRWFzX283c1UxUTJ6NFpYSDhCbHo1dUxXekxyYVc3ZEY?oc=5",
-   "date": "2026-12-10T10:45:53+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes &nbsp;&nbsp; INHA - Institut national d'histoire de l'art",
-   "doi": null,
-   "first_seen": "2026-12-08T16:49:18+00:00",
-   "alt": null
-  },
-  {
    "title": "Il y a 2,6 millions d'années, les premiers humains dépeçaient déjà des éléphants.",
    "link": "https://www.sciencesetavenir.fr/archeo-paleo/en-ethiopie-la-plus-ancienne-trace-connue-de-depecage-d-un-elephant_196770?xtor=RSS-4",
    "date": "2026-12-10T10:40:46+00:00",
@@ -7380,6 +7534,17 @@
    "abstract": "Dans le continuité de l'affaire Pelicot, et pour renforcer la lutte contre la soumission chimique, l'Agence du médicament souhaite que les médicaments soient mieux repérables par les victimes potentielles. Plusieurs changements de galénique sont à l'étude.",
    "doi": null,
    "first_seen": "2026-12-10T20:57:30+00:00",
+   "alt": null
+  },
+  {
+   "title": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes - INHA - Institut national d'histoire de l'art",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUNINGd2WTQxLW5CQWllZlkxRTJwVVBGWlZLcWJYcFNPc0RrdmdPRV9HVUVZRUlrMkN2Qml1bVdlUURueEJzc2g4aUh0Zk54ZkZaeVY3MHhLN3VpdU5OcWtJMlpwdmlfVGwzUUtBT2JTQXRPTGlHRjhQdThuRUJpRFNGS01oQUxPWWxpU1FDVTA1THNxWFNFT3FjYU5zdkppRWFzX283c1UxUTJ6NFpYSDhCbHo1dUxXekxyYVc3ZEY?oc=5",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Faire dialoguer les historiennes et les historiens de l’archéologie : terrains, sources et méthodes &nbsp;&nbsp; INHA - Institut national d'histoire de l'art",
+   "doi": null,
+   "first_seen": "2026-12-08T16:49:18+00:00",
    "alt": null
   },
   {
@@ -51877,17 +52042,6 @@
    "alt": null
   },
   {
-   "title": "Cycle de conférences des amis du Musée d’Archéologie nationale - Hominides",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHU2WUkxNThrcXBDdXpDUDdZOEJ0a2JrX1NNckZUZG13VGJiNTdiUkZqTzY0MVdJOUpBem5qNEdocy15dzgzUm1iS1lFMFEtdllUS3JTNHRXd2dTa0lMUzN0VDdLTlNrLXhSZENXckRESW9iNkJ1djR6ME5FN1dBSWo4SWdHbEV4amJoZ2h6QTFrS0lrQTV6ZkhGY0t2bXJF?oc=5",
-   "date": "2026-10-01T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Cycle de conférences des amis du Musée d’Archéologie nationale &nbsp;&nbsp; Hominides",
-   "doi": null,
-   "first_seen": "2026-10-01T17:24:00+00:00",
-   "alt": null
-  },
-  {
    "title": "Archéologie : un chantier de fouilles creuse l'histoire du Niolu - Corse Matin",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkRtMVlDTjZTVmlKX3VsNUhKMnpzNUZqLWM2UHkyOEhwRHoyQV8wODVMSlFlU0dvU3dMTUhjLWtuZlNBeXM5MFdubVV1WlhMRFVaWGkzVml1SzMzbXVlTGRWMW90T1BlUEJLZHJpT0xMeGNsaDRiaTVzSWlPU25UWG9NNW5GcmF5YW1naGJMdl9JVnhVN3pWYWtraDIyWE5PV29SSWpzUjdpUkozaGNaZDZqM1BrdjMteFcyNg?oc=5",
    "date": "2026-10-01T07:00:00+00:00",
@@ -54332,184 +54486,6 @@
     "url": "",
     "checked_at": "2026-09-29T14:02:13+00:00"
    }
-  },
-  {
-   "title": "Jan Turek and Petr Krištuf. The Tombs of the Forefathers. Neolithic long Barrows in Ritual Landscapes (Oxford: Oxbow Books, 2025, 196 pp., 188 illustr. and 14 tables, pbk, ISBN 979-8-88857-202-3)",
-   "link": "https://dx.doi.org/10.1017/eaa.2026.10042?rft_dat=source%3Ddrss",
-   "date": "2026-09-29T00:00:00+00:00",
-   "source": "European Journal of Archaeology",
-   "kind": "journal",
-   "abstract": "",
-   "doi": "10.1017/eaa.2026.10042?rft_dat=source%3Ddrss",
-   "first_seen": "2026-12-21T13:07:31+00:00",
-   "alt": null
-  },
-  {
-   "title": "489 Spear Points Show Clovis Newcomers Wasted Less Stone",
-   "link": "https://www.anthropology.net/p/489-spear-points-show-clovis-newcomers",
-   "date": "2026-09-28T22:29:14+00:00",
-   "source": "Anthropology.net",
-   "kind": "media",
-   "abstract": "In Tennessee&#8217;s chert-rich river valley, the first Ice Age hunters resharpened their points to stubs while Cumberland successors discarded usable ones. In the Tennessee River Valley, countless small drainages have cut down into four chert-bearing rock formations, the Fort Payne, the Warsaw, the St. Louis and the Ste. Genevieve, and left the stone lying in tabular slabs and cobbles along their beds. Chert breaks like thick glass, and it is the stone Ice Age knappers in the region worked into spear points. The two archaeologists behind a new study of the valley&#8217;s earliest artifacts describe its supply as effectively limitless, which makes it odd that the first people known to have lived there, the makers of Clovis points, used it as though it might run out. Jesse Tune, director of the Center for Archaeological Research, examines a replica of a Cumberland spear point, one of two types of stone projectiles he and Shane Miller, assistant professor of anthropology at the University of Alabama, studied to gain insights into the lives of ancient inhabitants of the Tennessee River Valley. The Cumberland people were the second known group of humans living in the region some 12,000…",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Teotihuacan Writing Was Real: 3 Glyphs on a Mexican Cliff",
-   "link": "https://www.anthropology.net/p/teotihuacan-writing-was-real-3-glyphs",
-   "date": "2026-09-28T22:02:37+00:00",
-   "source": "Anthropology.net",
-   "kind": "media",
-   "abstract": "Red glyphs painted in Cave 19 at Chalcatzingo, Morelos, name a Singing Mountain and add new evidence that Teotihuacan had a true writing system. On the western face of Cerro Delgado, a 110-metre hill of volcanic rock in the Mexican state of Morelos, there is a rock shelter that nobody can walk to anymore. The team that recorded it in August 2022 climbed the hill from its gentler eastern side and abseiled down the cliff, and they suspect that in antiquity people reached it from below on scaffold-like ladders, using footholds that someone chipped into the steeper stretches of rock. Archaeologists call it Cave 19, though it barely qualifies as a cave: it is 5.43 metres wide and at most 2.24 metres deep, and the lip of rock overhead hangs between 1.46 and 1.85 metres above the floor, low enough that a tall visitor stoops. At the back, above a bedrock shelf blackened by old fire, someone sometime between the fourth and sixth centuries AD took a brush and dark red pigment, probably haematite, and painted three designs. Two of them are signs from the script of Teotihuacan, the metropolis northeast of modern Mexico City, in a form of Teotihuacan writing that a good many specialists spent t…",
-   "doi": "10.15184/aqy.2026.10425",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "Ancient spearheads reveal how Ice Age humans learned the land",
-   "link": "https://phys.org/news/2026-09-ancient-spearheads-reveal-ice-age.html",
-   "date": "2026-09-28T21:20:05+00:00",
-   "source": "Phys.org — Archéologie & fossiles",
-   "kind": "media",
-   "abstract": "At the end of the last ice age, early humans crisscrossed the Americas following seasons, rivers and game, often with a trusty spear in hand. Nearly 13,000 years later, archaeologists are using those spearheads to study how America's first inhabitants understood risk.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Ancient tools reveal how Ice Age humans learned the land",
-   "link": "https://popular-archaeology.com/article/ancient-tools-reveal-how-ice-age-humans-learned-the-land/",
-   "date": "2026-09-28T18:01:36+00:00",
-   "source": "Popular Archaeology",
-   "kind": "media",
-   "abstract": "Study of projectile points offers clues about how knowledge shaped early human behavior.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Clinker Ship Found in Germany’s Bay of Greifswald",
-   "link": "https://archaeology.org/news/2026/09/28/clinker-ship-found-in-germanys-bay-of-greifswald/",
-   "date": "2026-09-28T17:30:00+00:00",
-   "source": "Archaeology Magazine",
-   "kind": "media",
-   "abstract": "WARSAW, POLAND—According to a Phys.org report, a 400-year-old shipwreck has been discovered in northern Germany’s [&#8230;] The post Clinker Ship Found in Germany’s Bay of Greifswald appeared first on Archaeology Magazine . WARSAW, POLAND—According to a Phys.org report, a 400-year-old shipwreck has been discovered in northern Germany’s Bay of Greifswald. The remnants of the vessel were identified in 2023 during work to prepare for the construction of an underwater gas pipeline. A rescue team of five archaeologists, including Michał Grabowski of the University of Warsaw, completed 22 dives over 12 days to recover as much as possible from the wreckage, which rested in heavy silt under 25 feet of water. Fragments of the ship’s hull showed that it had been made with planks held together with iron nails and a mix of tar and animal hair. Tree-ring analysis of one of the timbers revealed that the tree had been cut down between 1626 and 1639. In all, archaeologists recovered shoe soles, a stitched leather strap, pulley blocks, an anchor, rope, barrel staves, and a hollowed-out oak trunk that may have been used as the ship’s bilge pump. Carpentry tools, such as the handle of a hand drill, s…",
-   "doi": "10.1080/10572414.2026.2704641",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "Young People Were on the Move in Bronze Age Greece",
-   "link": "https://archaeology.org/news/2026/09/28/young-people-were-on-the-move-in-bronze-age-greece/",
-   "date": "2026-09-28T17:00:00+00:00",
-   "source": "Archaeology Magazine",
-   "kind": "media",
-   "abstract": "GOTHENBURG, SWEDEN—Analysis of 199 skeletons uncovered at several archaeological sites in central and southern Greece [&#8230;] The post Young People Were on the Move in Bronze Age Greece appeared first on Archaeology Magazine . GOTHENBURG, SWEDEN—Analysis of 199 skeletons uncovered at several archaeological sites in central and southern Greece indicates that young people were more likely to migrate between communities during the Bronze Age, according to a statement released by the University of Gothenburg . It had been previously suggested that young women were more likely to move out of the communities of their birth in order to marry into another patrilineal society. “Our study demonstrates that the numbers of nonlocal women and men are comparable, suggesting that several different factors might have been driving an individual’s mobility,” said Serena Sabatini of the University of Gothenburg. The study determined that between five and 10 percent of the individuals analyzed from each of the communities had grown up somewhere else. “Interestingly, nonlocal individuals were identified across different burial practices, featuring both unremarkable and richly furnished graves, reveal…",
-   "doi": "10.1371/journal.pone.0357576",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
-   }
-  },
-  {
-   "title": "Un rare spécimen de mosasaure retrouvé dans le sud de la France rebat les connaissances sur ce reptile aquatique - Libération",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcTZKVnNfSVNMT1hMcjY2M3pMWE1sZzBJUEl2SmEwTlpWWE9QVHNVODBxemdWQmpaT1JrNWdXTGY2WmRMdVMwMndtMl9fcDB0ZEhrdlhaTGswTDg4clFlQm9WQmpnVlBRajh5UHRITkMzSEhDakVCMGMzTHBiUmNjWG5mSDdJaVhhWGxJZlVPQVhTYnZPSXBQS2pmNnJzRFlfaHFvbnV2ZVJDZ0dPVGFmQ1lwU0h5cGNsZ1VnNnliZ3VSSjVaUXByQ04zZFBEaVBkWTlNZFV5bk5hMHVSSGgxQmEyb2NYZXUwY1cySkFoVFlfZkp2UkFxa2YxbzNVTTl5OTVHcUZVUlZoRmc5QjllTDZfdnNIZnNMLWVYWlhSaS1jdw?oc=5",
-   "date": "2026-09-28T16:07:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Un rare spécimen de mosasaure retrouvé dans le sud de la France rebat les connaissances sur ce reptile aquatique &nbsp;&nbsp; Libération",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "How Henry VII seized – and kept – the crown",
-   "link": "https://www.historyextra.com/membership/how-henry-vii-seized-and-kept-the-crown/",
-   "date": "2026-09-28T16:06:07+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Sean Cunningham reassesses the first Tudor king's critical reputation, exploring the delicate balancing act that defined his reign Henry VII is often remembered as a cold, calculating and penny-pinching monarch whose relentless pursuit of an ever-tightening grip on the throne overshadowed his achievements. But how fair is that reputation? And what can the real history behind this popular perception tell us about the challenges, anxieties and realities of Henry's kingship? Speaking to Emily Briffett, Sean Cunningham reassesses the first Tudor king's critical reputation, exploring the delicate balancing act that defined his reign as he sought to reward loyalty, root out treason and secure a fragile new dynasty.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "La France bat le triste record du taux de suicides dans ses prisons",
-   "link": "https://www.sciencesetavenir.fr/sante/la-controleuse-generale-des-lieux-de-privation-de-liberte-alerte-sur-les-deces-en-prison-et-les-carences-dans-leur-prise-en-charge_195112?xtor=RSS-16",
-   "date": "2026-09-28T16:02:53+00:00",
-   "source": "Sciences et Avenir — Archéo & paléo",
-   "kind": "media",
-   "abstract": "La Contrôleuse générale des lieux de privation de liberté (CGLPL) alerte sur le nombre de décès survenant chaque année dans les lieux de privation de liberté en France, qui n’est pas précisément établi. Dans deux avis publiés au Journal officiel, elle relève notamment 275 décès en détention en 2025, dont 136 suicides, et souligne un taux de suicide en prison supérieur à la médiane européenne.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Affaire de la bactérie tueuse dans l'Aisne: six bouchers mis en examen",
-   "link": "https://www.sciencesetavenir.fr/nutrition/e-coli-dans-l-aisne-six-bouchers-mis-en-examen-apres-la-mort-d-une-enfant_195107?xtor=RSS-28",
-   "date": "2026-09-28T15:57:53+00:00",
-   "source": "Sciences et Avenir — Archéo & paléo",
-   "kind": "media",
-   "abstract": "Plus d’un an après la vague d’intoxications à Escherichia coli qui avait touché 32 personnes dans l’Aisne et provoqué la mort d’une fillette de 11 ans, l’enquête connaît un nouveau tournant : six bouchers viennent d’être mis en examen. Derrière ce dossier judiciaire se trouve une bactérie dont certaines souches, productrices de shigatoxines, peuvent provoquer chez l’enfant une complication potentiellement mortelle, le syndrome hémolytique et urémique (SHU).",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Faded cave glyphs offer fresh clues to Teotihuacan's ancient writing system",
-   "link": "https://phys.org/news/2026-09-cave-glyphs-fresh-clues-teotihuacan.html",
-   "date": "2026-09-28T15:30:01+00:00",
-   "source": "Phys.org — Archéologie & fossiles",
-   "kind": "media",
-   "abstract": "In a shallow cave high on a cliff in Chalcatzingo, Mexico, scientists documented three red glyphs in the 1980s, but the paintings received relatively little attention. Fast forward to the present day, and researchers have returned to the cave to take a closer look at what the ancient painted symbols mean.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "False claims about Aboriginal rock art and aliens were once fringe. Researchers fear AI could push them mainstream",
-   "link": "https://www.theguardian.com/australia-news/2026/sep/29/false-claims-about-aboriginal-rock-art-and-aliens-were-once-fringe-researchers-fear-ai-could-push-them-mainstream",
-   "date": "2026-09-28T15:00:38+00:00",
-   "source": "The Guardian — Archaeology",
-   "kind": "media",
-   "abstract": "Archeologists warn AI summaries can repeat false claims about 12,000-year-old rock art from Western Australia’s Kimberley region being painted by aliens Warning: This article contains historical records that use racist and offensive language, and descriptions of events that will be distressing to some readers Traditional owner Warren Barunga says he is angry that people are misusing his people’s sacred rock paintings. The ancient Gwion Gwion and Wandjina figures, found in the Kimberley in Western Australia, have long been used in false claims that they were created by aliens or vanished civilisations. Continue reading...",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Robot wars in the classroom: why AI in education is nothing new",
-   "link": "https://www.historyextra.com/membership/robot-wars-in-the-classroom-why-ai-in-education-is-nothing-new/",
-   "date": "2026-09-28T14:56:27+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "As the role of AI in education sparks debate, Laura Tisdall examines past technological advances in teaching, and how they were received at the time In 1929, the British magazine Teachers World identified ‘A Possible Menace to the Free Development of Education’. The putative culprit was BBC Radio, which had begun its schools broadcasting programme five years earlier, provoking fears that teachers would simply become ‘machine minders’. Such concerns pre-dated radios, though. The first ‘teaching machines’ were developed in the US in the 19th century; it was claimed that they could, for example, teach students to spell by getting them to turn a crank to arrange letters in the correct order. Panic reached fever pitch by the 1960s, when new electronic ‘automatic teachers’ emerged, popularised by the American psychologist BF Skinner. More widely, commentators ranging from Canadian radical feminist Shulamith Firestone (in The Dialectic of Sex , 1970) to US businessman Alvin Toffler ( Future Shock , 1970) predicted that humanoid robots would soon be indistinguishable from real people. Such an “inhuman, mechanical monster”, as one TV journalist put it in 1965 on encountering a teaching mach…",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
   }
  ]
 }
