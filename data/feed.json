@@ -1,12 +1,89 @@
 {
- "generated_at": "2026-12-27T11:52:17+00:00",
+ "generated_at": "2026-12-27T17:23:47+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1353,
-  "media": 2647,
-  "new_this_run": 53
+  "journal": 1348,
+  "media": 2652,
+  "new_this_run": 63
  },
  "items": [
+  {
+   "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+   "date": "2026-12-27T15:36:54+00:00",
+   "source": "ScienceDaily — Archaeology",
+   "kind": "media",
+   "abstract": "Ancient tombs discovered in southern Spain reveal that massive communal burial monuments remained in use far longer than previously understood. Researchers suspect these structures may have even been built during the Bronze Age, potentially rewriting part of Iberia’s prehistoric history.",
+   "doi": null,
+   "first_seen": "2026-12-27T17:23:47+00:00",
+   "alt": null
+  },
+  {
+   "title": "These 27 movies changed the world. How many have you watched?",
+   "link": "https://www.historyextra.com/membership/these-27-movies-changed-the-world-how-many-have-you-watched/",
+   "date": "2026-12-27T15:30:03+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "From silent-era action flicks to historical epics, Jonathan Wright tells the stories behind films that have helped shape history On 28 December 1895, Auguste and Louis Lumière screened 10 short films for paying customers at the Salon Indien du Grand Café in central Paris. None of the hand-cranked films lasted for more than a minute, yet the pioneering brothers had just invented a new kind of mass entertainment: the cinema. The earliest screenings were mostly of what were called actuality films, simple precursors to the newsreels and documentaries that followed. However, pioneers soon saw the potential for longer-form and fictional entertainment. As early as 1906, the 70-minute The Story of the Kelly Gang , directed by Australian showbiz entrepreneur Charles Tait (1868–1933), wowed audiences as it brought the exploits of the notorious bushranger outlaw to the screen. Although the First World War interrupted development of film industries around the world, the era of the moving image had begun. And while it’s difficult to estimate a precise figure, hundreds of thousands of feature films have been released since. Most are rarely seen or have been lost, but a few have genuine historica…",
+   "doi": null,
+   "first_seen": "2026-12-27T17:23:47+00:00",
+   "alt": null
+  },
+  {
+   "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+   "link": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+   "date": "2026-12-27T15:00:01+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
+   "doi": null,
+   "first_seen": "2026-12-27T17:23:47+00:00",
+   "alt": null
+  },
+  {
+   "title": "« Athar »: Le zellige du Méchouar à l’étude - www.horizons.dz",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKX2g1MkhBZmROM2sxR1FGRHhSWDVZckZNRzFUYjJwYzNrZVJRYTFhTDZ5cUZfbnBQZURVeTF4UWNsLUxGd283dXZ4SlpNM0N1Y3ZEMVN2SjY1a1FZRElkWW41ck15UnFVZE9iRXVZR2pFZVBkenZzd0dB?oc=5",
+   "date": "2026-12-27T14:08:33+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "« Athar »: Le zellige du Méchouar à l’étude &nbsp;&nbsp; www.horizons.dz",
+   "doi": null,
+   "first_seen": "2026-12-27T17:23:47+00:00",
+   "alt": null
+  },
+  {
+   "title": "Des prospections en attente de fouilles programmées sur le site d’Argentomagus à Argenton - lanouvellerepublique.fr",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPd2Y2UmU2dnBuM01tNlJUQzczM2ZzRTBGbkVUUmdROG1ZbmxOd21aV2ZWTUlHcm5rR3hBVVZ4Y3BXNUVUUkJWZS1RTWtlcDFRVGhweTlvd3RnOE45WnlKT0gwTGdpNF95WV9WaG5sVnA2TmFVamM4eTdDeHE2OEowZUN0aFdWdldCODhuVk1yRlFRanVNcFY2ZjZyYWhDSkNpVjN2ekVZb3FKRWlLMmEyWUVtQ3RLSU43RzNaZkp4T3M1LXhGd05PZzRjUzN6cUdPSlhiMnJPMzRaMkZwZF9SdTlLSmcxY3p0NzhGUFhISDA4cWw3cFE?oc=5",
+   "date": "2026-12-27T13:26:11+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Des prospections en attente de fouilles programmées sur le site d’Argentomagus à Argenton &nbsp;&nbsp; lanouvellerepublique.fr",
+   "doi": null,
+   "first_seen": "2026-12-27T17:23:47+00:00",
+   "alt": null
+  },
+  {
+   "title": "Général de Gaulle : son ancienne maison à Colombey-les-Deux-Églises a été classée monument historique avec l'accord de la famille - ladepeche.fr",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNblh6bEFTUVgxUlJtU2hMRzNlV050YktnZFVhMDBZcWNiSFh2Uk1KUHdCa0R1WXFMWHFNSndyWmZqdHA4VWRHd25CRWVEMDlaSlRSQmxhOEVMdlJ5YThLdHg4UXFuNTZWeEJPcnV4bGdkWE90NlNTOW9IcGVZV3puaWxaeEdITzkyYXRQWmp6N0VUUk1veHpGNVlrcTk5dHBzbjJyRTVLS0tXSG9mN0ZMSVluMWVnUUk0eHNmVFo0bW9hTFhhcEN5WVgydzNKY3BZTWhrUTNMS2RMd1NDNjRkb19MQWFPd1V4MU1iZWpwYXR5VmlUc0NmR1I0UHBTNTlxYnhkMXln?oc=5",
+   "date": "2026-12-27T13:20:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Général de Gaulle : son ancienne maison à Colombey-les-Deux-Églises a été classée monument historique avec l'accord de la famille &nbsp;&nbsp; ladepeche.fr",
+   "doi": null,
+   "first_seen": "2026-12-27T17:23:47+00:00",
+   "alt": null
+  },
+  {
+   "title": "L’Unesco lance un inventaire génétique inédit de la biodiversité marine",
+   "link": "https://www.sciencesetavenir.fr/nature-environnement/l-unesco-lance-un-inventaire-inedit-de-la-biodiversite-marine-grace-a-l-adn-environnemental_196953?xtor=RSS-15",
+   "date": "2026-12-27T13:00:00+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "L’Unesco a présenté en octobre 2026 un programme de suivi de la biodiversité marine. Il repose sur de simples relevés d'ADN dans l'eau de mer, coordonnés à l'échelle mondiale.",
+   "doi": null,
+   "first_seen": "2026-12-27T17:23:47+00:00",
+   "alt": null
+  },
   {
    "title": "Rome : alors qu'ils exploraient clandestinement le sous-sol de leur école, des lycéens découvrent une villa vieille de 1800 ans - Science et vie",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbHc0WlE0TkVSYkw4N1BsMkVnWUNiRjhkZGFBTjlBb3kwUUhwUDBaUmxDdXVYTW1MLXZGYkRSVnRZNldsYzRtVFlFRkZpYTJCaGFyMGMyOTJMUGNyQXd2NmZHekRjUXFCa2pXaG9HY21QOGRsaFl4TjBGVnVaUkI4dlVaOHRLZWxNaXk0XzBGYWxJbi1Qb0cxWkdEOVVhVDlUa1MxbEJGeVNTNTVzcXFnbm9iTk82ZjRlUTE2SVpETGJ5QjQxU2NRWUx4ZklKNHVlTXVfeEw5QzVpeF9kWlVfTTFNd0VkQTFjUkFSY2xGMVNUNWhqVjJ0dHEyLXBPaHlMaUlKZzNvSWlRQkE?oc=5",
@@ -19,7 +96,7 @@
    "alt": null
   },
   {
-   "title": "“You can't ignore the codpiece“: how did Tudor fashion become so shocking?",
+   "title": "“You can’t ignore the codpiece”: how did Tudor fashion become so shocking?",
    "link": "https://www.historyextra.com/period/tudor/tudor-nobles-fashion/",
    "date": "2026-12-27T11:26:03+00:00",
    "source": "BBC HistoryExtra",
@@ -93,6 +170,17 @@
    "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Cluny : l’abbaye et le musée seront gratuits le 3 janvier - La Voix de l'Ain",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2NnRkZ3RaVE9ndHd2a29sb1pBM1lZWk9OX0Rxa0xjUExRcVItb3gxMExNRnlLV253alppTXZ5c19JVlpsYjdweEI0WlhDTGdLaXZRSDZpMTA4Nm8wVHBaQmg1Mjd1ZFhFTlIweQ?oc=5",
+   "date": "2026-12-27T06:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Cluny : l’abbaye et le musée seront gratuits le 3 janvier &nbsp;&nbsp; La Voix de l'Ain",
+   "doi": null,
+   "first_seen": "2026-12-27T17:23:47+00:00",
    "alt": null
   },
   {
@@ -621,17 +709,6 @@
    "abstract": "The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.",
    "doi": null,
    "first_seen": "2026-12-24T12:33:54+00:00",
-   "alt": null
-  },
-  {
-   "title": "Cycle de conférences des amis du Musée d’Archéologie nationale - Hominides",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHU2WUkxNThrcXBDdXpDUDdZOEJ0a2JrX1NNckZUZG13VGJiNTdiUkZqTzY0MVdJOUpBem5qNEdocy15dzgzUm1iS1lFMFEtdllUS3JTNHRXd2dTa0lMUzN0VDdLTlNrLXhSZENXckRESW9iNkJ1djR6ME5FN1dBSWo4SWdHbEV4amJoZ2h6QTFrS0lrQTV6ZkhGY0t2bXJF?oc=5",
-   "date": "2026-12-24T09:55:10+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Cycle de conférences des amis du Musée d’Archéologie nationale &nbsp;&nbsp; Hominides",
-   "doi": null,
-   "first_seen": "2026-10-01T17:24:00+00:00",
    "alt": null
   },
   {
@@ -52042,6 +52119,17 @@
    "alt": null
   },
   {
+   "title": "Cycle de conférences des amis du Musée d’Archéologie nationale - Hominides",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHU2WUkxNThrcXBDdXpDUDdZOEJ0a2JrX1NNckZUZG13VGJiNTdiUkZqTzY0MVdJOUpBem5qNEdocy15dzgzUm1iS1lFMFEtdllUS3JTNHRXd2dTa0lMUzN0VDdLTlNrLXhSZENXckRESW9iNkJ1djR6ME5FN1dBSWo4SWdHbEV4amJoZ2h6QTFrS0lrQTV6ZkhGY0t2bXJF?oc=5",
+   "date": "2026-10-01T07:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Cycle de conférences des amis du Musée d’Archéologie nationale &nbsp;&nbsp; Hominides",
+   "doi": null,
+   "first_seen": "2026-10-01T17:24:00+00:00",
+   "alt": null
+  },
+  {
    "title": "Archéologie : un chantier de fouilles creuse l'histoire du Niolu - Corse Matin",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkRtMVlDTjZTVmlKX3VsNUhKMnpzNUZqLWM2UHkyOEhwRHoyQV8wODVMSlFlU0dvU3dMTUhjLWtuZlNBeXM5MFdubVV1WlhMRFVaWGkzVml1SzMzbXVlTGRWMW90T1BlUEJLZHJpT0xMeGNsaDRiaTVzSWlPU25UWG9NNW5GcmF5YW1naGJMdl9JVnhVN3pWYWtraDIyWE5PV29SSWpzUjdpUkozaGNaZDZqM1BrdjMteFcyNg?oc=5",
    "date": "2026-10-01T07:00:00+00:00",
@@ -54357,134 +54445,6 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Distribution and voltage dependence of ion channels shape single-neuron computations",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2610600123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceThe computations performed by a single neuron depend on the function and the subcellular localization of voltage-gated ion channels. We develop inDrosophilaa set of tools to map endogenous channels in genetically defined cells and ...",
-   "doi": "10.1073/pnas.2610600123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Loss of cerebral autoregulation drives abnormal perfusion patterns after stroke",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2534566123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceCerebral autoregulation is essential for maintaining stable brain perfusion, yet the vascular mechanisms that coordinate blood flow regulation across cerebrovascular networks remain incompletely understood. Using an in silico framework applied ...",
-   "doi": "10.1073/pnas.2534566123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Desulfinylation of the deubiquitinase USP7 by SRXN1 attenuates oxidative acute liver injury",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620180123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceProteinS-sulfinylation is a reversible oxidative cysteine modification, but its role in acute liver injury remains poorly understood. We identify sulfiredoxin-1 (SRXN1), a key regulator of proteinS-sulfinylation, as a critical ...",
-   "doi": "10.1073/pnas.2620180123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Loss of CsrA in Acinetobacter baumannii leads to lethal dysregulation of alanine metabolism",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2624702123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceIn the pathogenAcinetobacter baumannii, the posttranscriptional regulator CsrA is required for growth under certain environmental conditions, including rich growth media and infection-relevant conditions like human serum. However, CsrA is ...",
-   "doi": "10.1073/pnas.2624702123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Anthropic dévoile des investissements massifs avant son introduction en bourse",
-   "link": "https://www.sciencesetavenir.fr/high-tech/intelligence-artificielle/anthropic-parie-sur-une-revolution-de-l-ia-plus-profonde-que-celle-d-internet_195119?xtor=RSS-12",
-   "date": "2026-09-29T06:49:20+00:00",
-   "source": "Sciences et Avenir — Archéo & paléo",
-   "kind": "media",
-   "abstract": "Anthropic estime que l’intelligence artificielle pourrait transformer l’économie mondiale plus profondément que l’industrialisation, l’électricité et Internet. Son prospectus d’introduction en bourse dévoile aussi l’envers de cette ambition : des dépenses colossales dans le cloud et les infrastructures.",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "César avait-il raison? Une découverte sur l'île de la Cité à Paris confirme ses récits sur la Lutèce gauloise - magazine GEO",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMlkwMl9kQ2FzMFJobmJvODZiMG8xZHVuYUdwSzAta1RZNTZQMndDMnYtOHc3c3BkUTVkUHNlZVU5WWk1NTZfMTVOWXJ4S19YVjVpM2FXbGVfc2dtbVlrSUlSMTV4NUNYSV80VWxXSE85M2ZJcDdHRW5DYjRjNDVCUl9jcWxBcFlDM2NaRzFydUVvdGV5YWxVYm9qNWtNS3pFVkNhbEo2WS14ZkQwUEVaLUxHYk9YdTBwUHFQcTFMWTAxLVZJOXpsM2t1S2V0eEU?oc=5",
-   "date": "2026-09-29T03:38:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "César avait-il raison? Une découverte sur l'île de la Cité à Paris confirme ses récits sur la Lutèce gauloise &nbsp;&nbsp; magazine GEO",
-   "doi": null,
-   "first_seen": "2026-10-01T11:39:37+00:00",
-   "alt": null
-  },
-  {
-   "title": "Salies-du-Salat. Sur les traces de la Résistance, de Marsoulas à Verdun - ladepeche.fr",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM0NIOVRuT01MQ0pMX25LdDRwZ2JxbFhzZG9TWHZyNE9uYTh1M3dCTWF3YkJ0SWxXQWNuYXc2UEVMQkgyYUh1RDd4cGM5XzVjSEF6TjlBN0pFVVkyMGZ6NWNFeGJjWVBfSnZma2pXZVRCR215UDNjY3h4cTF1UFpFV2JaUGdqTF9oaWZadjlLaU1USHQ0X1BTOGNrVklQdlJvOUFFbQ?oc=5",
-   "date": "2026-09-29T03:15:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Salies-du-Salat. Sur les traces de la Résistance, de Marsoulas à Verdun &nbsp;&nbsp; ladepeche.fr",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "AI amplifies experts, not expertise",
-   "link": "https://www.nature.com/articles/s41562-026-02604-3",
-   "date": "2026-09-29T00:00:00+00:00",
-   "source": "Nature Human Behaviour",
-   "kind": "journal",
-   "abstract": "Nature Human Behaviour, Published online: 29 September 2026; doi:10.1038/s41562-026-02604-3 Acquiring knowledge and expertise is a long process. Today, artificial intelligence (AI) tools can amplify what people are able to do, but this may pose problems for the development of the next generation of experts, argues Sheng-Tun Li. Nature Human Behaviour, Published online: 29 September 2026; doi:10.1038/s41562-026-02604-3 Acquiring knowledge and expertise is a long process. Today, artificial intelligence (AI) tools can amplify what people are able to do, but this may pose problems for the development of the next generation of experts, argues Sheng-Tun Li.",
-   "doi": "10.1038/s41562-026-02604-3",
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-09-29T14:02:13+00:00"
    }
   }
  ]
