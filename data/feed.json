@@ -1,12 +1,232 @@
 {
- "generated_at": "2026-12-27T21:26:56+00:00",
+ "generated_at": "2026-12-28T14:27:28+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1344,
-  "media": 2656,
-  "new_this_run": 58
+  "journal": 1330,
+  "media": 2670,
+  "new_this_run": 55
  },
  "items": [
+  {
+   "title": "Safety on the Dig: Why First Aid Training is Essential for Modern Archaeologists",
+   "link": "https://popular-archaeology.com/article/safety-on-the-dig-why-first-aid-training-is-essential-for-modern-archaeologists/",
+   "date": "2026-12-28T14:24:30+00:00",
+   "source": "Popular Archaeology",
+   "kind": "media",
+   "abstract": "Archaeologists work around open trenches, sharp tools, heat and long drives to help. First aid training teaches a crew to spot an emergency, call for help and act in the minutes before paramedics arrive. It protects students, volunteers and seasoned excavators, and it keeps small injuries from turning serious. Why Does a Dig Site Need ... Read more &#187;",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Protéines et perte de poids",
+   "link": "https://www.sciencesetavenir.fr/nutrition/proteines-et-perte-de-poids-mieux-rassasie-muscles-preserves_197232?xtor=RSS-28",
+   "date": "2026-12-28T14:06:29+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Quand on vit avec une obésité et qu'on cherche à perdre du poids, on pense surtout à ce qu'il faut manger en moins.&nbsp;Mais ce que l'on garde dans son assiette compte tout autant. Les protéines, en particulier, jouent un double rôle : elles aident à se sentir rassasié, et elles protègent les muscles pendant la perte de poids. Voici ce que disent les études, combien en consommer et comment les intégrer simplement dans vos repas.",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "La génétique démontre que certaines races de chiens sont apparues dès le Moyen Âge",
+   "link": "https://www.sciencesetavenir.fr/archeo-paleo/levrier-teckel-pointer-comment-l-adn-permet-de-reecrire-l-histoire-des-races-canines_197230?xtor=RSS-4",
+   "date": "2026-12-28T14:02:02+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Des analyses ADN sur des chiens anciens révèlent que l’apparition de races génétiquement distinctes est plus précoce qu’on ne le croyait.",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Bits of straw reveal when China's Library Cave was sealed",
+   "link": "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html",
+   "date": "2026-12-28T13:20:01+00:00",
+   "source": "Phys.org — Archéologie & fossiles",
+   "kind": "media",
+   "abstract": "Whoever hid more than 60,000 manuscripts and artworks in a Buddhist cave in northwestern China took considerable trouble to make the doorway disappear. They walled it up, plastered over it and repainted the corridor outside.",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Radar reveals lost burial mounds beside Norway’s largest mound",
+   "link": "https://archaeologymag.com/2026/12/lost-burial-mounds-beside-raknehaugen/",
+   "date": "2026-12-28T12:53:03+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Archaeologists have discovered further areas of interest beneath the ground adjacent to Norway’s largest burial mound, Raknehaugen. Using ground-penetrating radar, they interpreted these as traces of now-destroyed burial mounds. A team carried out a non-intrusive scan of slightly more than three hectares in late November. A radar device fitted with 22 antennas, positioned 6.5 centimeters [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
+   "link": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
+   "date": "2026-12-28T12:45:00+00:00",
+   "source": "Smithsonian — History",
+   "kind": "media",
+   "abstract": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and a profile of a teenage inventor",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Did relocating beavers help spread the ancestor of the Finnish and Hungarian languages?",
+   "link": "https://archaeologymag.com/2026/12/relocating-beavers-finnish-hungarian-languages/",
+   "date": "2026-12-28T12:09:31+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "Finnish, Estonian, and Hungarian are among the roughly 40 to 50 languages grouped together under the Uralic family. Their common &#8220;mother&#8221; language probably originated in western Siberia, east of the Urals, and began to divide around 4,000 years ago. From here its various branches expanded predominantly to the west. Sampsa Holopainen and Terhi Honkola (both [&#8230;]",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Sur l'ISS, une troisième sortie dans l'espace sera nécessaire pour réparer le système de refroidissement",
+   "link": "https://www.sciencesetavenir.fr/espace/panne-sur-l-iss-sortie-spatiale-de-deux-astronautes-pour-une-reparation_197228?xtor=RSS-9",
+   "date": "2026-12-28T12:07:23+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Privée de l'un de ses deux circuits de refroidissement, la Station spatiale internationale (ISS) a dû éteindre ses équipements non essentiels. Deux astronautes viennent de passer plus de six heures dans le vide spatial pour remplacer la pompe en panne. Il faudra pourtant ressortir.",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Il y a 57 000 ans, en Charente, Néandertal retirait la chair de ses morts : les chercheurs remettent en question la piste du cannibalisme - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUU5HZUxBNWNib2pXZ3UzUTVJTlVkNk5RVklUdWJCQ002VkVTSVJSZ2Ixa1JaSzRqQ2NKbEJZOF9vMGlyeDR1TVgyMzFhSFd0dmtPZ3RYMk9GcjVZWVdTcG9qb09rR09BOWtBQ3g3TzlUN1VYTm5OVDhHaDJaekRYcDM1OU5PSmZMSnctQ05nWk94TFdwcEhCWU5LMU9meXJpVGlkc1BCQjhibVRqaXFRRTlnaVpzb19lRkY3aDZldGZlc0hYRVljNFNvUk5vMVZLYmJ6enZuVTA0aVFsTHFnYzU2c3VfXzFEMGdteW9ISVlsNzdMSVozcDVaeDNHVlZpcGlqS2UzQkN5NlNKMzdkdndWWS1xRS1ZYzVVcnhfV3o?oc=5",
+   "date": "2026-12-28T12:00:54+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Il y a 57 000 ans, en Charente, Néandertal retirait la chair de ses morts : les chercheurs remettent en question la piste du cannibalisme &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "À Pompéi, de mystérieux impacts pourraient dévoiler l’usage d’une arme de type “mitrailleuse” antique grecque - Science et vie",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdlZyT0RXOEdhSGk2VWVBR052ZENBMnVRdXJIQzUxY25hMTNPc2hNbzg5NXNEaUZtc0pRblZpak1IeVVXTm55QVpvREpfS2ZLNDBJZVAzd3RDamdZWWk5amFkMnF6SVE0d3pHS1ZhZTJscnJ3OUg0RmNfMVU4NTl1TEhTVHo0bUhPU3JPaW5lVDVyZG5ZR0RudFRMWXhDTGdfWXhGTDE3a3hjYWFWVzktSGk0UjRtbU1VVDhFcHBLcVU2SVVOVzVkOGFuVENfXzIyVDBDdTRIUktQUjRRMGJqenhFU1lIbU9SdG03X3RvS2VrVkk1LWNZ?oc=5",
+   "date": "2026-12-28T11:40:53+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "À Pompéi, de mystérieux impacts pourraient dévoiler l’usage d’une arme de type “mitrailleuse” antique grecque &nbsp;&nbsp; Science et vie",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "A 10-day week? The exhausting reality of daily life in ancient Egypt",
+   "link": "https://www.historyextra.com/period/ancient-egypt/life-in-ancient-egypt/",
+   "date": "2026-12-28T11:16:02+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "How did ordinary people get through the days in the time of the pharaohs? The archaeological evidence is relatively scarce, but you can catch glimpses of non-elite life if you look carefully When you think about ancient Egypt , pharaohs, pyramids and gold-covered sarcophagi immediately spring to mind. But these are symbols of a tiny minority – the Egyptian elite. In truth, most who laboured around the Nile wouldn’t have enjoyed gilded lives, but had to graft to survive. Speaking on the HistoryExtra podcast , Dr Campbell Price, curator of Egypt and Sudan at Manchester Museum, explains what the day-to-day life of your average Joe, or your average Amenhotep, may have been like in ancient Egypt. Lives washed away by the currents of time If we don’t have a clear picture of life in ancient Egypt , that’s hardly surprising. For a start, what we now call the ancient Egyptian era was actually 3,000 years long. Daily life changed over that time – a lot. “In the same way as things have changed in the last 30 years in the UK, imagine how much things changed in 3,000 years in Egypt,” Price says. Read more | “Impaled on a stake and left to die”: crime, punishment and law enforcement in ancient E…",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Un atelier de poterie découvert vieux de 2.000 ans ? Ce que révèlent les fouilles de Brive-Laroche - La Montagne",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYnFEc1MtQWEybndGTGpaZHZ3UnM2XzJhNzFuNW1NcXBmRS00b09YZTg1ZDJ2aDQ4ai1rV1lmYUYzMmFRMlpVaE5IYXJFLS02QjVzWWpsYlFLV19pa2xMdjY3dG05U2FCY1hvMkxmSlZMWm9iM29zWGduejBCQmpmMHYybDhURFQ0dWlpdHpFWUc3djFyd3g3VDJIbEg2bk9lSVlkbDEtYW5zQU0yalg3TzZQZGlzZ1VCY2Q5VmF0ZXFsYXZEeEp2SlhqV2Z4cTlZZjhMRGhkbnNqRjdTSmNrSWtEekxIRWNqVWpQTXI4LVdJc2YyUm1N?oc=5",
+   "date": "2026-12-28T10:51:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Un atelier de poterie découvert vieux de 2.000 ans ? Ce que révèlent les fouilles de Brive-Laroche &nbsp;&nbsp; La Montagne",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Le Rasonque, qui double la survie médiane face au cancer du pancréas, espéré en France dès janvier",
+   "link": "https://www.sciencesetavenir.fr/sante/cancer-du-pancreas-un-acces-accelere-au-rasonque-promis-en-france_197231?xtor=RSS-16",
+   "date": "2026-12-28T09:28:47+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Malgré des effets secondaires, le Rasonque suscite de l'espoir contre le cancer du pancréas métastatique : dans un essai clinique, il a doublé la durée médiane de survie des patients. Ce médicament pourrait arriver en France dès janvier, après l'avis de la Haute Autorité de santé.",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "RDC: l'épidémie d'Ebola a fait plus de 7.000 morts",
+   "link": "https://www.sciencesetavenir.fr/sante/rdc-l-epidemie-d-ebola-a-fait-plus-de-7-000-morts_197227?xtor=RSS-16",
+   "date": "2026-12-28T09:15:54+00:00",
+   "source": "Sciences et Avenir — Archéo & paléo",
+   "kind": "media",
+   "abstract": "Pas de trêve pour l'épidémie d'Ebola la plus meurtrière de l'histoire de la RDC. 7000 morts ont été répertoriés à ce jour. Une situation aggravée par la présence de nombreux groupes armés dans la région.",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Patrimoine : Le CNDRS dévoile nos richesses archéologiques - La gazette des Comores",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVnFTWUhFUWZUYno4cWQzRkdhZWcxVm9Vck5LSHlrcE9YNTd0bm5iN0oyaFgxam5fZU4zSUJ3TUlGQ3M5NzVNM2lTS1pPbm00NU1pZUI1cjNNVzB5UGw4TDZhQy1fYlNOTE5tNFUwR0hzVGZJb1M3R3ZuMDZjakdPaGJXdTRxOU1hNjV3VjdBeWh3eGpEZkpCOGVUa2FUMkFvNTZIbUVIUmdndjhHYzBYMFZ2N3BSMnlRQUZXMUxsaWx0b0hL?oc=5",
+   "date": "2026-12-28T08:28:20+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Patrimoine : Le CNDRS dévoile nos richesses archéologiques &nbsp;&nbsp; La gazette des Comores",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "The battle over medieval England's borders",
+   "link": "https://www.historyextra.com/membership/battle-over-medieval-england-borders-podcast/",
+   "date": "2026-12-28T08:24:33+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "From Alfred the Great to William the Conqueror, Ryan Lavelle tells the story of the formation of medieval England's frontiers It's a story shaped by Alfred the Great, Æthelstan and that powerful dyke-builder Offa – and, inevitably, William the Conqueror also had a role to play. In this episode, Ryan Lavelle talks to Spencer Mizen about the fraught – and sometimes bloody – formation of medieval England's borders, and reveals how that process was key to the idea of what it meant to be English.",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Daily Quiz: 28 December",
+   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+   "date": "2026-12-28T07:00:07+00:00",
+   "source": "BBC HistoryExtra",
+   "kind": "media",
+   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
+   "doi": null,
+   "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Bunker Archéologie : la réédition de l'œuvre de Paul Virilio - Presse Agence",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSzZVOExULUlFLTRHMm9iNmxMRnJCTTFWNERGdjZ0eTM3dUhYaC15ZmhtTHViblp4bmlQOGFvQzNxdHFGN0ZYLTFaNUlKTU1oZEltM2oycXA5ZzBlUVNtTDB0a0JxNldEcFp0amxMenpvYTJxaXhCQjAxNkxISW1wX05BY3VWYjY4YUJhWkh3SWczQWdERm03dEN0UU9SRjBOZUJiQnE1dFo?oc=5",
+   "date": "2026-12-28T06:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Bunker Archéologie : la réédition de l'œuvre de Paul Virilio &nbsp;&nbsp; Presse Agence",
+   "doi": null,
+   "first_seen": "2026-12-27T11:52:17+00:00",
+   "alt": null
+  },
+  {
+   "title": "INFOGRAPHIE | Archéologie: l'épave retrouvée était bien celle du navire de James Cook - Le Journal de Montréal",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUN4dlplbUFYdWxtNUdYZnJMT2o3bnJfZ3dCeXRqemxJU3IwU09JNWVvckVuVXM0TW05eTl2TzIzV214dWNTcTNxR2szblBRY19TaEMycDBGLWRHV2hxb1hGOEdRenZhR1RkVnNhNzFFX1FGV19SSXBZZlpKTEo1Y2Zid1VTTjY4QnlDSWZvbXFiRF9ZUnpBbHFjdWwtUlJXT0hnLVE2UHczNk05WmtmT19WMnlNUkdoYUZlMWlQV3lqbGd5N0E?oc=5",
+   "date": "2026-12-28T05:00:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "INFOGRAPHIE | Archéologie: l'épave retrouvée était bien celle du navire de James Cook &nbsp;&nbsp; Le Journal de Montréal",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
+  {
+   "title": "Histoires oubliées : l’Office de tourisme et ses secrets - ladepeche.fr",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUJVekJsWnBBcE5uVldTemVQRVNYQ3BKMzhvVEFOd3lqY0Z5b1AtY1RoVHNYdTNjQUxQNUkyckQ5aUpFOEU0NEJ5WWRjOF9BU2JBRmtNZFZqX29uNzI4ZUZ2XzVlNVJpN2hUV1VsV2xnT3NYaWNwcldTRTcxbGRMTFpsNE9UWDEzWVhUNlFVWkJyM29Sdno1TDdvOEhkc0dNMVJ6cg?oc=5",
+   "date": "2026-12-28T04:09:00+00:00",
+   "source": "Google News — archéologie (FR)",
+   "kind": "media",
+   "abstract": "Histoires oubliées : l’Office de tourisme et ses secrets &nbsp;&nbsp; ladepeche.fr",
+   "doi": null,
+   "first_seen": "2026-12-28T14:27:28+00:00",
+   "alt": null
+  },
   {
    "title": "En deux jours, cette méduse adulte peut retrouver sa forme juvénile : des chercheurs ont identifié les mécanismes de son immortalité - Science et vie",
    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQOWM2U1BWdG5KSWRoVXE4Q1V6NmJjeHNBa3A4RHVfZTR2VVg2U3FMQmt1ZDUycE1xQkhESndZM3ZaSHhuLU5zYjNiQ3Vkb09wVjZiRjRfendlRjB5TzVWRFBqUWo1THBUcHUxanVWVHpKcndrQ0tNQ19wUnNKSFo1M2lSNkNhaGtjS3hoLTNWS19pVTJ6cmhKSFNteUkxa2Z5YU5GdF9lQ3ItVmhKYW1fazVhWkVhMkxxaXkweGxOUGFyVjI5QUoyTGhzLWRXOHpfNzBSUUl1RUhqdHU2ZHJUNmloN0paZE1Rd29jeVJrTmFZZVFFX0VIT0RTNlZlNU9KVEdNbExVY1QzWFJCZjc5cjQwdWVEWWdUSExF?oc=5",
@@ -151,17 +371,6 @@
    "alt": null
   },
   {
-   "title": "Bunker Archéologie : la réédition de l'œuvre de Paul Virilio - Presse Agence",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSzZVOExULUlFLTRHMm9iNmxMRnJCTTFWNERGdjZ0eTM3dUhYaC15ZmhtTHViblp4bmlQOGFvQzNxdHFGN0ZYLTFaNUlKTU1oZEltM2oycXA5ZzBlUVNtTDB0a0JxNldEcFp0amxMenpvYTJxaXhCQjAxNkxISW1wX05BY3VWYjY4YUJhWkh3SWczQWdERm03dEN0UU9SRjBOZUJiQnE1dFo?oc=5",
-   "date": "2026-12-27T10:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Bunker Archéologie : la réédition de l'œuvre de Paul Virilio &nbsp;&nbsp; Presse Agence",
-   "doi": null,
-   "first_seen": "2026-12-27T11:52:17+00:00",
-   "alt": null
-  },
-  {
    "title": "Sommeil : quand l'IA cherche à déceler les signes annonciateurs de maladies",
    "link": "https://www.sciencesetavenir.fr/sante/quand-les-ia-lisent-l-avenir-dans-notre-sommeil_196958?xtor=RSS-16",
    "date": "2026-12-27T09:00:00+00:00",
@@ -192,17 +401,6 @@
    "abstract": "Les archéologues se trompaient depuis 200 ans : la chambre funéraire d'un pharaon vieille de 4 500 ans a enfin été découverte dans une pyramide égyptienne &nbsp;&nbsp; Science et vie",
    "doi": null,
    "first_seen": "2026-12-27T11:52:17+00:00",
-   "alt": null
-  },
-  {
-   "title": "Daily Quiz: 27 December",
-   "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-   "date": "2026-12-27T07:00:14+00:00",
-   "source": "BBC HistoryExtra",
-   "kind": "media",
-   "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
   },
   {
@@ -1566,7 +1764,7 @@
   {
    "title": "Châlons: une exposition où le musée lui-même fait de la magie - L'Hebdo du Vendredi",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVDRNNVpYVjRrOC1TOWFpUm9kbmhZamt2dTNvTnVTN3NjQ28yYnpOc0k1dDhFNVVUbkM5TUxSSVdobHcwdVN1ME9sbl9BZ3hhOGp2OFBXOGEtUTd4bDJTYXdhdzIxV0NQeGp5ZTN2SzNsLTZUTzJFdUYwNGh6YjQ1Y2FJSmR6ZmxjNl9aeEYyQnQ3dXFuZE0wV2xSek9sVXlvYlNfR2ttV2h0V1AwUGJQSzRTUXcwanBvQkxVeF95ZVU?oc=5",
-   "date": "2026-12-22T09:30:00+00:00",
+   "date": "2026-12-22T09:31:04+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "Châlons: une exposition où le musée lui-même fait de la magie &nbsp;&nbsp; L'Hebdo du Vendredi",
@@ -54104,316 +54302,6 @@
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
    "alt": null
-  },
-  {
-   "title": "Face au carnage dans les ruches, des apiculteurs démunis contre le frelon asiatique",
-   "link": "https://www.sciencesetavenir.fr/animaux/biodiversite/nous-subissons-la-menace-d-un-predateur-dont-tout-le-monde-se-fiche-des-apiculteurs-demunis-contre-le-frelon-asiatique_195122?xtor=RSS-26",
-   "date": "2026-09-29T07:05:52+00:00",
-   "source": "Sciences et Avenir — Archéo & paléo",
-   "kind": "media",
-   "abstract": "Filets, grillages électrifiés, pièges ... aucun dispositif contre le frelon asiatique ne semble pouvoir arrêter l'hécatombe dans les ruches, témoignent des apiculteurs des Alpes-Maritimes qui se sentent encore plus abandonnés \"que les éleveurs ovins face au loup\".",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Archéa (95) : un atelier sur les ossements animaux pour la Fête de la Science 2026 - Sortir à Paris",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRnZ6VmdlTzRaS0ZOM2U1Rk9SU2loaVVHam1peFBjV1c5WlROUk1hX05xUW5tNjl6S3Q2TFUzV2pwZlc2eDVDSDh6Z3ozU3J0RmZhcXMwTWRuUU1kV0hESVJkNEhVRWxEVzZlRmtDZ05MYlNxdVVtbWItQlNEdmZRZFlhY1FmY3Q4dkZGQ09iZFVQM2xtVTdMb1JjUW1jVjJCUjVKOE9GN2gyX3N5Smp3Q2ZOZHVTeGJKQVVLZnpwY1RBS3g0eXk2WjdjWjhLUERGWW5ueg?oc=5",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Archéa (95) : un atelier sur les ossements animaux pour la Fête de la Science 2026 &nbsp;&nbsp; Sortir à Paris",
-   "doi": null,
-   "first_seen": "2026-09-30T11:12:22+00:00",
-   "alt": null
-  },
-  {
-   "title": "Journées archéologiques transfrontalières 2026 de la vallée du Rhin supérieur - Ministère de la Culture",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0FudnpkZUUtdnNtVVdyY25nXy05TEdWUXhjTi1EX1VBRy04RXdNa1JsbUc3ZTZvcnBQd1hIVTlDMWZKTGo1d2hJSnl0M1Z1QnZxeHM4alhBRnVzNUdHbVM1VHI3OTN1endFd296YzNCUlk5dUJhdE9hYUpxSGVkQ0p4VWp1aFFNWmMwc01kbHJZVzlzX1dfNXdnSmd5SnU0SUFvSVJhSHFTYVRXVUdRT0JOSlYtQXRyLWFJUDgzQkx0RjdyR3k1YjJ1VExiaVZzdGczbmZBZ3k?oc=5",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Journées archéologiques transfrontalières 2026 de la vallée du Rhin supérieur &nbsp;&nbsp; Ministère de la Culture",
-   "doi": null,
-   "first_seen": "2026-10-01T11:39:37+00:00",
-   "alt": null
-  },
-  {
-   "title": "In This Issue",
-   "link": "https://www.pnas.org/doi/abs/10.1073/iti3926123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 39, September 2026.",
-   "doi": "10.1073/iti3926123?af=R",
-   "first_seen": "2026-10-02T16:40:07+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-02T16:40:07+00:00"
-   }
-  },
-  {
-   "title": "Saint-Sulpice-la-Pointe. Sur les traces des pionniers de l’archéologie tarnaise - ladepeche.fr",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWwtVUdVcXlvd2U5TDIyeTFqVzFwbWdMQmNZZFpfdlgwMTAyV3ZZMHBDTmZFZWpDbFhacUFVcU5Pd2d6RnFKR0U2VFlteHlLc0ZKcUh3UHVMMU9GLVdrTHgyOGZrWkNZQ1ZYc25NYmlfVkhYd1ZFcUhkX2NoakliWmUwTTItdWpMVGpWYS1mT2JiQVdIaG02bXNVcUhqei15T0dMeQ?oc=5",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Saint-Sulpice-la-Pointe. Sur les traces des pionniers de l’archéologie tarnaise &nbsp;&nbsp; ladepeche.fr",
-   "doi": null,
-   "first_seen": "2026-09-29T14:02:13+00:00",
-   "alt": null
-  },
-  {
-   "title": "Associative synaptic plasticity creates dynamic persistent activity",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2526156123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceNeurons and synapses interact through activity-dependent plasticity mechanisms. Here, we study a recurrent neural network in which ongoing plastic weight updates make small adjustments to static background connections. We show that the ...",
-   "doi": "10.1073/pnas.2526156123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Twisted Rényi negativity as a reliable proxy for mixed-state entanglement in fermionic systems",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2534602123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceEntanglement is a defining feature of quantum mechanics, yet quantifying it in realistic, finite-temperature environments (mixed states) remains a formidable challenge, particularly for fermionic systems like electrons in solids. A long-...",
-   "doi": "10.1073/pnas.2534602123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Chain organization of dimple-ended magnetite magnetosomes supports field-dependent cell linking in unicellular magnetotactic bacteria",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2615054123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceMagnetotactic bacteria are widely viewed as single-celled “living compasses” whose magnetosome chains orient along geomagnetic field lines. We describe a bacterium that produces comparatively large, dimple-ended magnetite magnetosomes that ...",
-   "doi": "10.1073/pnas.2615054123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Slc35a1-mediated endothelial sialylation controls the fate and integrity of the intestinal microvascular network in adult mice",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2601083123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceSlc35a1 transports activated sialic acids required for terminal glycan sialylation in the Golgi. Although endothelial cells are highly sialylated, whetherSlc35a1-dependent sialylation regulates vascular fate in adult tissues is unknown. Using ...",
-   "doi": "10.1073/pnas.2601083123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "PKD2-like proteins target Chlamydomonas PKD2 to distinct subciliary regions",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2524371123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceChlamydomonasPKD2 assembles into specific subciliary regions along the length and circumference of cilia. To establish this spatial pattern, PKD2 partners with several PKD2-like 5-transmembrane helix (5TMH) proteins. MST3 organizes PKD2 and ...",
-   "doi": "10.1073/pnas.2524371123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Healing cascades and infections in wounds monitored using a wearable sensor of gaseous flux",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2613824123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceLimited capabilities in continuous, quantitative assessment of a wound site create challenges in early diagnosis and effective management, particularly in cases of infection that rapidly progress before symptoms appear. Noncontact approaches ...",
-   "doi": "10.1073/pnas.2613824123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Biosynthetic origin of anticancer dolastatin 15 reveals a noncanonical NRPS architecture enabling 2-keto acid activation",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2615454123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceMarine natural products have inspired important medicines, yet for many compounds the producing organisms and biosynthetic genes remain unknown, limiting mechanistic understanding and biotechnological access. Here, we identify the marine ...",
-   "doi": "10.1073/pnas.2615454123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "The phenotypic landscape of the model firmicute Bacillus subtilis",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2619440123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceLarge-scale chemical genomics screens facilitate the characterization of genes by generating phenotypic data across a library of gene mutants. Here, using CRISPRi, we designed a compact pooled library targeting all genes inB. subtilisand ...",
-   "doi": "10.1073/pnas.2619440123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "The Ca2+ channel CYCLIC NUCLEOTIDE GATED CHANNEL13 regulates vasculature-mediated systemic Ca2+ and jasmonate signaling on herbivory",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2612869123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificancePlants must respond to insect herbivory by activating local and systemic immunity. Calcium (Ca2+) signaling plays a central role in this defense network, yet long-distance herbivory signaling inArabidopsisis largely attributed to glutamate ...",
-   "doi": "10.1073/pnas.2612869123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "The PKMYT1–ALDOA axis drives chemoresistance in cholangiocarcinoma by enhancing glycolysis and MRE11 lactylation",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623500123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceChemoresistance remains a major clinical challenge for the treatment of advanced cholangiocarcinoma (CCA). Gemcitabine combined with cisplatin serves as the standard first-line chemotherapy regimen for this disease, yet it yields limited ...",
-   "doi": "10.1073/pnas.2623500123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Reproducible cortical links between functional hierarchy, structure, and metabolism",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2614926123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceThe human cortex is organized along broad functional gradients, but it remains unclear whether these large-scale patterns are tied to underlying biology. We show that the brain’s principal functional hierarchy is reproducibly coupled to ...",
-   "doi": "10.1073/pnas.2614926123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Phosphoproteomic dysregulation promotes tumor proliferation in Cushing’s disease",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2528513123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceCushing’s disease (CD) causes significant morbidity and mortality despite best medical and surgical treatment. Surgery is the mainstay of treatment, but carries perioperative risks and is sometimes followed by recurrence. There is a paucity of ...",
-   "doi": "10.1073/pnas.2528513123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
-  },
-  {
-   "title": "Functional brain networks underlying approach–avoidance conflict processing in humans and rats",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2601203123?af=R",
-   "date": "2026-09-29T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 40, October 2026. SignificanceApproach–avoidance decisions are a core feature of everyday behavior and are disrupted in psychiatric conditions such as anxiety and addiction. Despite extensive research, how the brain resolves this conflict at the level of large-scale ...",
-   "doi": "10.1073/pnas.2601203123?af=R",
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-07T21:59:23+00:00"
-   }
   }
  ]
 }
