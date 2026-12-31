@@ -11,6 +11,7 @@ lorsqu'ils disparaissent du flux RSS d'origine.
 """
 
 import datetime as dt
+import html
 import json
 import pathlib
 import re
@@ -54,7 +55,7 @@ def clean_text(raw):
     """Retire le HTML, normalise les espaces, coupe si trop long."""
     if not raw:
         return ""
-    txt = WS_RE.sub(" ", TAG_RE.sub(" ", raw)).strip()
+    txt = WS_RE.sub(" ", html.unescape(TAG_RE.sub(" ", raw))).strip()
     if len(txt) < 40 or txt.lower().startswith("http"):
         return ""
     return txt[:1200] + ("\u2026" if len(txt) > 1200 else "")
@@ -106,7 +107,9 @@ def fetch_feed(name, url, kind):
             summary = summary + " " + entry["content"][0].get("value", "")
 
         items.append({
-            "title": WS_RE.sub(" ", entry.get("title", "(sans titre)")).strip(),
+            "title": WS_RE.sub(
+                " ", html.unescape(TAG_RE.sub(" ", entry.get("title", "(sans titre)")))
+            ).strip(),
             "link": link,
             "date": entry_date(entry),
             "source": name,
@@ -139,7 +142,7 @@ def fetch_page(name, url, kind, pattern):
 
     for m in link_re.finditer(resp.text):
         href = m.group(1).strip()
-        label = WS_RE.sub(" ", TAG_RE.sub(" ", m.group(2))).strip()
+        label = WS_RE.sub(" ", html.unescape(TAG_RE.sub(" ", m.group(2)))).strip()
         if not href or len(label) < 15:
             continue
         link = href if href.startswith("http") else origin + href
