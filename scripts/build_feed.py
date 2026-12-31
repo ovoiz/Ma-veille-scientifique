@@ -37,12 +37,15 @@ ABS_MAX_CALLS = 120         # plafond d'appels Crossref par execution
 ABS_MIN_LEN = 120           # en deca, un resume est juge inutilisable
 DOI_MAX_CALLS = 80          # plafond de recherches de DOI par execution
 DOI_MIN_RATIO = 0.90        # ressemblance minimale entre les deux titres
+PAGE_TITLE_MAX = 150        # au-dela, le titre d'une page est coupe
 CROSSREF_MAIL = ""          # facultatif : une adresse pour le "polite pool"
 
 UA = "Mozilla/5.0 (compatible; VeilleScientifique/1.0; +https://github.com/ovoiz/Ma-veille-scientifique)"
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'<>&\]\)]+")
 WEAK_ABS_RE = re.compile(r"^(publication date|source\s*:)", re.I)
 ABS_LEAD_RE = re.compile(r"^(abstract|r[ée]sum[ée]|highlights?)\s*[:.]?\s*", re.I)
+HEAD_RE = re.compile(r"<h[1-6][^>]*>(.*?)</h[1-6]>", re.I | re.S)
+BLOC_RE = re.compile(r"</(?:h[1-6]|p|div|span|strong|b|em)>|<br\s*/?>", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
 
@@ -131,6 +134,43 @@ def fetch_feed(name, url, kind):
     return items
 
 
+def plain(raw):
+    """HTML -> texte simple, entites comprises."""
+    return WS_RE.sub(" ", html.unescape(TAG_RE.sub(" ", raw or ""))).strip()
+
+
+def split_label(inner):
+    """Separe le titre du chapo dans le contenu d'un lien d'article.
+
+    Sur certaines pages (EurekAlert), le lien enveloppe a la fois le titre
+    et le resume. On prend le titre dans la balise de titrage quand il y en
+    a une, sinon on coupe au mot pres ; le reste devient le resume.
+    """
+    head = HEAD_RE.search(inner)
+    if head:
+        titre = plain(head.group(1))
+        reste = plain(HEAD_RE.sub(" ", inner))
+    else:
+        # Pas de balise de titrage : on coupe a la premiere frontiere de bloc,
+        # qui separe presque toujours le titre du chapo.
+        titre, reste = plain(inner), ""
+        coupe = BLOC_RE.search(inner)
+        while coupe:
+            t, r = plain(inner[:coupe.start()]), plain(inner[coupe.end():])
+            if 20 <= len(t) <= PAGE_TITLE_MAX and r:
+                titre, reste = t, r
+                break
+            coupe = BLOC_RE.search(inner, coupe.end())
+
+    if len(titre) > PAGE_TITLE_MAX:
+        coupe = titre.rfind(" ", 0, PAGE_TITLE_MAX)
+        if coupe < 40:
+            coupe = PAGE_TITLE_MAX
+        reste = (titre[coupe:].strip() + " " + reste).strip()
+        titre = titre[:coupe].rstrip(" .,;:—-") + "\u2026"
+    return titre, clean_text(reste)
+
+
 def fetch_page(name, url, kind, pattern):
     """Extrait les liens d'articles d'une page HTML (sources sans flux RSS)."""
     try:
@@ -151,7 +191,7 @@ def fetch_page(name, url, kind, pattern):
 
     for m in link_re.finditer(resp.text):
         href = m.group(1).strip()
-        label = WS_RE.sub(" ", html.unescape(TAG_RE.sub(" ", m.group(2)))).strip()
+        label, chapo = split_label(m.group(2))
         if not href or len(label) < 15:
             continue
         link = href if href.startswith("http") else origin + href
@@ -164,7 +204,7 @@ def fetch_page(name, url, kind, pattern):
             "date": None,
             "source": name,
             "kind": kind,
-            "abstract": "",
+            "abstract": chapo,
             "doi": None,
         })
 
