@@ -31,7 +31,7 @@ ALT_FRESH_DAYS = 45         # au-dela, on ne re-interroge plus (couverture figee
 ALT_PAUSE = 1.1             # secondes entre deux appels Altmetric (politesse)
 ALT_MAX_CALLS = 250         # plafond d'appels Altmetric par execution
 
-UA = "VeilleScientifique/1.0 (+https://github.com/)"
+UA = "Mozilla/5.0 (compatible; VeilleScientifique/1.0; +https://github.com/ovoiz/Ma-veille-scientifique)"
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'<>&\]\)]+")
 TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
@@ -330,4 +330,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
