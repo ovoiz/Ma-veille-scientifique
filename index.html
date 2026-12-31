@@ -41,6 +41,12 @@ header .stamp { margin-left: auto; font-size: .72rem; color: #8a7f74; font-famil
 .article-title { font-size: .9rem; font-weight: bold; color: #1e1a16; text-decoration: none; line-height: 1.45; }
 .article-title:hover { color: #8b4513; }
 .has-abstract { border-bottom: 1px dashed #b08050; }
+.hide-btn { float:right; margin-left:8px; border:none; background:none; cursor:pointer;
+            color:#b0a69c; font-size:17px; line-height:1; padding:0 2px; }
+.hide-btn:hover { color:#8b4513; }
+.article.is-hidden { opacity:.45; }
+.filter-note { font-size:13px; color:#8a7f74; margin:0 0 10px; font-style:italic; }
+.filter-note a { color:#8b4513; }
 .new-flag { font-size: .62rem; font-family: 'Courier New', monospace; background: #8b4513; color: #fff; padding: 1px 6px; border-radius: 3px; margin-right: 6px; vertical-align: 2px; letter-spacing: .05em; }
 .article-meta { font-size: .71rem; color: #8a7f74; margin-top: 5px; font-family: 'Courier New', monospace; }
 .source-badge { display: inline-block; font-size: .66rem; padding: 1px 7px; border-radius: 3px; background: #e8f0f8; color: #2a4a7f; border: 1px solid #bdd0e8; font-family: 'Courier New', monospace; margin-right: 6px; }
@@ -108,6 +114,9 @@ footer { text-align: center; font-size: .7rem; color: #bbb; padding: 1.5rem; fon
       <button class="filter-btn"        id="fd-7"     onclick="setDate('flux','7',this)">7 j</button>
       <button class="filter-btn"        id="fd-30"    onclick="setDate('flux','30',this)">30 j</button>
       <div class="sep"></div>
+      <button class="filter-btn active" id="fn-flux"  onclick="toggleNoise()"
+              title="Masquer ou afficher les articles écartés par les règles de tri">Tri actif</button>
+      <div class="sep"></div>
       <input class="search-box" id="q-flux" placeholder="Filtrer par mot-clé…" oninput="render('flux')">
     </div>
     <div class="stats" id="stats-flux"></div>
@@ -122,6 +131,9 @@ footer { text-align: center; font-size: .7rem; color: #bbb; padding: 1.5rem; fon
       <button class="filter-btn"        id="md-today" onclick="setDate('media','1',this)">Aujourd'hui</button>
       <button class="filter-btn"        id="md-7"     onclick="setDate('media','7',this)">7 j</button>
       <button class="filter-btn"        id="md-30"    onclick="setDate('media','30',this)">30 j</button>
+      <div class="sep"></div>
+      <button class="filter-btn active" id="fn-media" onclick="toggleNoise()"
+              title="Masquer ou afficher les articles écartés par les règles de tri">Tri actif</button>
       <div class="sep"></div>
       <input class="search-box" id="q-media" placeholder="Filtrer par mot-clé…" oninput="render('media')">
     </div>
@@ -187,12 +199,49 @@ let SOURCES = { journal: [], media: [] };
 let cov = 'all', dFlux = 'all', dMedia = 'all';
 let shown = { flux: 60, media: 60 };
 let lastVisit = 0;
+let noise  = true;                 // true = regles d'exclusion actives
+let hidden = new Set();            // articles masques a la main
+
+// ═══ Regles d'exclusion ══════════════════════════════════════════════
+// Modifiables librement. Chaque regle porte un nom (affiche nulle part,
+// il sert a s'y retrouver) et une expression reguliere appliquee au TITRE.
+// Le bouton « Tout afficher » les desactive toutes d'un coup : rien n'est
+// jamais perdu, seulement range hors de vue.
+const EXCLUSIONS = [
+  { nom: 'non-articles',
+    motif: /^(editorial board|in this issue|table of contents|contents|front matter|back matter|masthead|index)\b/i },
+  { nom: 'comptes rendus de livres',
+    motif: /\bisbn\b|\b\d{2,4}\s*pp\.|\bpp\.\s*\d/i },
+  { nom: 'retrospectives « En 20XX »',
+    motif: /^en\s+(19|20)\d{2}\b/i },
+  { nom: 'bilans de fin d\'annee',
+    motif: /(d[ée]couvertes?[^.]{0,30}(de\s+)?20\d{2}\b|l['’]ann[ée]e\s+20\d{2}|(stories|finds|achievements|discoveries)[^.]{0,20}of\s+20\d{2}\b|revealed in 20\d{2}\b)/i },
+  { nom: 'agendas, expositions, colloques',
+    motif: /(exposition|vernissage|conf[ée]rence|colloque|s[ée]minaire|rencontres? arch[ée]ologiques|journ[ée]es? (du|de la|de l['’]|d['’])|appel [àa] (communication|contribution)|visite guid[ée]e|assises)/i },
+  { nom: 'fiscalite et droit de l\'archeologie preventive',
+    motif: /(redevance|taxe d['’]arch[ée]ologie|fiscalit[ée])/i },
+  // La plus risquee des regles : elle ne vise que des taxons non humains
+  // explicitement nommes. Un outil taille dans un os de dinosaure serait
+  // un scoop, pas du bruit — d'ou le bouton « Tout afficher ».
+  { nom: 'paleontologie non humaine',
+    motif: /(dinosaure?s?|tyrannosaur|v[ée]lociraptor|pt[ée]rosaur|pl[ée]siosaur|trilobite|ammonite|m[ée]duse|crocodilien)/i },
+];
+
+function isNoise(it) {
+  const t = it.title || '';
+  return EXCLUSIONS.some(r => r.motif.test(t));
+}
 
 // ═══ Chargement ══════════════════════════════════════════════════════
 async function boot() {
   // Mémoriser la visite précédente AVANT de l'écraser
   lastVisit = parseInt(localStorage.getItem('veille_last_visit') || '0', 10);
   try { localStorage.setItem('veille_last_visit', Date.now()); } catch (e) {}
+  try {
+    noise  = localStorage.getItem('veille_noise') !== '0';
+    hidden = new Set(JSON.parse(localStorage.getItem('veille_hidden') || '[]'));
+  } catch (e) {}
+  syncNoiseBtns();
 
   document.getElementById('status-flux').innerHTML =
     '<span class="spinner"></span>Chargement du relevé…';
@@ -246,13 +295,17 @@ function isCovered(it) {
   const a = it.alt;
   return !!(a && ((a.outlets && a.outlets.length) || a.msm > 0 || a.blogs > 0));
 }
-function select(pane) {
+function select(pane, raw) {
   const days = pane === 'flux' ? dFlux : dMedia;
   const q = (document.getElementById('q-' + pane).value || '').trim().toLowerCase();
   const now = Date.now();
 
   return DATA.items.filter(it => {
     if (it.kind !== (pane === 'flux' ? 'journal' : 'media')) return false;
+    if (!raw) {
+      if (hidden.has(it.link)) return false;
+      if (noise && isNoise(it)) return false;
+    }
     if (days !== 'all') {
       const age = (now - refDate(it).getTime()) / 86400000;
       if (age > parseFloat(days)) return false;
@@ -275,8 +328,11 @@ function esc(s) {
                   .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
 
-function cardHtml(it) {
+function cardHtml(it, pane) {
   const isJournal = it.kind === 'journal';
+  const hid = hidden.has(it.link);
+  const hideBtn = `<button class="hide-btn" title="${hid ? 'Réafficher cet article' : 'Masquer cet article'}"`
+                + ` onclick="toggleHide('${encodeURIComponent(it.link)}')">${hid ? '↩' : '×'}</button>`;
   const fresh = it.first_seen && new Date(it.first_seen).getTime() > lastVisit && lastVisit > 0;
   const d = it.date ? new Date(it.date) : null;
   const dateTxt = d ? d.toLocaleDateString('fr-FR', { day:'numeric', month:'short', year:'numeric' }) : '';
@@ -309,8 +365,8 @@ function cardHtml(it) {
     }
   }
 
-  return `<div class="article${fresh ? ' is-new' : ''}">
-    ${fresh ? '<span class="new-flag">NOUVEAU</span>' : ''}${title}
+  return `<div class="article${fresh ? ' is-new' : ''}${hid ? ' is-hidden' : ''}">
+    ${hideBtn}${fresh ? '<span class="new-flag">NOUVEAU</span>' : ''}${title}
     <div class="article-meta"><span class="source-badge${isJournal ? '' : ' media'}">${esc(it.source)}</span>${dateTxt}${doiLink}${altLink}</div>
     ${coverage}
   </div>`;
@@ -318,6 +374,12 @@ function cardHtml(it) {
 
 function render(pane) {
   const items = select(pane);
+  const masked = select(pane, true).length - items.length;
+  const note = masked > 0
+    ? `<div class="filter-note">${masked} article(s) écarté(s)`
+      + ` · <a href="#" onclick="toggleNoise();return false;">`
+      + (noise ? 'tout afficher' : 'revenir au tri') + `</a></div>`
+    : '';
   const listEl = document.getElementById('list-' + pane);
   const statEl = document.getElementById('stats-' + pane);
 
@@ -332,14 +394,38 @@ function render(pane) {
   }
 
   if (!items.length) {
-    listEl.innerHTML = '<div class="empty">Aucun article pour ces critères.</div>';
+    listEl.innerHTML = note + '<div class="empty">Aucun article pour ces critères.</div>';
     return;
   }
   const slice = items.slice(0, shown[pane]);
-  listEl.innerHTML = slice.map(cardHtml).join('')
+  listEl.innerHTML = note + slice.map(it => cardHtml(it, pane)).join('')
     + (items.length > slice.length
        ? `<button class="more-btn" onclick="shown.${pane}+=60;render('${pane}')">Afficher 60 de plus (${items.length - slice.length} restants)</button>`
        : '');
+}
+
+function toggleNoise() {
+  noise = !noise;
+  try { localStorage.setItem('veille_noise', noise ? '1' : '0'); } catch (e) {}
+  syncNoiseBtns();
+  shown.flux = 60; shown.media = 60;
+  render('flux'); render('media');
+}
+
+function syncNoiseBtns() {
+  ['fn-flux', 'fn-media'].forEach(id => {
+    const b = document.getElementById(id);
+    if (!b) return;
+    b.textContent = noise ? 'Tri actif' : 'Tout afficher';
+    b.classList.toggle('active', noise);
+  });
+}
+
+function toggleHide(enc) {
+  const link = decodeURIComponent(enc);
+  if (hidden.has(link)) hidden.delete(link); else hidden.add(link);
+  try { localStorage.setItem('veille_hidden', JSON.stringify([...hidden])); } catch (e) {}
+  render('flux'); render('media');
 }
 
 function stat(label, value) {
