@@ -1,12 +1,34 @@
 {
- "generated_at": "2026-12-31T14:43:21+00:00",
+ "generated_at": "2026-12-31T14:51:43+00:00",
  "counts": {
   "total": 4000,
-  "journal": 1331,
-  "media": 2669,
-  "new_this_run": 307
+  "journal": 1333,
+  "media": 2667,
+  "new_this_run": 110
  },
  "items": [
+  {
+   "title": "Land of opportunity? Settling and social organization of the early Corded Ware groups in Central Jutland, Denmark",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0278416526000723?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Anthropological Archaeology",
+   "kind": "journal",
+   "abstract": "Publication date: December 2026 Source: Journal of Anthropological Archaeology, Volume 84 Author(s): Niels N. Johannsen, Simon K. Nielsen, Anne B. Nielsen, Morten F. Mortensen, Jonatan B. Rose",
+   "doi": null,
+   "first_seen": "2026-12-31T14:51:43+00:00",
+   "alt": null
+  },
+  {
+   "title": "Population pressure as a deterrent to hierarchical development in early complex societies: examples from central Panama",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0278416526000693?dgcid=rss_sd_all",
+   "date": null,
+   "source": "Journal of Anthropological Archaeology",
+   "kind": "journal",
+   "abstract": "Publication date: December 2026 Source: Journal of Anthropological Archaeology, Volume 84 Author(s): C. Adam Berrey",
+   "doi": null,
+   "first_seen": "2026-12-31T14:51:43+00:00",
+   "alt": null
+  },
   {
    "title": "How did Byzantine churches near the Dead Sea get their marble?",
    "link": "https://archaeologymag.com/2026/12/byzantine-churches-near-the-dead-sea-get-marble/",
@@ -13198,7 +13220,15 @@
    "abstract": "An analysis of gold artefacts from Colombia suggests that the ritual traditions later associated with the legend of El Dorado may have involved broader sections of Muisca society rather than being controlled exclusively by elites. This content was originally published on www.heritagedaily.com - © 2023 - HeritageDaily An analysis of gold artefacts from Colombia suggests that the ritual traditions later associated with the legend of El Dorado may have involved broader sections of Muisca society rather than being controlled exclusively by elites. Researchers examined collections of gold objects, emeralds and ceramics deposited at Divino Niño, a Muisca votive site in Colombia. The assemblages include human and animal figurines made from precious metals, alongside unusual ceramic vessels and objects interpreted as having been used during ritual activities. According to the study, differences in manufacturing techniques and craftsmanship indicate that individual offerings were produced by multiple artisans rather than by a small group of specialised craftspeople working under centralised control. Gold offerings to the gods Researchers studied the artefacts using techniques including opti…",
    "doi": "10.1007/s12520-026-02583-6",
    "first_seen": "2026-12-31T14:43:21+00:00",
-   "alt": null
+   "alt": {
+    "score": 0,
+    "outlets": [],
+    "msm": 0,
+    "blogs": 0,
+    "tweets": 0,
+    "url": "",
+    "checked_at": "2026-12-31T14:51:43+00:00"
+   }
   },
   {
    "title": "Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland",
@@ -54128,28 +54158,6 @@
     "url": "",
     "checked_at": "2026-10-16T09:54:10+00:00"
    }
-  },
-  {
-   "title": "Des signes de \"morts violentes\" récemment identifiés sur des crânes inhumés dans une nécropole royale égyptienne - Geo.fr",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa1p4UVZ4T3d5U3hINkEycXh2U2VVZkJUUExwcC1KdTYxaG05TnFmaUx0b1JHc1E0OUhfUzVqLXlOVTRIX0tvcUJNbUoxeWx5Z0kzNmdSLW9yc2FsRUhtNDU0d2Rha2hZY25RTjVPYW45NzVfRzZ0d1pGUTR0cTd5Tl9DeER3UzlIMjFQQlpDVFNoaEc0cEJHQ2o2TXpRNUxZTlBJeUo3VkVaZUZtTnV3eTZLQllCbGstVVhhcVhJV2V6dGlqVkxDeHA2YlQ1bWRZZnRCVngzdDNjS3FCQWc?oc=5",
-   "date": "2026-10-07T03:36:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Des signes de \"morts violentes\" récemment identifiés sur des crânes inhumés dans une nécropole royale égyptienne &nbsp;&nbsp; Geo.fr",
-   "doi": null,
-   "first_seen": "2026-10-09T11:56:44+00:00",
-   "alt": null
-  },
-  {
-   "title": "Loubressac. Film sur la tragédie de Gabaudet - ladepeche.fr",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdkMycTFnOTRNa0l0c1ZLMDZqUUdYVThoR2t4OEo5Qmg5U0xPS05RRjNZZjFUVkVKVXMyNEtSV044bHViR2JfSmlJTjV4N3VMUS10MEJWWGlrdG92MDJxQ1FHX2MzTE5MU0g3YzduU0ZoVHNRZUxLdVpwOFVrVlFISVppdlprazZk?oc=5",
-   "date": "2026-10-07T03:15:00+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Loubressac. Film sur la tragédie de Gabaudet &nbsp;&nbsp; ladepeche.fr",
-   "doi": null,
-   "first_seen": "2026-10-07T11:49:51+00:00",
-   "alt": null
   }
  ]
 }
