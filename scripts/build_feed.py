@@ -11,6 +11,7 @@ lorsqu'ils disparaissent du flux RSS d'origine.
 """
 
 import datetime as dt
+import difflib
 import html
 import json
 import pathlib
@@ -31,9 +32,17 @@ ALT_RECHECK_HOURS = 24      # delai minimal avant de re-interroger Altmetric
 ALT_FRESH_DAYS = 45         # au-dela, on ne re-interroge plus (couverture figee)
 ALT_PAUSE = 1.1             # secondes entre deux appels Altmetric (politesse)
 ALT_MAX_CALLS = 250         # plafond d'appels Altmetric par execution
+ABS_PAUSE = 0.4             # secondes entre deux appels Crossref (politesse)
+ABS_MAX_CALLS = 120         # plafond d'appels Crossref par execution
+ABS_MIN_LEN = 120           # en deca, un resume est juge inutilisable
+DOI_MAX_CALLS = 80          # plafond de recherches de DOI par execution
+DOI_MIN_RATIO = 0.90        # ressemblance minimale entre les deux titres
+CROSSREF_MAIL = ""          # facultatif : une adresse pour le "polite pool"
 
 UA = "Mozilla/5.0 (compatible; VeilleScientifique/1.0; +https://github.com/ovoiz/Ma-veille-scientifique)"
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'<>&\]\)]+")
+WEAK_ABS_RE = re.compile(r"^(publication date|source\s*:)", re.I)
+ABS_LEAD_RE = re.compile(r"^(abstract|r[ée]sum[ée]|highlights?)\s*[:.]?\s*", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
 
@@ -188,6 +197,111 @@ def ingest(store, items, stamp):
     return new
 
 
+def norm_doi(doi):
+    """Nettoie un DOI : minuscules, sans parametres ni ponctuation finale."""
+    if not doi:
+        return ""
+    return re.split(r"[?#]", doi.strip().lower())[0].rstrip(".,;:)")
+
+
+def weak_abstract(item):
+    """Le resume de cet article est-il absent ou inutilisable ?"""
+    a = (item.get("abstract") or "").strip()
+    if not a or WEAK_ABS_RE.match(a):
+        return True
+    return len(a) < ABS_MIN_LEN
+
+
+def _flat(s):
+    """Titre reduit a l'essentiel, pour comparer deux libelles."""
+    return WS_RE.sub(" ", re.sub(r"[^a-z0-9 ]+", " ", (s or "").lower())).strip()
+
+
+def crossref_doi_by_title(title, journal):
+    """Retrouve le DOI d'un article a partir de son titre. None si doute.
+
+    Les flux ScienceDirect ne portent aucun DOI : sans lui, ni lien DOI ni
+    suivi Altmetric. Crossref sait le retrouver, a condition de verifier
+    que le titre trouve est bien le meme — sinon on prefere ne rien mettre.
+    """
+    params = {"query.bibliographic": title, "rows": 5,
+              "select": "DOI,title,container-title"}
+    if CROSSREF_MAIL:
+        params["mailto"] = CROSSREF_MAIL
+    try:
+        r = requests.get("https://api.crossref.org/works", timeout=20,
+                         headers={"User-Agent": UA}, params=params)
+    except Exception:                             # noqa: BLE001
+        return None
+    if r.status_code != 200:
+        return None
+    try:
+        found = (r.json().get("message") or {}).get("items") or []
+    except ValueError:
+        return None
+
+    want, want_j = _flat(title), _flat(journal)
+    for it in found:
+        got = _flat((it.get("title") or [""])[0])
+        if not got:
+            continue
+        if difflib.SequenceMatcher(None, want, got).ratio() < DOI_MIN_RATIO:
+            continue
+        if want_j:
+            revues = [_flat(c) for c in (it.get("container-title") or [])]
+            if revues and not any(want_j in c or c in want_j for c in revues):
+                continue
+        return it.get("DOI")
+    return None
+
+
+def crossref_abstract(doi):
+    """Va chercher le resume depose chez Crossref. None si absent."""
+    url = "https://api.crossref.org/works/" + requests.utils.quote(doi, safe="")
+    params = {"mailto": CROSSREF_MAIL} if CROSSREF_MAIL else None
+    try:
+        r = requests.get(url, timeout=20, headers={"User-Agent": UA}, params=params)
+    except Exception:                             # noqa: BLE001
+        return None
+    if r.status_code != 200:
+        return None
+    try:
+        raw = (r.json().get("message") or {}).get("abstract")
+    except ValueError:
+        return None
+    if not raw:
+        return None
+    txt = ABS_LEAD_RE.sub("", clean_text(raw))
+    return txt or None
+
+
+def abstracts_from_reprises(items):
+    """Pour une fiche de revue sans resume, reprendre celui d'un item media
+    portant le meme DOI. Cout : zero appel reseau."""
+    best = {}
+    for it in items:
+        if it.get("kind") != "media":
+            continue
+        doi = norm_doi(it.get("doi"))
+        a = (it.get("abstract") or "").strip()
+        if not doi or len(a) < ABS_MIN_LEN:
+            continue
+        if doi not in best or len(a) > len(best[doi][0]):
+            best[doi] = (a, it.get("source") or "")
+
+    filled = 0
+    for it in items:
+        if it.get("kind") != "journal" or not weak_abstract(it):
+            continue
+        hit = best.get(norm_doi(it.get("doi")))
+        if not hit:
+            continue
+        it["abstract"] = hit[0]
+        it["abs_src"] = "reprise : " + hit[1]
+        filled += 1
+    return filled
+
+
 def altmetric(doi):
     """Interroge l'API Altmetric. None si absent ou en erreur."""
     try:
@@ -294,7 +408,45 @@ def main():
     items = items[:MAX_ITEMS]
     print(f"Apres elagage : {len(items)} articles")
 
-    # --- 4. Altmetric ---------------------------------------------------
+    # --- 4. DOI manquants (flux ScienceDirect) ---------------------------
+    doi_calls, doi_found = 0, 0
+    for item in items:
+        if doi_calls >= DOI_MAX_CALLS:
+            break
+        if item.get("kind") != "journal" or item.get("doi") or item.get("doi_tried"):
+            continue
+        if len(item.get("title") or "") < 25:
+            continue
+        doi = crossref_doi_by_title(item["title"], item.get("source"))
+        item["doi_tried"] = True
+        doi_calls += 1
+        if doi:
+            item["doi"] = doi
+            doi_found += 1
+        time.sleep(ABS_PAUSE)
+    print(f"DOI retrouves : {doi_found} / {doi_calls} recherches")
+
+    # --- 5. Resumes manquants -------------------------------------------
+    filled = abstracts_from_reprises(items)
+    cr_calls = 0
+    for item in items:
+        if cr_calls >= ABS_MAX_CALLS:
+            break
+        if item.get("kind") != "journal" or item.get("abs_tried"):
+            continue
+        if not item.get("doi") or not weak_abstract(item):
+            continue
+        txt = crossref_abstract(norm_doi(item["doi"]))
+        item["abs_tried"] = True
+        cr_calls += 1
+        if txt:
+            item["abstract"] = txt
+            item["abs_src"] = "Crossref"
+            filled += 1
+        time.sleep(ABS_PAUSE)
+    print(f"Resumes recuperes : {filled} (dont {cr_calls} interrogations Crossref)")
+
+    # --- 6. Altmetric ---------------------------------------------------
     calls = 0
     for item in items:
         if calls >= ALT_MAX_CALLS:
@@ -312,7 +464,7 @@ def main():
         time.sleep(ALT_PAUSE)
     print(f"Appels Altmetric : {calls}")
 
-    # --- 5. Ecrire -------------------------------------------------------
+    # --- 7. Ecrire -------------------------------------------------------
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "generated_at": stamp,
