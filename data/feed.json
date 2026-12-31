@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T14:51:43+00:00",
+ "generated_at": "2026-12-31T15:11:12+00:00",
  "counts": {
   "total": 4000,
   "journal": 1333,
   "media": 2667,
-  "new_this_run": 110
+  "new_this_run": 150
  },
  "items": [
   {
@@ -17749,6 +17749,127 @@
    "abstract": "À l’approche de la présidentielle de 2027, 300 experts et 141 associations dévoilent 12 propositions pour faire de l’alimentation saine et durable une priorité politique.",
    "doi": null,
    "first_seen": "2026-12-01T23:57:16+00:00",
+   "alt": null
+  },
+  {
+   "title": "Editorial: Archaeological theory in a complex world",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10474?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10474?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Pleistocene poisoned arrows—or stuck at Stellmoor?",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10403?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "Current debate about the origins of bowhunting is polarised. Some researchers look to the Pleistocene, working with proxy evidence without expecting deep-time organic preservation. Others maintain that macro-organic remains, such as the Holocene arrow shafts from Stellmoor, Germany, represent the only acceptable, and the earliest, direct evidence for bow-and-arrow technology. Here, the author argues for a wider evidentiary stance, evaluating recent critiques of the Pleistocene paradigm in light of new organic molecular results, combined with use-wear, morpho-ballistics, real-life hunting authentication and adaptive explanation, to decisively shift thinking about the origins of bowhunting beyond Stellmoor.",
+   "doi": "10.15184/aqy.2026.10403?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Elephant and gelatine: a response to Lombard",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10441?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10441?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Finding bowhunting in the Global South: a response to Lombard",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10440?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10440?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Aiming beyond Stellmoor with targeted comparisons: a response to Lombard",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10445?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10445?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Microlithic bowhunting: becoming unstuck from single-stranded paradigms",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10477?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10477?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Libby W. Cowgill & Scott D. Maddux (ed.). 2026. Neandertal skeletal anatomy: form, function and paleobiology. Cambridge: Cambridge University Press; 978-1-107-17046-9 hardback £60.",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10457?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10457?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "New Book Chronicle: Approaches to study settlement patterns in the landscape",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10471?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10471?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Books received",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10472?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10472?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "AQY volume 100 issue 414 Cover and Front matter",
+   "link": "https://dx.doi.org/10.15184/aqy.2025.10200?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2025.10200?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "AQY volume 100 issue 414 Cover and Back matter",
+   "link": "https://dx.doi.org/10.15184/aqy.2025.10201?rft_dat=source%3Ddrss",
+   "date": "2026-12-01T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2025.10201?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
    "alt": null
   },
   {
@@ -45466,6 +45587,72 @@
    }
   },
   {
+   "title": "China’s 2025 ‘Top 10 Archaeological Discoveries’",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10446?rft_dat=source%3Ddrss",
+   "date": "2026-10-21T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10446?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Excavations of the city of Shimao and its monuments",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10458?rft_dat=source%3Ddrss",
+   "date": "2026-10-21T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10458?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Vidula Jayaswal. 2025. Aspects of early history of India: a tribute to Indologists. New Delhi: Primus; 078-93-7033-629-2 hardback ₹1450.",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10453?rft_dat=source%3Ddrss",
+   "date": "2026-10-21T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10453?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Frank Muyard & Yi-Chang Liu (ed). 2025. Maritime exchange and localization across the South China Sea, 500 BC–AD 500. Paris: École française d’Extrême-Orient; 978-2-85539-274-5 paperback €40.",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10451?rft_dat=source%3Ddrss",
+   "date": "2026-10-21T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10451?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Alice E. Blackwell, Fraser Hunter, Andreas Rau & Martin Goldberg (ed.). 2025. Silver beyond empire: the transition between late Roman and early medieval Europe. Leiden: Sidestone; paperback €80 online OpenAccess https://doi.org/10.59641/k1n7h8i9j0",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10452?rft_dat=source%3Ddrss",
+   "date": "2026-10-21T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10452?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
+   "title": "Mike Pitts. 2025. Island at the end of the world: the forgotten history of Easter Island. London: Bloomsbury; 978-1-5266-6724-3 hardback £25.",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10450?rft_dat=source%3Ddrss",
+   "date": "2026-10-21T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10450?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
    "title": "Colloque « Cinéma et Archéologie » - Le Louvre",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zbUtrWUo3b3JQb2M5Tkh3WVN4WlJqdDJObGdWVF9yMWV4cUJ4ZXhIU0J0alE1UzFXYnl0Y0lmZzB4bW5ScU9iM1hPckJMQ1dZSlhfVlZrMWR2aDlTT1pvUkZUTW5zNFBFQ2o0?oc=5",
    "date": "2026-10-20T23:49:19+00:00",
@@ -47282,6 +47469,17 @@
    "abstract": "During the Archaic and Classical periods, the establishment of Greek colonies in the Mediterranean region resulted in new, hybrid cultures. Weaning and early life diets reflect childhood experiences and cultural transmission. Here, the stable nitrogen and carbon isotopic ratios (δ 15 N, δ 13 C) from bone collagen of fifty-eight subadults and twenty-seven adult females from the Greek colony of Himera in Sicily are used to estimate the age of weaning and the nature of complementary foods. Bayesian analysis shows that weaning typically began at 3–4 months and was completed by 3.5–4 years. While a weaning ‘curve’ is detected at Himera, there is much variation, suggesting adherence to some shared norms but also individualized decisions about the diets of infants and children. This study expands our knowledge of Greek childhood and sheds light on the treatment of children within a culturally complex colonial setting.",
    "doi": "10.1017/eaa.2025.10023?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-21T13:07:31+00:00",
+   "alt": null
+  },
+  {
+   "title": "Crafting power in Kush: faience production and state control in the Napatan region",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10434?rft_dat=source%3Ddrss",
+   "date": "2026-10-19T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "Sanam Temple lies in the heart of Napata, the capital of the Kushite Empire in the first millennium BCE. Excavations at the temple (2018–2020) have revealed the remains of a mid-seventh-century BCE faience-production workshop, comprising three firing pits, two mudbrick basins and various faience objects, numerous beads, small shells and wasters found in compacted ashy layers. Here, the authors argue that this evidence provides insight not only into manufacturing techniques and restricted access to goods, but also into aspects of state control in Napatan Nubia, expanding our understanding of the Kushite state in Iron Age north-east Africa.",
+   "doi": "10.15184/aqy.2026.10434?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
    "alt": null
   },
   {
@@ -49760,6 +49958,17 @@
    "alt": null
   },
   {
+   "title": "Polyvalent approaches to ancient Egyptian religion beyond the Eurocentric lens",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10455?rft_dat=source%3Ddrss",
+   "date": "2026-10-15T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10455?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
    "title": "A forgotten fossil reveals a fearsome dinosaur with giant claws",
    "link": "https://www.sciencedaily.com/releases/2026/10/261014015457.htm",
    "date": "2026-10-14T22:51:56+00:00",
@@ -50215,6 +50424,17 @@
    }
   },
   {
+   "title": "Ian Wood. 2025. Burgundy, 450–535: politics and religion in the Gibichung Province (Saggi di Storia Antica 48). Rome: L’Erma di Bretschneider; 978-88-913-3637-8 hardback €75.",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10444?rft_dat=source%3Ddrss",
+   "date": "2026-10-14T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "",
+   "doi": "10.15184/aqy.2026.10444?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
+   "alt": null
+  },
+  {
    "title": "210-million-year-old dinosaur discovery reveals a lost world in Africa",
    "link": "https://www.sciencedaily.com/releases/2026/10/261012185013.htm",
    "date": "2026-10-13T22:53:03+00:00",
@@ -50539,6 +50759,17 @@
    "abstract": "Journée d'études d'Archéologie en Limousin à Bellac : conférences et visites historiques &nbsp;&nbsp; Le Populaire du Centre",
    "doi": null,
    "first_seen": "2026-10-13T12:45:33+00:00",
+   "alt": null
+  },
+  {
+   "title": "Social dynamics of toxic metal industry in medieval Europe: Peak District lead production, AD 600–1500",
+   "link": "https://dx.doi.org/10.15184/aqy.2026.10416?rft_dat=source%3Ddrss",
+   "date": "2026-10-13T00:00:00+00:00",
+   "source": "Antiquity",
+   "kind": "journal",
+   "abstract": "The Derbyshire Peak District in central England was one of the largest lead-producing regions in medieval Europe, yet the early history of production is obscure. Here, the authors use tooth-enamel-based lead concentrations accumulated in childhood in three cemeteries, linked to radiocarbon dates, to identify the development of post-Roman lead smelting from the mid-seventh century, with large-scale production and contamination around key mines, including Castleton, by the mid-eighth century AD. Intra- and inter-site comparisons of lead concentrations hint at the social dynamics of producer communities that may provide a benchmark for identifying lead- and silver-producing communities in medieval Europe more widely.",
+   "doi": "10.15184/aqy.2026.10416?rft_dat=source%3Ddrss",
+   "first_seen": "2026-12-31T15:11:12+00:00",
    "alt": null
   },
   {
@@ -53749,405 +53980,6 @@
    "kind": "journal",
    "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. In early 2026, the world lost Barry Bloom, a great advocate for public health, an extraordinarily accomplished immunologist, and a science advisor who helped refocus policy on controlling infectious diseases, including neglected diseases such as leprosy. ...",
    "doi": "10.1073/pnas.2632686123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Vaccine data suggest immunity could mitigate dementia. What’s the biology behind these apparent effects?",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2633554123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026.",
-   "doi": "10.1073/pnas.2633554123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Hyperfunction of PSD-95 leads to hyperexcitability and cognitive abnormalities in MEF2C haploinsufficiency",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2606341123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceDeletion or loss-of-function mutations of one copy of MEF2C lead to MEF2C haploinsufficiency syndrome (MCHS), a neurodevelopmental disorder that is characterized by intellectual disability, epilepsy, and ASD-relevant behavioral phenotypes. In ...",
-   "doi": "10.1073/pnas.2606341123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "MATRIN3 deficiency in human cells triggers an autoinflammatory response via cGAS–STING activation",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2608835123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceRNA-binding proteins (RBPs) broadly impact human biology. Over a thousand RBPs are implicated in human genetic diseases, but in most cases, understanding of molecular mechanisms needed for improved diagnosis and therapy are still lacking. Here,...",
-   "doi": "10.1073/pnas.2608835123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Global grassland productivity and carbon storage benefit from functional diversity under climate change",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2528067123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceThe ecosystem services of managed grasslands and rangelands depend strongly on the diversity of plant traits within these ecosystems. This “functional diversity” influences their productivity as well as resistance and resilience against ...",
-   "doi": "10.1073/pnas.2528067123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Geometric criterion for capillary thread breakup in rectangular microchannels",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2617004123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceBreaking fluid threads into droplets underlies lab-on-a-chip diagnostics, drug encapsulation, and oil trapping in underground rock. Practical devices are almost always built with rectangular channels, yet no unified geometric criterion ...",
-   "doi": "10.1073/pnas.2617004123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Everyday adaptation in a gilded trap: Risk-taking and resilience in Maine’s lobster fishery",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2613270123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceMaine’s American lobster fishery is one of the most valuable in the world, yet harvesters face mounting ecological and socioeconomic pressures with limited flexibility to diversify. Using 13 y of coupled weather, fisheries, and demographic ...",
-   "doi": "10.1073/pnas.2613270123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Cell jamming transition is regulated by mitochondrial pyruvate transport and endocytosis",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2617216123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceEpithelial tissues transition between fluid-like motility and solid-like stability during development and repair. While the physical mechanics governing this jamming transition are established, the cell-intrinsic biological pathways ...",
-   "doi": "10.1073/pnas.2617216123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Neutralization titers reveal the structure of polyclonal antibody responses",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2612096123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceThe adaptive immune system protects us by means of a polyclonal antibody response, composed of many specific antibodies. High-throughput assays measure the neutralization potential of many sera against many viral strains. Yet, identifying how ...",
-   "doi": "10.1073/pnas.2612096123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Exact solutions produce a full picture of crack behavior in dynamic fracture",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2517238123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceThe theory of fracture protects critical structures such as airplanes from catastrophic failure. Dynamic fracture theory explains how fast cracks move, including important ones like earthquakes. We studied an exactly solvable model of dynamic ...",
-   "doi": "10.1073/pnas.2517238123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Density-dependent aggregation underlies spatial self-organization in coastal dunes",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2610711123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceEcosystems often self-organize into spatial patterns, which affects how resilient they are to changes. In coastal dunes, we found that spatial patterns are likely formed by feedbacks between the local density of plant patches and sand ...",
-   "doi": "10.1073/pnas.2610711123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Myeloid cell reprogramming drives enhanced defense against Streptococcus pneumoniae lung infection following exposure to commensal Prevotella",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623525123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceEven thoughStreptococcus pneumoniaeis the most common cause of bacterial lung infections, most people who are exposed to this bacterium can successfully defend against infection. We investigated a mechanism for this natural resilience ...",
-   "doi": "10.1073/pnas.2623525123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Trans- and cis-interaction dynamics of cadherin complexes on membranes visualized by high-speed atomic force microscopy",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620441123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceClassical cadherin binding holds animal tissues together by linking adjacent cells; binding defects can cause severe diseases. Cadherin proteins build adhesive clusters using two types of contacts:trans-bonds that bridge opposing cells and...",
-   "doi": "10.1073/pnas.2620441123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Bioinspired negative-curvature monomer architecture accelerates on-surface topochemical polymerization",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2602553123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceNanostructured surface chemical patterning often relies on building blocks with structural similarities to amphiphiles in cell membranes, leveraging alkyl-chain packing to induce concomitant ordering of functional headgroups. However, such ...",
-   "doi": "10.1073/pnas.2602553123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Enhancement of hippocampal synaptic AMPA receptor function by the antidepressant tianeptine and by opioid peptides",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2521987123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceThere is a need to identify targets to develop efficacious treatments for depressive disorders. Tianeptine is a clinical antidepressant of unknown mechanism that unusually exhibits procognitive properties. Here, tianeptine enhanced hippocampal ...",
-   "doi": "10.1073/pnas.2521987123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Infection of macrophages by mpox virus activates inflammasome and cell death, informing multitarget therapeutic strategies",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623018123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceSevere mpox disease caused by mpox virus (MPXV) infection can lead to excessive inflammation, yet how the virus triggers this damage has been unclear. By studying patient samples and human immune cells, we show that MPXV directly infects ...",
-   "doi": "10.1073/pnas.2623018123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Bone morphogenetic protein signaling as a key regulator of retinal fibrosis",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2603111123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceRetinal fibrosis, a scar forming process, is a primary cause of permanent vision loss in advanced stages of diabetic retinopathy (DR), a major complication of diabetes and following retinal injury (proliferative vitreoretinopathy or PVR), yet ...",
-   "doi": "10.1073/pnas.2603111123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "The NAC transcription factor SOMBRERO controls auxin gradients for columella root cap maturation and turnover",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2615485123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. SignificanceTheArabidopsisroot cap is continuously renewed, but how local auxin dynamics are coupled to root cap cell maturation remains unclear. We show that the root cap-specific NAC transcription factor SOMBRERO (SMB) regulates auxin homeostasis and ...",
-   "doi": "10.1073/pnas.2615485123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Diversity and spatial segregation of TRP channels in the closest relatives of animals",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2625484123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026. Sensory systems, built around specialized cell types, are central to how animals perceive and respond to their environments. However, the evolutionary origin of these systems remains unclear. Here, we show that choanoflagellates, the sister group of ...",
-   "doi": "10.1073/pnas.2625484123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Correction for Campana, The market for human smuggling: Structure, mechanisms, and paradoxes",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2633299123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026.",
-   "doi": "10.1073/pnas.2633299123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Correction for Callaway et al., Nanoscale dynamics of the cadherin–catenin complex bound to vinculin revealed by neutron spin echo spectroscopy",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2633431123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026.",
-   "doi": "10.1073/pnas.2633431123?af=R",
-   "first_seen": "2026-10-16T09:54:10+00:00",
-   "alt": {
-    "score": 0,
-    "outlets": [],
-    "msm": 0,
-    "blogs": 0,
-    "tweets": 0,
-    "url": "",
-    "checked_at": "2026-10-16T09:54:10+00:00"
-   }
-  },
-  {
-   "title": "Team science: Progress, barriers, and pathways forward",
-   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2632228123?af=R",
-   "date": "2026-10-07T07:00:00+00:00",
-   "source": "PNAS",
-   "kind": "journal",
-   "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 41, October 2026.",
-   "doi": "10.1073/pnas.2632228123?af=R",
    "first_seen": "2026-10-16T09:54:10+00:00",
    "alt": {
     "score": 0,
