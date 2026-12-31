@@ -18,10 +18,9 @@
   ],
 
   "media": [
-    { "name": "EurekAlert! Archaeology",               "url": "https://www.eurekalert.org/rss/archaeology.xml" },
     { "name": "Phys.org — Archéologie & fossiles",     "url": "https://phys.org/rss-feed/science-news/archaeology-fossils/" },
     { "name": "ScienceDaily — Archaeology",            "url": "https://www.sciencedaily.com/rss/fossils_ruins/archaeology.xml" },
-    { "name": "Sciences et Avenir — Archéo & paléo",   "url": "https://www.sciencesetavenir.fr/archeologie/rss.xml" },
+    { "name": "Sciences et Avenir — Archéo & paléo",   "url": "https://www.sciencesetavenir.fr/archeo-paleo/rss.xml" },
     { "name": "The Guardian — Archaeology",            "url": "https://www.theguardian.com/science/archaeology/rss" },
     { "name": "New York Times — Archaeology",          "url": "https://www.nytimes.com/svc/collections/v1/publish/http://www.nytimes.com/topic/subject/archaeology-and-anthropology/rss.xml" },
     { "name": "Archaeology Magazine",                  "url": "https://www.archaeology.org/rss.xml" },
@@ -40,6 +39,11 @@
     { "name": "Inrap — actualités de la recherche",
       "url": "https://www.inrap.fr/actualites/recherche",
       "kind": "media",
-      "link_pattern": "<a\\s[^>]*href=\"((?:https?://www\\.inrap\\.fr)?/[a-z0-9][a-z0-9-]*-\\d{4,6})\"[^>]*>(.*?)</a>" }
+      "link_pattern": "<a\\s[^>]*href=\"((?:https?://www\\.inrap\\.fr)?/[a-z0-9][a-z0-9-]*-\\d{4,6})\"[^>]*>(.*?)</a>" },
+
+    { "name": "EurekAlert! Archaeology",
+      "url": "https://www.eurekalert.org/specialtopic/archaeology/home",
+      "kind": "media",
+      "link_pattern": "<a\\s[^>]*href=\"((?:https?://www\\.eurekalert\\.org)?/news-releases/\\d{5,8})\"[^>]*>(.*?)</a>" }
   ]
 }
