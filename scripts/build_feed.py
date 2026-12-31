@@ -119,6 +119,72 @@ def fetch_feed(name, url, kind):
     return items
 
 
+def fetch_page(name, url, kind, pattern):
+    """Extrait les liens d'articles d'une page HTML (sources sans flux RSS)."""
+    try:
+        resp = requests.get(url, timeout=25, headers={"User-Agent": UA})
+        resp.raise_for_status()
+    except Exception as exc:                      # noqa: BLE001
+        print(f"  !! {name} : {type(exc).__name__} {exc}", file=sys.stderr)
+        return []
+
+    try:
+        link_re = re.compile(pattern, re.I | re.S)
+    except re.error as exc:
+        print(f"  !! {name} : motif invalide ({exc})", file=sys.stderr)
+        return []
+
+    origin = "/".join(url.split("/")[:3])
+    items, seen = [], set()
+
+    for m in link_re.finditer(resp.text):
+        href = m.group(1).strip()
+        label = WS_RE.sub(" ", TAG_RE.sub(" ", m.group(2))).strip()
+        if not href or len(label) < 15:
+            continue
+        link = href if href.startswith("http") else origin + href
+        if link in seen:
+            continue
+        seen.add(link)
+        items.append({
+            "title": label,
+            "link": link,
+            "date": None,
+            "source": name,
+            "kind": kind,
+            "abstract": "",
+            "doi": None,
+        })
+
+    if not items:
+        print(f"  !! {name} : aucun lien reconnu", file=sys.stderr)
+    else:
+        print(f"  {name} : {len(items)} items")
+    return items
+
+
+def ingest(store, items, stamp):
+    """Fusionne des items dans l'historique. Renvoie le nombre de nouveautes."""
+    new = 0
+    for item in items:
+        known = store.get(item["link"])
+        if known:
+            # On rafraichit les metadonnees, on garde alt/first_seen
+            known.update({
+                k: item[k] for k in
+                ("title", "date", "source", "kind", "abstract")
+                if item.get(k)
+            })
+            if item.get("doi") and not known.get("doi"):
+                known["doi"] = item["doi"]
+        else:
+            item["first_seen"] = stamp
+            item["alt"] = None
+            store[item["link"]] = item
+            new += 1
+    return new
+
+
 def altmetric(doi):
     """Interroge l'API Altmetric. None si absent ou en erreur."""
     try:
@@ -197,22 +263,16 @@ def main():
     for kind in ("journal", "media"):
         print(f"\n[{kind}]")
         for src in sources.get(kind, []):
-            for item in fetch_feed(src["name"], src["url"], kind):
-                known = store.get(item["link"])
-                if known:
-                    # On rafraichit les metadonnees, on garde alt/first_seen
-                    known.update({
-                        k: item[k] for k in
-                        ("title", "date", "source", "kind", "abstract")
-                        if item.get(k)
-                    })
-                    if item.get("doi") and not known.get("doi"):
-                        known["doi"] = item["doi"]
-                else:
-                    item["first_seen"] = stamp
-                    item["alt"] = None
-                    store[item["link"]] = item
-                    added += 1
+            added += ingest(store, fetch_feed(src["name"], src["url"], kind), stamp)
+            time.sleep(0.3)
+
+    # Sources sans flux RSS, lues directement sur leur page HTML
+    if sources.get("page"):
+        print("\n[page]")
+        for src in sources["page"]:
+            added += ingest(store, fetch_page(
+                src["name"], src["url"],
+                src.get("kind", "media"), src["link_pattern"]), stamp)
             time.sleep(0.3)
     print(f"\nNouveaux articles : {added}")
 
@@ -270,3 +330,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
