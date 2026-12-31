@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T16:30:28+00:00",
+ "generated_at": "2026-12-31T18:51:00+00:00",
  "counts": {
   "total": 4000,
   "journal": 1330,
   "media": 2670,
-  "new_this_run": 120
+  "new_this_run": 118
  },
  "items": [
   {
@@ -234,6 +234,17 @@
    "abstract": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time View Riddle on the source website If you want to test your historical knowledge further, why not try our weekly crossword too?",
    "doi": null,
    "first_seen": "2026-09-29T14:02:13+00:00",
+   "alt": null
+  },
+  {
+   "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+   "date": "2026-12-31T09:07:41+00:00",
+   "source": "ScienceDaily — Archaeology",
+   "kind": "media",
+   "abstract": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+   "doi": null,
+   "first_seen": "2026-12-31T18:51:00+00:00",
    "alt": null
   },
   {
@@ -3013,7 +3024,7 @@
    "date": null,
    "source": "Journal of Anthropological Archaeology",
    "kind": "journal",
-   "abstract": "The interpretation of sex and gender in Palaeolithic art remains a significant topic of debate. While Upper Palaeolithic female figurines have been extensively studied, male representations are often overlooked and their numbers varies across studies. This research created a reproducible and comprehensive dataset of depictions with male sex characteristics to develop a practical methodology for identifying such depictions and to contribute to the ongoing discussion of sex and gender in Palaeolithic art.By analysing the level of detail in depictions using specific anatomical markers, the study defines different probability groups that indicate how likely a depiction is to represent male sex characteristics. The introduced methodology enables the classification of anthropomorphic depictions not only as male or non-male but also addresses ambiguities as well as uncertainties and challenges the assumption that identifying sex is a fixed and objective process.In total, 263 depictions were identified as potentially representing male sex characteristics with 196 certain and probable depictions. Additionally, the corpus of depictions was analysed with regard to motif, geographical distribu…",
+   "abstract": "Publication date: March 2027 Source: Journal of Anthropological Archaeology, Volume 85 Author(s): Marieluise Hahn, Sibylle Wolf, Harald Floss",
    "doi": "10.2139/ssrn.7163062",
    "first_seen": "2026-12-23T12:24:34+00:00",
    "alt": {
@@ -8002,7 +8013,7 @@
    "date": null,
    "source": "Journal of Anthropological Archaeology",
    "kind": "journal",
-   "abstract": "Ceramic ethnoarchaeological studies based on the chaîne opératoire approach can enrich archaeological reflections on the relationship between technological styles, identities, and sociocultural boundaries. This article describes the ceramic technology of the Asurini do Xingu Indigenous people from the Brazilian Amazon. Using the chaîne opératoire approach, this study aims to demonstrate the importance of analyzing production stages, action sequences, and technical operations to understand the technological style and tradition of this Amazonian population, as well as to identify the Asurini ceramists&apos; community of practice. Our analysis reveals that the fashioning phase is fundamental to defining this people&apos;s technological style - specifically the preforming sub-phase, known as akatuak (adjusting), which determines the final shape of Asurini vessels. Furthermore, we argue that the Asurini ceramists constitute a community of practice, as they share knowledge and experiences regarding ceramic technology that have been transmitted, maintained, and transformed across generations. This article presents ethnoarchaeological data systematically collected over a decade of research…",
+   "abstract": "Publication date: March 2027 Source: Journal of Anthropological Archaeology, Volume 85 Author(s): Fabíola Andréa Silva, Meliam Viganó Gaspar",
    "doi": "10.2139/ssrn.7000693",
    "first_seen": "2026-12-16T01:18:09+00:00",
    "alt": {
@@ -8024,7 +8035,7 @@
    "date": null,
    "source": "Journal of Anthropological Archaeology",
    "kind": "journal",
-   "abstract": "The introduction of agriculture in Central Western Argentina (CWA) created a dynamic frontier where farming and hunting-gathering coexisted for millennia. This paper evaluates how the incorporation of domesticated plants influenced faunal exploitation, testing two explanatory frameworks: one grounded in biogeography and resource availability, the other in the social relations of production surrounding food sharing and privatization. We compare faunal consumption across three biogeographic units (Altoandean, Patagonian, and Monte) and between agricultural frontier and hunter-gatherer zones. Results show that AI correlates strongly with biogeography, with guanaco (Lama guanicoe) exploitation highest in the Altoandean zone and increasing through time across most of the sequence. Within the agricultural frontier, assemblages associated with cultigens consistently show significantly higher AI values than those without, even after controlling for biogeographic zone. These patterns are inconsistent with a simple resource-depression or diet-breadth explanation and instead support an interpretation grounded in the social relations of production: intensified large-game hunting offset the ten…",
+   "abstract": "Publication date: March 2027 Source: Journal of Anthropological Archaeology, Volume 85 Author(s): Clara Otaola, Christopher Morgan, Adolfo Gil, Gustavo Neme",
    "doi": "10.2139/ssrn.7260057",
    "first_seen": "2026-12-16T01:18:09+00:00",
    "alt": {
@@ -9115,7 +9126,7 @@
    "date": null,
    "source": "Journal of Archaeological Science",
    "kind": "journal",
-   "abstract": "Previous studies of bronze casting moulds have focused mainly on the reconstruction of their material recipes but largely ignored the quantity of water used in the mould making process. This study demonstrated that water played a critical role in manipulating the physical properties of moulds meeting varied requirements of bronze casting process and the moisture regulation during mould preparation could be reconstructed based on the three-dimensional pore morphology of archaeological mould samples. We investigated moulds dated the critical transitional period of Shang bronze industry through a combination of archaeological observation, micro-CT analysis and experimental replication. A quantitative method to determine pore-morphology based on micro-CT segmentation, object-level shape descriptors and a composite pore-roundness index is proposed. The results show that water content was the dominant factor controlling pore morphology. As water content increased, pores changed from flocculated, elongated and irregular forms to smoother and more rounded spheroidal morphologies. Comparison between archaeological specimens and replicas indicates that the three archaeological mould fabrics …",
+   "abstract": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Yi Gao, Zhenfei Sun, Aoyu Guo, Yongqiang Yu, Siran Liu",
    "doi": "10.2139/ssrn.7114656",
    "first_seen": "2026-12-14T22:50:28+00:00",
    "alt": {
@@ -10176,7 +10187,7 @@
    "date": null,
    "source": "Journal of Archaeological Science",
    "kind": "journal",
-   "abstract": "This work quantitatively demonstrates and analyses the impact of multiple cost factors on mobility modelling. Multiple factors are tested, including temperature, snow cover, loose sands, elevation and slope. Several of these factors vary significantly temporally, and so this approach is multifactor and multitemporal. Using urban centres across the Roman Empire as a case study, we demonstrate how this multitemporal multifactor cost approach to past mobility significantly and meaningfully changes our understanding of the broad landscape of mobility and connectivity, producing models for potential movement that are rooted in realistic costs. The case study of examining Roman urbanism shows that while different costs and different seasons significantly change the viability of many routes across the Empire, the urban centres themselves overwhelmingly lie along high probability corridors under all scenarios. This suggests that the areas in which Roman urban centres are located are along seasonally stable corridors, even where ethe wider landscape varies greatly between seasons. Furthermore, the core methodological approach highlights that a more nuanced approach to modelling past mobilit…",
+   "abstract": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Andrew McLean, Hèctor A. Orengo",
    "doi": "10.2139/ssrn.6967817",
    "first_seen": "2026-12-12T20:49:51+00:00",
    "alt": {
@@ -20510,7 +20521,7 @@
    "date": null,
    "source": "Journal of Anthropological Archaeology",
    "kind": "journal",
-   "abstract": "Settlement density, or the number of people per area, influences the frequency of face-to-face interactions. This study examines how settlement density, measured by the number of structures per square kilometer, influenced socioeconomic organization in the sparsely populated region of La Corona in the Maya Lowlands. Drawing on spatial, material, macrobotanical, and zooarchaeological datasets, I characterize the lifeways of three middle-scale communities in heuristically defined urban, peri-urban, and rural zones during the Late Classic period (ca. AD 600-900). Beyond solely a quantitative demographic measure, density influenced opportunities for social interactions, access to resources, and daily life. The results identify a distinguishable rural lifeway while revealing broad commonalities in socioeconomic organization across the settlement density continuum. These findings challenge dichotomous models of Lowland Maya urbanism, advance understanding of the internal organization of low-density settlements, and demonstrate that density was a socially meaningful factor shaping lived experiences in pre-industrial settlements.",
+   "abstract": "Publication date: December 2026 Source: Journal of Anthropological Archaeology, Volume 84 Author(s): Jocelyne M. Ponce",
    "doi": "10.2139/ssrn.6958882",
    "first_seen": "2026-11-26T15:23:55+00:00",
    "alt": null,
@@ -26137,7 +26148,7 @@
    "date": null,
    "source": "Journal of Anthropological Archaeology",
    "kind": "journal",
-   "abstract": "Uruk-period stamp seals and sealings constitute a key record of administrative visual communication in the fourth millennium BC. A comparative corpus of 654 seals (1786 coded motifs) was analyzed through a compositional grammar that combines motif group, motif importance, and spatial position. Four design principles were distinguished: multi-figurative, single-figurative, divided geometric, and repetitive geometric. Correspondence analysis reveals a shared core grammar across the corpus, alongside clear regional and chronological differences in how seal surfaces balance central focus, zonal organization, and peripheral emphasis. Uruk glyptic thus operated as a flexible visual language adapted to local administrative needs.",
+   "abstract": "Publication date: December 2026 Source: Journal of Anthropological Archaeology, Volume 84 Author(s): Tolga Kaan Kıyak",
    "doi": "10.2139/ssrn.7000694",
    "first_seen": "2026-11-18T14:09:48+00:00",
    "alt": null,
@@ -28724,7 +28735,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-25T01:25:44+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Adams et al., System-level synchronization and subtype-specific modules govern brain-wide serotonin axon innervation",
@@ -28743,7 +28755,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-25T01:25:44+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Davydova et al., Affect labeling down-regulates amygdala only in a dominant native language",
@@ -28762,7 +28775,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-25T01:25:44+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Oveson and Gumel, Projected effects of removing school-entry vaccination requirements on measles transmission in Florida",
@@ -28781,7 +28795,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-25T01:25:44+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "A Neandertal-derived genetic variant reduces occipital brain volume in present-day humans",
@@ -30033,7 +30048,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-25T01:25:44+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Do 3.5-Ga zircons date the deposition of the Bhitar Dari carbonaceous chert?",
@@ -30052,7 +30068,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-25T01:25:44+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Neogi: Reaffirming the ~3.5 Ga age of the Bhitar Dari carbonaceous chert",
@@ -30071,7 +30088,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-25T01:25:44+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Tong et al.: Understanding the roles of continuous and categorical sense representations in child language acquisition",
@@ -30090,7 +30108,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-25T01:25:44+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Jours de l'art I Reconstruire les sites archéologiques - Institut Catholique de Paris - ICP",
@@ -30200,7 +30219,8 @@
    "doi": "10.1016/j.jaa.2026.101828",
    "first_seen": "2026-11-12T18:57:58+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Remains of Two Infant Girls Found in Peruvian Nazca Cemetery",
@@ -31083,7 +31103,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Structural insights into the evolution of mitochondrial protein import from the trypanosome ATOM complex",
@@ -31463,7 +31484,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Santos et al., Treating language contact as normal: Coalescent-theoretic modeling of the prehistory of the Bantu language family",
@@ -31482,7 +31504,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Le célèbre sculpteur est mort sans avoir vu son œuvre achevée : on vous raconte la saga de la construction du monument aux morts de Montauban par Antoine Bourdelle - ladepeche.fr",
@@ -31970,7 +31993,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Amazonie, l’archéologie au féminin - OpenEdition Journals",
@@ -32610,7 +32634,8 @@
    "doi": "10.2139/ssrn.5553918",
    "first_seen": "2026-11-09T13:58:27+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Jensen Huang, le patron de Nvidia, au cœur de soupçons d'espionnage chinois",
@@ -33144,7 +33169,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "When climate change does not make history",
@@ -33163,7 +33189,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Expression of Concern for Cordero et al., Combination of tucatinib and neural stem cells secreting anti-HER2 antibody prolongs survival of mice with metastatic brain cancer",
@@ -33182,7 +33209,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Archéologie : oui, les hommes préhistoriques se droguaient et nous en avons désormais une preuve très ancienne - historia.fr",
@@ -33407,7 +33435,8 @@
    "doi": "10.1016/j.jhevol.2026.103912",
    "first_seen": "2026-11-08T17:05:23+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Technological path dependence in the water management systems in the late prehistoric Yangtze Delta",
@@ -33419,7 +33448,8 @@
    "doi": "10.1016/j.jaa.2026.101829",
    "first_seen": "2026-11-08T17:05:23+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Une \"machine à écrire l’ADN\" retrace l’histoire de 1,28 million de cellules",
@@ -33530,7 +33560,8 @@
    "doi": "10.1016/j.jas.2026.106737",
    "first_seen": "2026-11-08T11:58:29+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "En 2010, des archéologues découvraient quatre hommes décapités en Écosse : 16 ans plus tard, ils ont reconstitué le visage de l’un d’eux - Science et vie",
@@ -33791,11 +33822,13 @@
    "date": null,
    "source": "Journal of Anthropological Archaeology",
    "kind": "journal",
-   "abstract": "Publication date: December 2026 Source: Journal of Anthropological Archaeology, Volume 84 Author(s): Sean G. Dolan",
+   "abstract": "Multispecies studies and commons theory offer important tools for rethinking how archaeologists interpret social power. A commons is not simply a shared resource, but a relational world organized through use, responsibility, and control. Building from this definition, a multispecies commons asks how shared worlds are produced not only among people, but also with nonhuman beings, materials, and places. This article develops the concept of a managed multispecies commons to examine how such worlds were organized through care, labor, enclosure, and transformation. I use the site of Paquimé in Chihuahua, Mexico (CE 1200–1450), as a case study to demonstrate the value of this framework. Rather than treating Paquimé only as a settlement, trade and ritual center, or northern expression of Mesoamerican influence, I reinterpret its published archaeological record relationally. Evidence usually discussed in terms of water management, aviculture, exchange, architecture, and ritual deposition is examined as part of a connected managed world. This approach shows that Paquimé’s authority was produced through relationships that were practical and cosmological, caring and coercive, material and pol…",
    "doi": "10.2139/ssrn.7077916",
    "first_seen": "2026-11-07T16:51:26+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true,
+   "abs_src": "Crossref"
   },
   {
    "title": "The introduction of a medieval public health system exposed the population to roundworm",
@@ -34559,7 +34592,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Intuitive knowledge of object acoustics enables perceptual separation of physical variables from impact sounds",
@@ -36054,7 +36088,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Des fouilles archéologiques permettent la découverte inédite de 260 sépultures de bébés à Auxerre - franceinfo",
@@ -36311,7 +36346,8 @@
    "doi": "10.1016/j.jaa.2026.101825",
    "first_seen": "2026-11-03T18:27:52+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Mesolithic Site Discovered in Ireland",
@@ -36654,7 +36690,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Engineered T cell–agonist chimera for logic-gated STING activation and augmented cancer immunotherapy",
@@ -37461,10 +37498,12 @@
    "date": "2026-11-03T01:07:41+00:00",
    "source": "Archaeometry",
    "kind": "journal",
-   "abstract": "Archaeometry, Volume 68, Issue 6, Page 1177-1177, December 2026. No abstract is available for this article.",
+   "abstract": "No abstract is available for this article.",
    "doi": "10.1111/arcm.70248?af=R",
    "first_seen": "2026-12-31T14:43:21+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true,
+   "abs_src": "Crossref"
   },
   {
    "title": "Analysis of Inca mummies identifies the drugs used in their most important sacrificial ritual",
@@ -37638,7 +37677,8 @@
    "doi": "10.1016/j.jas.2026.106736",
    "first_seen": "2026-11-02T13:35:58+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "La \"manosphère\" : un enjeu de santé publique selon une étude britannique",
@@ -38174,7 +38214,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Iwawaki et al., Function of IRE1 alpha in the placenta is essential for placental development and embryonic viability",
@@ -38193,7 +38234,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Tsang et al., Cyclin D1 overexpression supports stable EBV infection in nasopharyngeal epithelial cells",
@@ -38212,7 +38254,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Fahy et al., Hydroxyl radical oxidation of chemical contaminants on indoor surfaces and dust",
@@ -38231,7 +38274,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for LaFoya et al., Midbody formation triggers asymmetric fate specification in neural stem cells",
@@ -38250,7 +38294,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Borowiec et al., Mutations at the BLK locus linked to maturity onset diabetes of the young and β-cell dysfunction",
@@ -38269,7 +38314,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Heme signatures in mineralized red blood cells within vascular canals of a 115-million-year-old dinosaur bone",
@@ -39214,7 +39260,8 @@
    "doi": "10.1016/j.jas.2026.106734",
    "first_seen": "2026-10-30T11:26:45+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Is Elizabeth Báthory the most prolific female serial killer in history?",
@@ -39525,7 +39572,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reassessing the causal interpretation of the UK sugar-rationing natural experiment",
@@ -39544,7 +39592,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Toyonaga et al., Collapsible scissored surfaces",
@@ -39563,7 +39612,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Du et al., Directed assembly of cell-laden microgels for fabrication of 3D tissue constructs",
@@ -39582,7 +39632,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Cirillo: Early-life exposure to the sugar-rationing regime, not a measured sugar dose, drives the cancer gradient",
@@ -39601,7 +39652,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Zhou and Tsao: Synergy rarely underlies the benefits of combination cancer therapy",
@@ -39620,7 +39672,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-11T12:46:43+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "D-termining factors influencing phenotypic evolution in prehistoric Europe",
@@ -39639,7 +39692,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Evidence and gaps in the proposed ALDH9A1–carnitine–acetyl-CoA–IL-1β axis",
@@ -39658,7 +39712,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Yu and Yu: Clarifying the role of carnitine metabolism in the ALDH9A1-associated immunotherapy resistance program",
@@ -39677,7 +39732,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-18T14:09:48+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Haute-Saône. Archéologie : les vestiges du vieux cimetière de Gouhenans sortent de l’oubli - L'Est Républicain",
@@ -40377,7 +40433,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Medieval ghost stories featured rotten flesh, the walking dead and spoon‑stealing spirits",
@@ -40455,7 +40512,8 @@
    "doi": "10.1016/j.jaa.2026.101824",
    "first_seen": "2026-10-28T17:11:09+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Crafting complexity: blade production and socio-economic transitions in Predynastic Heliopolis, Egypt (fourth millennium BCE)",
@@ -40467,7 +40525,8 @@
    "doi": "10.1016/j.jaa.2026.101819",
    "first_seen": "2026-10-28T17:11:09+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Old Kingdom Tombs Investigated in Saqqara",
@@ -40666,7 +40725,8 @@
    "doi": "10.1016/j.jas.2026.106720",
    "first_seen": "2026-10-28T11:23:55+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "En 2020, une Britannique de 11 ans et son père ont découvert les restes d’un reptile marin qui aurait mesuré 25 mètres - Science et vie",
@@ -40740,7 +40800,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Profile of Barbara Sherwood Lollar",
@@ -41272,7 +41333,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "EN IMAGES. À la sortie de Falaise, des archéologues mettent au jour une ferme gauloise : « C’était une zone prospère » - Ouest-France",
@@ -41439,11 +41501,13 @@
    "date": null,
    "source": "Journal of Archaeological Science",
    "kind": "journal",
-   "abstract": "Publication date: December 2026 Source: Journal of Archaeological Science, Volume 196 Author(s): Maia Casna, Derek A. Boyd, Alex A. Tutwiler, Sarah A. Schrader",
+   "abstract": "Archaeological research on tobacco consumption has traditionally focused on adult populations, implicitly assuming that smoking was an adult-only behavior. This paper challenges that assumption by examining macroscopic dental evidence for tobacco use among non-adult individuals in the post-medieval Netherlands. We analyzed deciduous and permanent dentition from 103 individuals aged 3-20 years from three skeletal assemblages representing distinct socioeconomic and environmental contexts. Tobacco consumption was assessed using established osteological indicators (i.e., pipe-notches and dental staining) and modeled using Bayesian linear regression.Across the total sample, 20.4% of non-adults exhibited evidence of tobacco consumption. Smoking-related markers were consistently associated with higher age-at-death, supporting the expectation that macroscopic indicators reflect cumulative exposure. Multiple Bayesian models were compared and the preferred model, which included an interaction between smoking status and site, was fitted to the skeletal data, revealing evidence of inter- and intra-site variation. Specifically, while age-at-death differences between smokers and non-smokers were…",
    "doi": "10.2139/ssrn.6496522",
    "first_seen": "2026-10-27T16:42:22+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true,
+   "abs_src": "Crossref"
   },
   {
    "title": "À Bayeux, un diagnostic archéologique pour découvrir un potentiel cimetière médiéval - Ouest-France",
@@ -41671,7 +41735,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Stress-inducible WASF3 regulates brain metabolism and cognitive function",
@@ -42548,7 +42613,8 @@
    "doi": "10.1016/j.jas.2026.106732",
    "first_seen": "2026-10-26T11:12:01+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Keeping cats for mummification in ancient Egypt: osteological evidence from Beni Hassan",
@@ -43182,7 +43248,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Autonomous disproofs of the Erdős unit distance conjecture with GPT-5.5 Pro",
@@ -43239,7 +43306,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Restructuring the nitrogen cycle and sparing cropland by feeding insect-derived protein to global livestock",
@@ -43258,7 +43326,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Making unpaid breastfeeding count",
@@ -43277,7 +43346,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Croke et al., Meta-analysis and public policy: Reconciling the evidence on deworming",
@@ -43296,7 +43366,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Kawamura, Proof of the density threshold conjecture for pinwheel scheduling",
@@ -43315,7 +43386,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Ma et al., miR-182 targeting reprograms tumor-associated macrophages and limits breast cancer progression",
@@ -43334,7 +43406,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "New molecular and historical evidence on ancient Egyptian embalming",
@@ -43654,7 +43727,8 @@
    "doi": "10.1016/j.jas.2026.106715",
    "first_seen": "2026-10-25T14:57:46+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Editorial Board",
@@ -43820,7 +43894,8 @@
    "doi": "10.1016/j.jas.2026.106712",
    "first_seen": "2026-10-24T19:29:36+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Journées Européennes de l'Archéologie 2021 - Le Louvre",
@@ -44526,7 +44601,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "A comment on phylogenetic tests of the haplodiploidy hypothesis for eusociality",
@@ -44545,7 +44621,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Soley: Testing haplodiploidy, not relatedness in general",
@@ -44564,7 +44641,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Burger et al.: Powerless paradigms and the myth of equal fitness",
@@ -44583,7 +44661,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-11-03T22:18:20+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Le gouvernement britannique approuve le forage controversé d'un champ gazier en mer du Nord",
@@ -44726,7 +44805,8 @@
    "doi": "10.1016/j.jas.2026.106718",
    "first_seen": "2026-10-22T15:53:59+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Un \"observatoire\" pour mieux \"riposter\" à la désinformation médicale",
@@ -45102,7 +45182,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Wolfe et al., Adapting the MasSpec Pen for noninvasive detection of oral cavity squamous cell carcinoma",
@@ -45121,7 +45202,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "HeriNeRF‐JP: Occlusion‐Aware Prior‐Guided Neural Radiance Fields for Sparse‐View Reconstruction of Japanese Cultural Heritage",
@@ -45471,7 +45553,8 @@
    "doi": "10.1016/j.jas.2026.106714",
    "first_seen": "2026-10-21T10:15:35+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Assessing the viability of diatom, starch granule, and phytolith analyses to trace seaweeds in archaeology",
@@ -45479,11 +45562,13 @@
    "date": null,
    "source": "Journal of Archaeological Science",
    "kind": "journal",
-   "abstract": "Publication date: December 2026 Source: Journal of Archaeological Science, Volume 196 Author(s): Shalen Prado, Christos Katrantsiotis, Franz Goecke",
+   "abstract": "Seaweeds are a notoriously challenging non-human community to trace archaeologically due to their ephemeral nature and the relatively novel archaeological science methods required for identification in the archaeological record. This article presents an assessment of micro-remains present across twenty-one modern seaweed species (i.e., macroalgae) collected in southern (Rogaland) and northern (Nordland) Norway as part of the Seaweeds in Archaeology to Promote Sustainable Consumption (SEARCH) project. Through modern observations, we discuss the potential and limitations of epiphytic diatoms, starch granules, phytoliths and other marine micro-remains (e.g., cyanobacteria filaments) to be used as diagnostic evidence for tracing seaweed archaeologically. These observations are complemented by experimental archaeology cooking trials and ashed seaweed samples to mimic the effects of seaweed processing techniques on micro-remains and assess their deposition, preservation, and identification potential in the archaeological record. Reflecting upon the modern, experimental, and ashed samples we suggest that epiphytic diatoms are the most reliable and likely to preserve proxy for tracing seaw…",
    "doi": "10.2139/ssrn.7212631",
    "first_seen": "2026-10-21T10:15:35+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true,
+   "abs_src": "Crossref"
   },
   {
    "title": "Net primary productivity as a biophysical mediator of Neolithic subsistence diversification and settlement vulnerability in the northern Chinese farming–pastoral ecotone",
@@ -45495,7 +45580,8 @@
    "doi": "10.1016/j.jas.2026.106721",
    "first_seen": "2026-10-21T10:15:35+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "The Bayeux Tapestry has returned to the UK – and this is how you can see it",
@@ -46004,7 +46090,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "CD28 costimulation is organized by signaling condensates and counteracted by PD-1",
@@ -46080,7 +46167,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Voici le visage du plus vieil Homo sapiens connu : il a plus de 300 000 ans et son cerveau intrigue les anthropologues - Science et vie",
@@ -46165,7 +46253,8 @@
    "abstract": "",
    "doi": "10.15184/aqy.2026.10446?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-31T15:11:12+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "Excavations of the city of Shimao and its monuments",
@@ -46176,7 +46265,8 @@
    "abstract": "",
    "doi": "10.15184/aqy.2026.10458?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-31T15:11:12+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "Vidula Jayaswal. 2025. Aspects of early history of India: a tribute to Indologists. New Delhi: Primus; 078-93-7033-629-2 hardback ₹1450.",
@@ -46187,7 +46277,8 @@
    "abstract": "",
    "doi": "10.15184/aqy.2026.10453?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-31T15:11:12+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "Frank Muyard & Yi-Chang Liu (ed). 2025. Maritime exchange and localization across the South China Sea, 500 BC–AD 500. Paris: École française d’Extrême-Orient; 978-2-85539-274-5 paperback €40.",
@@ -46198,7 +46289,8 @@
    "abstract": "",
    "doi": "10.15184/aqy.2026.10451?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-31T15:11:12+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "Alice E. Blackwell, Fraser Hunter, Andreas Rau & Martin Goldberg (ed.). 2025. Silver beyond empire: the transition between late Roman and early medieval Europe. Leiden: Sidestone; paperback €80 online OpenAccess https://doi.org/10.59641/k1n7h8i9j0",
@@ -46209,7 +46301,8 @@
    "abstract": "",
    "doi": "10.15184/aqy.2026.10452?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-31T15:11:12+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "Mike Pitts. 2025. Island at the end of the world: the forgotten history of Easter Island. London: Bloomsbury; 978-1-5266-6724-3 hardback £25.",
@@ -46220,7 +46313,8 @@
    "abstract": "",
    "doi": "10.15184/aqy.2026.10450?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-31T15:11:12+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "Colloque « Cinéma et Archéologie » - Le Louvre",
@@ -46549,7 +46643,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Ecological, physiological, and evolutionary drivers of stoichiometry in insects",
@@ -47100,7 +47195,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Widespread plasma jets in the Martian magnetosheath revealed by dual-spacecraft observations",
@@ -47185,7 +47281,8 @@
    "abstract": "",
    "doi": "10.1017/eaa.2026.10043?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-21T13:07:31+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "Bones of 2,000-Year-Old Lap Dog Unearthed in Eastern England",
@@ -47802,7 +47899,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Biodiversity supports coastal nutrient cycling with a stable source of fish excretion",
@@ -47821,7 +47919,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Matt et al., An aquaglyceroporin governs cellular water and CO2 conductance relevant for vesicular mineral formation in a marine calcifier",
@@ -47840,7 +47939,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Historical trends show more declining than increasing species among European pollinators",
@@ -48106,7 +48206,8 @@
    "doi": "10.1016/j.jas.2026.106713",
    "first_seen": "2026-10-18T14:37:52+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Counting crows: Corvid adaptations to anthropogenic environments demonstrate how behavioural ecology improves interpretation of multispecies co-culture",
@@ -48118,7 +48219,8 @@
    "doi": "10.1016/j.jaa.2026.101823",
    "first_seen": "2026-10-18T14:37:52+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "From magic spells to dirty graffiti: 16 surprising facts about sex in the classical world",
@@ -48328,7 +48430,8 @@
    "doi": "10.1016/j.jaa.2026.101821",
    "first_seen": "2026-10-17T14:13:43+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Les technologies du futur porte-avions \"France libre\"",
@@ -48417,7 +48520,8 @@
    "doi": "10.1016/j.jhevol.2026.103901",
    "first_seen": "2026-10-16T19:57:47+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Genetic evidence raises questions about settler-Indigenous relations in New France",
@@ -49330,7 +49434,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Disentangling biases in responding from substantive effects in computational psychiatry",
@@ -49349,7 +49454,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Gorelick and Kunst: Paying reviewers will increase publication costs and could exacerbate inequities",
@@ -49368,7 +49474,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Gillan et al.: What should be the null hypothesis in computational psychiatry?",
@@ -49387,7 +49494,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-28T11:23:55+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Conférence sur l’archéologie aérienne - aeroVFR",
@@ -49558,7 +49666,8 @@
    "doi": "10.1016/j.jhevol.2026.103909",
    "first_seen": "2026-10-15T15:37:08+00:00",
    "alt": null,
-   "doi_tried": true
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Hominin behavior, strategies, and environmental conditions in Southern Europe (Marine Isotope Stage 17–15): The 100-ka sequence of Notarchirico (Italy, 700–600 ka)",
@@ -49567,9 +49676,11 @@
    "source": "Journal of Human Evolution",
    "kind": "journal",
    "abstract": "Publication date: December 2026 Source: Journal of Human Evolution, Volume 221 Author(s): Marie-Hélène Moncel, Marco Carpentieri, Paula Garcia-Medrano, Giovanna Fioretti, Giacomo Eramo, Cristina Lemorini, Flavia Marinelli, Marta Arzarello, Antonio Pineda, Alessio Iannucci, Beniamino Mecozzi, Claudio Berto, Raffaele Sardella, Marcello Piperno",
-   "doi": null,
+   "doi": "10.1016/j.jhevol.2026.103897",
    "first_seen": "2026-10-15T15:37:08+00:00",
-   "alt": null
+   "alt": null,
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Did bear behavior influence neanderthal and modern human symbolic activities in caves? integrating archaeological, ecological, and ethnographic evidence",
@@ -49578,9 +49689,11 @@
    "source": "Journal of Anthropological Archaeology",
    "kind": "journal",
    "abstract": "Publication date: December 2026 Source: Journal of Anthropological Archaeology, Volume 84 Author(s): Vlad Litov, Sapir Gadka",
-   "doi": null,
+   "doi": "10.1016/j.jaa.2026.101822",
    "first_seen": "2026-10-15T15:37:08+00:00",
-   "alt": null
+   "alt": null,
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Rewriting History: Before Mesopotamia and Egypt",
@@ -50475,7 +50588,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Répertoire des textes juridiques de l’archéologie - Ministère de la Culture",
@@ -50541,7 +50655,8 @@
    "abstract": "",
    "doi": "10.15184/aqy.2026.10455?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-31T15:11:12+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "A forgotten fossil reveals a fearsome dinosaur with giant claws",
@@ -50690,9 +50805,11 @@
    "source": "Journal of Human Evolution",
    "kind": "journal",
    "abstract": "Publication date: November 2026 Source: Journal of Human Evolution, Volume 220 Author(s): Youssef Djellal, Asmaa Ziati, Othman Echcherif-Baamrani, Ismail Ziani, Fatima-Zohra Rafi, Philippe Fernandez, Steven Kuhn, Abdeljalil Bouzouggar, João Marreiros",
-   "doi": null,
+   "doi": "10.1016/j.jhevol.2026.103902",
    "first_seen": "2026-10-14T15:50:46+00:00",
-   "alt": null
+   "alt": null,
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Alexander the Great's empire crumbled into chaos after his death. How did it fall apart so quickly?",
@@ -51007,7 +51124,8 @@
    "abstract": "",
    "doi": "10.15184/aqy.2026.10444?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-31T15:11:12+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "210-million-year-old dinosaur discovery reveals a lost world in Africa",
@@ -51257,7 +51375,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-16T09:54:10+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Rencontres d’Archéologie de la Narbonnaise : l’histoire se vit à Narbonne - France 3 Régions",
@@ -52236,7 +52355,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "A moveable feast: Neurons become less picky eaters after hibernation",
@@ -52255,7 +52375,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Domino-like propagation of localized deformation in origami structures",
@@ -52274,7 +52395,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Invariances in an ever-variant environment",
@@ -52293,7 +52415,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Johnson et al., Antagonistic regulation of nitrogen and drought signaling mediated by NIN-like protein 7 transcription factor in Arabidopsis thaliana",
@@ -52312,7 +52435,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Blawas et al., Sprint-like cardiac dynamics support repeated acrobatic lunges in foraging rorqual whales",
@@ -52331,7 +52455,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Ran et al., Versatile Xenopus tropicalis model with targeted integration of human BRAFV600E",
@@ -52350,7 +52475,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Pan et al., SNHG26 orchestrates pro-fibrotic fibroblast maintenance via PTBP1-mediated alternative polyadenylation of AKT3 in dermal fibrosis",
@@ -52369,7 +52495,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Correction for Zamorano-Dominguez et al., Systemic Kras ablation disrupts myeloid cell homeostasis in adult mice",
@@ -52388,7 +52515,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Congrès Rotondes 2027 : Faire, défaire, refaire : le geste en histoire de l’art et archéologie (1er et 2 avril 2027, INHA) - INHA - Institut national d'histoire de l'art",
@@ -53455,7 +53583,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Ecology must shape AI before AI reshapes ecology",
@@ -53474,7 +53603,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Roff: Ecological readiness must evolve with AI",
@@ -53493,7 +53623,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "Reply to Li & Zhang: Adaptive evolution of stop-loss RNA editing in Fusarium graminearum",
@@ -53512,7 +53643,8 @@
     "tweets": 0,
     "url": "",
     "checked_at": "2026-10-21T20:38:23+00:00"
-   }
+   },
+   "abs_tried": true
   },
   {
    "title": "À Mayotte, la mosquée la plus ancienne de France livre les secrets de huit siècles d’histoire - L'Humanité",
@@ -53587,9 +53719,11 @@
    "source": "Journal of Archaeological Science",
    "kind": "journal",
    "abstract": "Publication date: November 2026 Source: Journal of Archaeological Science, Volume 195 Author(s): Wuhong Luo, Tianci Sun, Dongyang Cao, Jia He, Youjin Wu, Fang Fang",
-   "doi": null,
+   "doi": "10.1016/j.jas.2026.106711",
    "first_seen": "2026-10-08T22:05:12+00:00",
-   "alt": null
+   "alt": null,
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "What made Churchill such a great leader? We asked one of Britain's leading CEOs",
@@ -54199,7 +54333,8 @@
    "abstract": "",
    "doi": "10.1017/eaa.2026.10046?rft_dat=source%3Ddrss",
    "first_seen": "2026-12-21T13:07:31+00:00",
-   "alt": null
+   "alt": null,
+   "abs_tried": true
   },
   {
    "title": "L’optogénétique s’avère sûre pour traiter certaines formes de cécité",
@@ -54263,9 +54398,11 @@
    "source": "Journal of Archaeological Science",
    "kind": "journal",
    "abstract": "Publication date: November 2026 Source: Journal of Archaeological Science, Volume 195 Author(s): Riley C.W. O’Neill, Katrina Yezzi-Woodley, Jeff Calder, Peter J. Olver",
-   "doi": null,
+   "doi": "10.2139/ssrn.5929782",
    "first_seen": "2026-10-07T17:50:17+00:00",
-   "alt": null
+   "alt": null,
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Pinworm transmission control related to anthelmintic plants in Aztec Ruins (Aztec, New Mexico, USA) Pueblo III (1150 - 1300 AD) occupation",
@@ -54274,9 +54411,11 @@
    "source": "Journal of Archaeological Science",
    "kind": "journal",
    "abstract": "Publication date: November 2026 Source: Journal of Archaeological Science, Volume 195 Author(s): Morgana Camacho, Jane Buikstra, Karl Reinhard",
-   "doi": null,
+   "doi": "10.1016/j.jas.2026.106709",
    "first_seen": "2026-10-07T17:50:17+00:00",
-   "alt": null
+   "alt": null,
+   "doi_tried": true,
+   "abs_tried": true
   },
   {
    "title": "Maya Maize Farming Was Wetland Farming for 4,000 Years",
@@ -54425,17 +54564,6 @@
    "source": "Sciences et Avenir — Archéo & paléo",
    "kind": "media",
    "abstract": "Le prix Nobel de chimie 2026 est remis au français Henri Kagan et au japonais Kenso Soai pour leurs travaux sur la chiralité. C'est la seconde fois que le comité Nobel consacre ce domaine de la chimie essentiel pour concevoir des molécules biologiques.",
-   "doi": null,
-   "first_seen": "2026-10-07T17:50:17+00:00",
-   "alt": null
-  },
-  {
-   "title": "Oise : les résultats des opérations archéologiques seront utilisées po ... - La Gazette France",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2xqQlBHNHAtLXp1RnB1dHI2cV9KU2lfRi1CcUtYcTIzZGZ4bHhLTWhzUnJMdW1kb0JWRTdrZm9JWW10eTdlX1dHSHhEUy1USXprbXJHakdLTFh0ZnJaZlhvaTdoU1ZNblNkUHU5RlpCZzUwSUhFa3JZMVNkaGJDclhyT2V0MWZuZG5hM0dpWE9QVkJRWm1Hd09vaDNHOTItSVFNVzVHMWpsMFAwdlZwMGowX2l1SFNBdlBYbw?oc=5",
-   "date": "2026-10-07T12:25:47+00:00",
-   "source": "Google News — archéologie (FR)",
-   "kind": "media",
-   "abstract": "Oise : les résultats des opérations archéologiques seront utilisées po ... &nbsp;&nbsp; La Gazette France",
    "doi": null,
    "first_seen": "2026-10-07T17:50:17+00:00",
    "alt": null
