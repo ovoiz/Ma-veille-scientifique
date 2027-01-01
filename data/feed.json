@@ -1,12 +1,23 @@
 {
- "generated_at": "2027-01-01T18:53:07+00:00",
+ "generated_at": "2027-01-01T22:45:21+00:00",
  "counts": {
   "total": 4000,
   "journal": 1328,
   "media": 2672,
-  "new_this_run": 138
+  "new_this_run": 146
  },
  "items": [
+  {
+   "title": "First likely Mycenaean malt found in Greece: Did Bronze Age Greeks brew beer?",
+   "link": "https://archaeologymag.com/2027/01/mycenaean-malt-found-in-greece-bronze-age-beer/",
+   "date": "2027-01-01T20:17:48+00:00",
+   "source": "archaeologymag.com",
+   "kind": "media",
+   "abstract": "A fire destroyed food in southwest Greece approximately 3,300 years ago. However, some of this food was preserved following the fire. Once the food became charred, both insects and microbes ignored it, and the small fragments retained their form. Researchers have identified what appears to be the first malt to have been recovered from a […]",
+   "doi": null,
+   "first_seen": "2027-01-01T22:45:21+00:00",
+   "alt": null
+  },
   {
    "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
    "link": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
@@ -1853,7 +1864,7 @@
    "date": "2026-12-27T11:40:08+00:00",
    "source": "Google News — archéologie (FR)",
    "kind": "media",
-   "abstract": "Rome : alors qu'ils exploraient clandestinement le sous-sol de leur école, des lycéens découvrent une villa vieille de 1800 ans &nbsp;&nbsp; Science et vie",
+   "abstract": "Rome : alors qu'ils exploraient clandestinement le sous-sol de leur école, des lycéens découvrent une villa vieille de 1800 ans Science et vie",
    "doi": null,
    "first_seen": "2026-12-27T11:52:17+00:00",
    "alt": null
@@ -54541,17 +54552,6 @@
    "source": "Google News — archéologie (FR)",
    "kind": "media",
    "abstract": "PATRIMOINE — TOURISME CULTUREL | Téboursouk : Numluli peut-elle élargir le circuit archéologique autour de Dougga &nbsp;&nbsp; Webmanagercenter",
-   "doi": null,
-   "first_seen": "2026-10-07T21:59:23+00:00",
-   "alt": null
-  },
-  {
-   "title": "Wooden artifacts and imprints show a substantial role for Neanderthal woodworking in the Middle Paleolithic",
-   "link": "https://popular-archaeology.com/article/wooden-artifacts-and-imprints-show-a-substantial-role-for-neanderthal-woodworking-in-the-middle-paleolithic/",
-   "date": "2026-10-07T18:00:23+00:00",
-   "source": "Popular Archaeology",
-   "kind": "media",
-   "abstract": "American Association for the Advancement of Science (AAAS)—Wood imprints and charred remains of spears, trays, tripods, and an unusually shaped club uncovered at the Middle Paleolithic site of Abric Romaní in Spain suggest that woodworking may have been a key part of Neanderthal technology that paralleled the elaboration of stone tools, but is seldom preserved ... Read more &#187;",
    "doi": null,
    "first_seen": "2026-10-07T21:59:23+00:00",
    "alt": null
